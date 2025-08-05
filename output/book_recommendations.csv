@@ -1,0 +1,2501 @@
+book_id,title,authors,predicted_rating,user_id
+195,The Guernsey Literary and Potato Peel Pie Society,"Mary Ann Shaffer, Annie Barrows",2.411632075746091,1
+63,Wuthering Heights,"Emily Brontë, Richard J. Dunn",2.3268390611347063,1
+291,Cutting for Stone,Abraham Verghese,2.153586496728177,1
+118,The Joy Luck Club,Amy Tan,2.067602326065867,1
+5,The Great Gatsby,F. Scott Fitzgerald,2.005778758539909,1
+35,The Alchemist,"Paulo Coelho, Alan R. Clarke",2.432449711312649,2
+92,"Freakonomics: A Rogue Economist Explores the Hidden Side of Everything (Freakonomics, #1)","Steven D. Levitt, Stephen J. Dubner",2.343531622184955,2
+4,To Kill a Mockingbird,Harper Lee,2.1811480847129783,2
+40,"Eat, Pray, Love",Elizabeth Gilbert,1.8282660950992944,2
+42,"Little Women (Little Women, #1)",Louisa May Alcott,1.477473192499725,2
+59,Charlotte's Web,"E.B. White, Garth Williams, Rosemary Wells",3.528116654772251,4
+15,The Diary of a Young Girl,"Anne Frank, Eleanor Roosevelt, B.M. Mooyaart-Doubleday",2.583079758815241,4
+9,"Angels & Demons  (Robert Langdon, #1)",Dan Brown,2.3782491619945763,4
+227,The Client,John Grisham,2.242876611125772,4
+43,Jane Eyre,"Charlotte Brontë, Michael Mason",2.1719377926983463,4
+101,Me Talk Pretty One Day,David Sedaris,2.5603995384145706,6
+92,"Freakonomics: A Rogue Economist Explores the Hidden Side of Everything (Freakonomics, #1)","Steven D. Levitt, Stephen J. Dubner",2.345509497222285,6
+127,The Tipping Point: How Little Things Can Make a Big Difference,Malcolm Gladwell,2.3372711461212887,6
+193,Outliers: The Story of Success,Malcolm Gladwell,2.053161112632361,6
+211,Blink: The Power of Thinking Without Thinking,Malcolm Gladwell,2.0510353427554127,6
+8,The Catcher in the Rye,J.D. Salinger,2.5588467868560114,8
+95,The Picture of Dorian Gray,"Oscar Wilde, Jeffrey Eugenides",2.400105260750484,8
+48,Fahrenheit 451,Ray Bradbury,2.3037652221988476,8
+113,Catch-22,Joseph Heller,2.133049703884539,8
+213,The Metamorphosis,"Franz Kafka, Stanley Corngold",1.9013243085250089,8
+8,The Catcher in the Rye,J.D. Salinger,2.649950254384706,9
+43,Jane Eyre,"Charlotte Brontë, Michael Mason",2.2915123331421574,9
+104,The Road,Cormac McCarthy,2.26420289949671,9
+65,Slaughterhouse-Five,Kurt Vonnegut Jr.,2.242536645637803,9
+268,Never Let Me Go,Kazuo Ishiguro,1.9267431367969274,9
+60,The Curious Incident of the Dog in the Night-Time,Mark Haddon,2.584181180371485,11
+22,The Lovely Bones,Alice Sebold,2.4991032629243732,11
+104,The Road,Cormac McCarthy,2.2192085247289786,11
+35,The Alchemist,"Paulo Coelho, Alan R. Clarke",1.9392140923193637,11
+118,The Joy Luck Club,Amy Tan,1.7295869797547125,11
+43,Jane Eyre,"Charlotte Brontë, Michael Mason",3.395770676117122,15
+23,"Harry Potter and the Chamber of Secrets (Harry Potter, #2)","J.K. Rowling, Mary GrandPré",3.205115244925708,15
+56,"Breaking Dawn (Twilight, #4)",Stephenie Meyer,3.0353425472867674,15
+63,Wuthering Heights,"Emily Brontë, Richard J. Dunn",2.1625988321867924,15
+60,The Curious Incident of the Dog in the Night-Time,Mark Haddon,2.0357307118130636,15
+28,Lord of the Flies,William Golding,2.420185644542224,18
+113,Catch-22,Joseph Heller,2.25112903152385,18
+129,One Flew Over the Cuckoo's Nest,Ken Kesey,1.7897062753084434,18
+32,Of Mice and Men,John Steinbeck,1.664799106765383,18
+173,A Clockwork Orange,Anthony Burgess,1.596822816623206,18
+72,The Shining (The Shining #1),Stephen King,2.0440729473801484,22
+243,Misery,Stephen King,1.682404983511084,22
+305,Pet Sematary,Stephen King,1.5931861804769247,22
+237,Carrie,Stephen King,1.591727611972287,22
+70,"Ender's Game (Ender's Saga, #1)",Orson Scott Card,1.5816126887820907,22
+22,The Lovely Bones,Alice Sebold,2.580105654432091,24
+115,Middlesex,Jeffrey Eugenides,2.4657875751497533,24
+57,The Secret Life of Bees,Sue Monk Kidd,2.28955194576326,24
+118,The Joy Luck Club,Amy Tan,2.24467174591607,24
+101,Me Talk Pretty One Day,David Sedaris,2.1107433732273764,24
+5,The Great Gatsby,F. Scott Fitzgerald,2.691957080931589,25
+28,Lord of the Flies,William Golding,1.644044447396503,25
+55,Brave New World,Aldous Huxley,1.580900798614147,25
+26,"The Da Vinci Code (Robert Langdon, #2)",Dan Brown,1.38401060043973,25
+162,The Stranger,"Albert Camus, Matthew    Ward",1.337504808478552,25
+45,Life of Pi,Yann Martel,3.435068467430069,28
+32,Of Mice and Men,John Steinbeck,2.4228681041780638,28
+38,The Time Traveler's Wife,Audrey Niffenegger,2.273326504491243,28
+65,Slaughterhouse-Five,Kurt Vonnegut Jr.,2.251648700879652,28
+33,Memoirs of a Geisha,Arthur Golden,2.148029097898516,28
+15,The Diary of a Young Girl,"Anne Frank, Eleanor Roosevelt, B.M. Mooyaart-Doubleday",3.3382450565725437,32
+118,The Joy Luck Club,Amy Tan,2.766404663182714,32
+58,The Adventures of Huckleberry Finn,"Mark Twain, John Seelye, Guy Cardwell",2.717024926759638,32
+157,Green Eggs and Ham,"Dr. Seuss, לאה נאור",2.5039017702195805,32
+4,To Kill a Mockingbird,Harper Lee,2.3698534221650527,32
+7,The Hobbit,J.R.R. Tolkien,2.883159603397486,29
+219,"The Chronicles of Narnia (Chronicles of Narnia, #1-7)","C.S. Lewis, Pauline Baynes",2.4371271130818077,29
+11,The Kite Runner,Khaled Hosseini,2.3964450940214563,29
+125,Hamlet,"William Shakespeare, Richard Andrews, Rex Gibson",2.1032416795992104,29
+154,Macbeth,William Shakespeare,2.027771654769534,29
+39,"A Game of Thrones (A Song of Ice and Fire, #1)",George R.R. Martin,2.5552279294571485,34
+54,"The Hitchhiker's Guide to the Galaxy (Hitchhiker's Guide to the Galaxy, #1)",Douglas Adams,2.3169391834698816,34
+55,Brave New World,Aldous Huxley,1.9961997824482505,34
+76,Sense and Sensibility,"Jane Austen, Tony Tanner, Ros Ballaster",1.6360495334670648,34
+48,Fahrenheit 451,Ray Bradbury,1.5985926982285275,34
+143,All the Light We Cannot See,Anthony Doerr,2.82525968332544,40
+43,Jane Eyre,"Charlotte Brontë, Michael Mason",2.029827429361955,40
+372,Dress Your Family in Corduroy and Denim,David Sedaris,1.8302998890572872,40
+45,Life of Pi,Yann Martel,1.7504064858598958,40
+119,The Handmaid's Tale,Margaret Atwood,1.6717743835429115,40
+25,"Harry Potter and the Deathly Hallows (Harry Potter, #7)","J.K. Rowling, Mary GrandPré",2.5443682010717303,31
+60,The Curious Incident of the Dog in the Night-Time,Mark Haddon,1.898603962902828,31
+54,"The Hitchhiker's Guide to the Galaxy (Hitchhiker's Guide to the Galaxy, #1)",Douglas Adams,1.8622860607582126,31
+65,Slaughterhouse-Five,Kurt Vonnegut Jr.,1.8332801251703417,31
+45,Life of Pi,Yann Martel,1.7809266025559947,31
+5,The Great Gatsby,F. Scott Fitzgerald,2.1757693006405905,43
+60,The Curious Incident of the Dog in the Night-Time,Mark Haddon,1.5380173649170703,43
+344,Naked,David Sedaris,1.488769398457162,43
+372,Dress Your Family in Corduroy and Denim,David Sedaris,1.4866486449216574,43
+146,The Goldfinch,Donna Tartt,1.4622675317981504,43
+115,Middlesex,Jeffrey Eugenides,2.4419059403576493,49
+60,The Curious Incident of the Dog in the Night-Time,Mark Haddon,2.4188302814479115,49
+11,The Kite Runner,Khaled Hosseini,2.4089062695914305,49
+30,Gone Girl,Gillian Flynn,2.102132645043695,49
+47,The Book Thief,Markus Zusak,1.8853015047815678,49
+6,The Fault in Our Stars,John Green,2.24426640994779,46
+47,The Book Thief,Markus Zusak,1.6759564163571665,46
+61,The Girl on the Train,Paula Hawkins,1.6698356533743766,46
+31,The Help,Kathryn Stockett,1.6032116775492835,46
+135,"A Storm of Swords (A Song of Ice and Fire, #3)",George R.R. Martin,1.551569990649343,46
+92,"Freakonomics: A Rogue Economist Explores the Hidden Side of Everything (Freakonomics, #1)","Steven D. Levitt, Stephen J. Dubner",2.182432270813486,50
+283,"Good Omens: The Nice and Accurate Prophecies of Agnes Nutter, Witch","Terry Pratchett, Neil Gaiman",2.0822111732380733,50
+60,The Curious Incident of the Dog in the Night-Time,Mark Haddon,1.9416447313432865,50
+115,Middlesex,Jeffrey Eugenides,1.6679762164809027,50
+65,Slaughterhouse-Five,Kurt Vonnegut Jr.,1.6678751124564906,50
+5,The Great Gatsby,F. Scott Fitzgerald,1.3011699427778,53
+9,"Angels & Demons  (Robert Langdon, #1)",Dan Brown,1.2978262453456826,53
+94,One Hundred Years of Solitude,"Gabriel García Márquez, Gregory Rabassa",1.2936030796974558,53
+10,Pride and Prejudice,Jane Austen,1.1843173463054597,53
+95,The Picture of Dorian Gray,"Oscar Wilde, Jeffrey Eugenides",1.068734541311128,53
+25,"Harry Potter and the Deathly Hallows (Harry Potter, #7)","J.K. Rowling, Mary GrandPré",2.6355592833415598,55
+104,The Road,Cormac McCarthy,2.63007135762225,55
+45,Life of Pi,Yann Martel,2.552532540069323,55
+32,Of Mice and Men,John Steinbeck,2.3978253201286845,55
+82,Into the Wild,Jon Krakauer,2.1407536361608406,55
+23,"Harry Potter and the Chamber of Secrets (Harry Potter, #2)","J.K. Rowling, Mary GrandPré",3.37020713115913,58
+35,The Alchemist,"Paulo Coelho, Alan R. Clarke",1.574290874264048,58
+28,Lord of the Flies,William Golding,1.5732334800335048,58
+33,Memoirs of a Geisha,Arthur Golden,1.3781369937220072,58
+32,Of Mice and Men,John Steinbeck,1.3501413425806617,58
+31,The Help,Kathryn Stockett,2.607110611524352,61
+22,The Lovely Bones,Alice Sebold,2.505571715840119,61
+67,A Thousand Splendid Suns,Khaled Hosseini,2.455804505946208,61
+115,Middlesex,Jeffrey Eugenides,2.21353068506786,61
+47,The Book Thief,Markus Zusak,2.1197429939285932,61
+65,Slaughterhouse-Five,Kurt Vonnegut Jr.,2.8717588420644287,62
+121,Lolita,"Vladimir Nabokov, Craig Raine",2.626439526917076,62
+10,Pride and Prejudice,Jane Austen,2.4099928954964027,62
+113,Catch-22,Joseph Heller,2.2111192232191432,62
+48,Fahrenheit 451,Ray Bradbury,2.0758345833401783,62
+102,Where the Wild Things Are,Maurice Sendak,3.900259254598695,65
+65,Slaughterhouse-Five,Kurt Vonnegut Jr.,3.621205042772611,65
+19,"The Fellowship of the Ring (The Lord of the Rings, #1)",J.R.R. Tolkien,2.956930721618236,65
+4,To Kill a Mockingbird,Harper Lee,2.4343828636678375,65
+59,Charlotte's Web,"E.B. White, Garth Williams, Rosemary Wells",2.4138190948532987,65
+94,One Hundred Years of Solitude,"Gabriel García Márquez, Gregory Rabassa",1.6497856958480313,66
+26,"The Da Vinci Code (Robert Langdon, #2)",Dan Brown,1.5080249254923241,66
+177,Crime and Punishment,"Fyodor Dostoyevsky, David McDuff",1.1539891772385653,66
+172,Anna Karenina,"Leo Tolstoy, Louise Maude, Leo Tolstoj, Aylmer Maude",1.0836328244974807,66
+95,The Picture of Dorian Gray,"Oscar Wilde, Jeffrey Eugenides",1.0682604462214214,66
+45,Life of Pi,Yann Martel,2.9062743690290733,54
+60,The Curious Incident of the Dog in the Night-Time,Mark Haddon,2.4701953622018737,54
+195,The Guernsey Literary and Potato Peel Pie Society,"Mary Ann Shaffer, Annie Barrows",2.2312275999229803,54
+150,The Red Tent,Anita Diamant,2.20952427987191,54
+144,"Unbroken: A World War II Story of Survival, Resilience, and Redemption",Laura Hillenbrand,2.1599228265007318,54
+141,The Martian,Andy Weir,2.244823723241469,56
+47,The Book Thief,Markus Zusak,2.142194594693617,56
+112,"Me Before You (Me Before You, #1)",Jojo Moyes,1.5328512289240552,56
+74,Looking for Alaska,John Green,1.4341666904748005,56
+551,Life After Life,Kate Atkinson,1.3697109870730024,56
+11,The Kite Runner,Khaled Hosseini,1.7645390217064671,69
+58,The Adventures of Huckleberry Finn,"Mark Twain, John Seelye, Guy Cardwell",1.7240481537965373,69
+28,Lord of the Flies,William Golding,1.6365411883842957,69
+92,"Freakonomics: A Rogue Economist Explores the Hidden Side of Everything (Freakonomics, #1)","Steven D. Levitt, Stephen J. Dubner",1.619893734774239,69
+217,"The Devil in the White City: Murder, Magic, and Madness at the Fair That Changed America","Erik Larson, Tony Goldwyn",1.4906001436989238,69
+13,1984,"George Orwell, Erich Fromm, Celâl Üster",2.553765884511877,70
+714,King Lear,William Shakespeare,1.8764459893054855,70
+79,The Odyssey,"Homer, Robert Fagles, E.V. Rieu, Frédéric Mugler, Bernard Knox",1.7457857828466639,70
+177,Crime and Punishment,"Fyodor Dostoyevsky, David McDuff",1.6248740212605906,70
+8,The Catcher in the Rye,J.D. Salinger,1.6232622159105357,70
+94,One Hundred Years of Solitude,"Gabriel García Márquez, Gregory Rabassa",2.1936561468126006,63
+180,Siddhartha,"Hermann Hesse, Hilda Rosner",1.7387148127101009,63
+95,The Picture of Dorian Gray,"Oscar Wilde, Jeffrey Eugenides",1.6227715733636536,63
+233,Love in the Time of Cholera,"Gabriel García Márquez, Edith Grossman",1.5368569512988712,63
+63,Wuthering Heights,"Emily Brontë, Richard J. Dunn",1.4278425537431836,63
+43,Jane Eyre,"Charlotte Brontë, Michael Mason",3.70880436174335,72
+16,"The Girl with the Dragon Tattoo (Millennium, #1)","Stieg Larsson, Reg Keeland",3.2737891070051406,72
+93,The Secret Garden,Frances Hodgson Burnett,2.454736500513147,72
+40,"Eat, Pray, Love",Elizabeth Gilbert,2.4095361823007995,72
+11,The Kite Runner,Khaled Hosseini,2.3398532737585014,72
+25,"Harry Potter and the Deathly Hallows (Harry Potter, #7)","J.K. Rowling, Mary GrandPré",3.388810203082303,73
+14,Animal Farm,George Orwell,2.7634345287153748,73
+55,Brave New World,Aldous Huxley,2.536762277799024,73
+94,One Hundred Years of Solitude,"Gabriel García Márquez, Gregory Rabassa",2.4008523702368407,73
+113,Catch-22,Joseph Heller,2.316160558095495,73
+4,To Kill a Mockingbird,Harper Lee,1.7625275368769735,59
+11,The Kite Runner,Khaled Hosseini,1.6791134924945004,59
+9,"Angels & Demons  (Robert Langdon, #1)",Dan Brown,1.624253102826781,59
+63,Wuthering Heights,"Emily Brontë, Richard J. Dunn",1.4491679882574897,59
+55,Brave New World,Aldous Huxley,1.4033508957223815,59
+55,Brave New World,Aldous Huxley,1.467191468064752,74
+26,"The Da Vinci Code (Robert Langdon, #2)",Dan Brown,1.4085102471975959,74
+28,Lord of the Flies,William Golding,1.282310657763013,74
+30,Gone Girl,Gillian Flynn,1.0841022475811466,74
+15,The Diary of a Young Girl,"Anne Frank, Eleanor Roosevelt, B.M. Mooyaart-Doubleday",1.0724658645529082,74
+33,Memoirs of a Geisha,Arthur Golden,3.436338761831486,75
+45,Life of Pi,Yann Martel,2.843208649697224,75
+60,The Curious Incident of the Dog in the Night-Time,Mark Haddon,2.3875322727842656,75
+100,The Poisonwood Bible,Barbara Kingsolver,2.3546768159467253,75
+30,Gone Girl,Gillian Flynn,2.089996703559725,75
+33,Memoirs of a Geisha,Arthur Golden,2.887083233256169,76
+94,One Hundred Years of Solitude,"Gabriel García Márquez, Gregory Rabassa",2.471017707656549,76
+230,Persuasion,"Jane Austen, James Kinsley, Deidre Shauna Lynch",2.0142097908088172,76
+233,Love in the Time of Cholera,"Gabriel García Márquez, Edith Grossman",1.8787845423870662,76
+38,The Time Traveler's Wife,Audrey Niffenegger,1.8148241423449625,76
+180,Siddhartha,"Hermann Hesse, Hilda Rosner",1.2250756245749448,80
+55,Brave New World,Aldous Huxley,1.2001807578224115,80
+323,The Unbearable Lightness of Being,"Milan Kundera, Michael Henry Heim",1.16214801755098,80
+33,Memoirs of a Geisha,Arthur Golden,1.0598855277253767,80
+177,Crime and Punishment,"Fyodor Dostoyevsky, David McDuff",1.0496248700465973,80
+23,"Harry Potter and the Chamber of Secrets (Harry Potter, #2)","J.K. Rowling, Mary GrandPré",2.1567013718222117,38
+21,"Harry Potter and the Order of the Phoenix (Harry Potter, #5)","J.K. Rowling, Mary GrandPré",2.154507546349149,38
+25,"Harry Potter and the Deathly Hallows (Harry Potter, #7)","J.K. Rowling, Mary GrandPré",2.153973061376168,38
+80,The Little Prince,"Antoine de Saint-Exupéry, Richard Howard, Dom Marcos Barbosa, Melina Karakosta",1.5064430867021377,38
+13,1984,"George Orwell, Erich Fromm, Celâl Üster",1.398743815719004,38
+66,Gone with the Wind,Margaret Mitchell,2.7053469224974207,83
+18,"Harry Potter and the Prisoner of Azkaban (Harry Potter, #3)","J.K. Rowling, Mary GrandPré, Rufus Beck",2.3165556271242376,83
+54,"The Hitchhiker's Guide to the Galaxy (Hitchhiker's Guide to the Galaxy, #1)",Douglas Adams,2.2858842153050554,83
+48,Fahrenheit 451,Ray Bradbury,2.2540363463959365,83
+25,"Harry Potter and the Deathly Hallows (Harry Potter, #7)","J.K. Rowling, Mary GrandPré",2.2097908108354116,83
+32,Of Mice and Men,John Steinbeck,3.040788480363052,85
+85,The Giving Tree,Shel Silverstein,3.013590803602507,85
+59,Charlotte's Web,"E.B. White, Garth Williams, Rosemary Wells",2.821864455938291,85
+48,Fahrenheit 451,Ray Bradbury,2.6634556940639067,85
+93,The Secret Garden,Frances Hodgson Burnett,2.22245198046302,85
+189,"The Lord of the Rings (The Lord of the Rings, #1-3)",J.R.R. Tolkien,1.9836681703357124,78
+162,The Stranger,"Albert Camus, Matthew    Ward",1.7727189660320495,78
+213,The Metamorphosis,"Franz Kafka, Stanley Corngold",1.6174161989859253,78
+35,The Alchemist,"Paulo Coelho, Alan R. Clarke",1.3637472842615856,78
+323,The Unbearable Lightness of Being,"Milan Kundera, Michael Henry Heim",1.282641499186842,78
+25,"Harry Potter and the Deathly Hallows (Harry Potter, #7)","J.K. Rowling, Mary GrandPré",2.356041537404977,45
+27,"Harry Potter and the Half-Blood Prince (Harry Potter, #6)","J.K. Rowling, Mary GrandPré",2.2853810230063583,45
+23,"Harry Potter and the Chamber of Secrets (Harry Potter, #2)","J.K. Rowling, Mary GrandPré",2.195324022007714,45
+2,"Harry Potter and the Sorcerer's Stone (Harry Potter, #1)","J.K. Rowling, Mary GrandPré",2.0230040170365764,45
+35,The Alchemist,"Paulo Coelho, Alan R. Clarke",1.5344434046511386,45
+11,The Kite Runner,Khaled Hosseini,2.839368352607443,89
+23,"Harry Potter and the Chamber of Secrets (Harry Potter, #2)","J.K. Rowling, Mary GrandPré",2.7039451075806813,89
+60,The Curious Incident of the Dog in the Night-Time,Mark Haddon,2.38718727381425,89
+189,"The Lord of the Rings (The Lord of the Rings, #1-3)",J.R.R. Tolkien,2.3225208518117273,89
+212,Atonement,Ian McEwan,1.8344148023424582,89
+126,Dune (Dune Chronicles #1),Frank Herbert,2.455447628705678,93
+84,"Jurassic Park (Jurassic Park, #1)",Michael Crichton,1.9483030020451881,93
+988,"Towers of Midnight (Wheel of Time, #13)","Robert Jordan, Brandon Sanderson",1.8729015008587397,93
+725,"The Waste Lands (The Dark Tower, #3)","Stephen King, Ned Dameron",1.7858962725764276,93
+806,"Wizard and Glass (The Dark Tower, #4)","Stephen King, Dave McKean",1.7140567488141414,93
+9,"Angels & Demons  (Robert Langdon, #1)",Dan Brown,1.7714464410216815,94
+27,"Harry Potter and the Half-Blood Prince (Harry Potter, #6)","J.K. Rowling, Mary GrandPré",1.320393690648621,94
+94,One Hundred Years of Solitude,"Gabriel García Márquez, Gregory Rabassa",1.2949194672643818,94
+25,"Harry Potter and the Deathly Hallows (Harry Potter, #7)","J.K. Rowling, Mary GrandPré",1.2894933394513575,94
+15,The Diary of a Young Girl,"Anne Frank, Eleanor Roosevelt, B.M. Mooyaart-Doubleday",1.1521997240573996,94
+80,The Little Prince,"Antoine de Saint-Exupéry, Richard Howard, Dom Marcos Barbosa, Melina Karakosta",2.373074817835602,100
+233,Love in the Time of Cholera,"Gabriel García Márquez, Edith Grossman",1.3584055422285857,100
+177,Crime and Punishment,"Fyodor Dostoyevsky, David McDuff",1.3199214136375361,100
+67,A Thousand Splendid Suns,Khaled Hosseini,1.3070386513307466,100
+95,The Picture of Dorian Gray,"Oscar Wilde, Jeffrey Eugenides",1.2702118399818552,100
+55,Brave New World,Aldous Huxley,2.3491190080663107,26
+28,Lord of the Flies,William Golding,2.0335475195321573,26
+94,One Hundred Years of Solitude,"Gabriel García Márquez, Gregory Rabassa",2.0144369358673706,26
+5,The Great Gatsby,F. Scott Fitzgerald,1.9307938652941625,26
+113,Catch-22,Joseph Heller,1.9299891406565024,26
+146,The Goldfinch,Donna Tartt,2.2633252302632827,103
+143,All the Light We Cannot See,Anthony Doerr,2.2566641887587084,103
+140,"The Girl Who Kicked the Hornet's Nest (Millennium, #3)","Stieg Larsson, Reg Keeland",1.884006345529838,103
+115,Middlesex,Jeffrey Eugenides,1.7356749014645214,103
+60,The Curious Incident of the Dog in the Night-Time,Mark Haddon,1.6177922722370863,103
+1602,"Changes (The Dresden Files, #12)",Jim Butcher,3.438501128292724,105
+1690,"Ghost Story (The Dresden Files,  #13)",Jim Butcher,3.055645608614962,105
+70,"Ender's Game (Ender's Saga, #1)",Orson Scott Card,2.7366924999425435,105
+2081,"Skin Game (The Dresden Files, #15)",Jim Butcher,2.1106900209340123,105
+2,"Harry Potter and the Sorcerer's Stone (Harry Potter, #1)","J.K. Rowling, Mary GrandPré",2.0626886149586414,105
+43,Jane Eyre,"Charlotte Brontë, Michael Mason",2.633781281684327,108
+33,Memoirs of a Geisha,Arthur Golden,2.129484856910534,108
+67,A Thousand Splendid Suns,Khaled Hosseini,1.995982693481827,108
+115,Middlesex,Jeffrey Eugenides,1.690126784302913,108
+42,"Little Women (Little Women, #1)",Louisa May Alcott,1.6129364259686234,108
+25,"Harry Potter and the Deathly Hallows (Harry Potter, #7)","J.K. Rowling, Mary GrandPré",2.8272812425616447,112
+23,"Harry Potter and the Chamber of Secrets (Harry Potter, #2)","J.K. Rowling, Mary GrandPré",2.7486358012721404,112
+115,Middlesex,Jeffrey Eugenides,2.53717774174574,112
+161,"The Return of the King (The Lord of the Rings, #3)",J.R.R. Tolkien,2.0827628674460787,112
+100,The Poisonwood Bible,Barbara Kingsolver,1.7142311597099884,112
+10,Pride and Prejudice,Jane Austen,3.315073449262899,113
+188,"A Dance with Dragons (A Song of Ice and Fire, #5)",George R.R. Martin,2.442098606671523,113
+62,"The Golden Compass (His Dark Materials, #1)",Philip Pullman,2.4310666155283043,113
+33,Memoirs of a Geisha,Arthur Golden,2.147386352372825,113
+89,The Princess Bride ,William Goldman,1.8095516549476296,113
+5,The Great Gatsby,F. Scott Fitzgerald,2.6737524203020206,114
+80,The Little Prince,"Antoine de Saint-Exupéry, Richard Howard, Dom Marcos Barbosa, Melina Karakosta",2.134103934127513,114
+55,Brave New World,Aldous Huxley,1.8519359854249744,114
+180,Siddhartha,"Hermann Hesse, Hilda Rosner",1.6784587719815234,114
+65,Slaughterhouse-Five,Kurt Vonnegut Jr.,1.6730478344771564,114
+14,Animal Farm,George Orwell,2.65042394070804,115
+248,A Midsummer Night's Dream,"William Shakespeare, Barbara A. Mowat, Paul Werstine, Catherine Belsey",2.2610271699680773,115
+79,The Odyssey,"Homer, Robert Fagles, E.V. Rieu, Frédéric Mugler, Bernard Knox",1.9474514054863308,115
+43,Jane Eyre,"Charlotte Brontë, Michael Mason",1.6336874262371066,115
+65,Slaughterhouse-Five,Kurt Vonnegut Jr.,1.564639111655755,115
+23,"Harry Potter and the Chamber of Secrets (Harry Potter, #2)","J.K. Rowling, Mary GrandPré",2.7115244591415957,117
+25,"Harry Potter and the Deathly Hallows (Harry Potter, #7)","J.K. Rowling, Mary GrandPré",2.6817000942493423,117
+21,"Harry Potter and the Order of the Phoenix (Harry Potter, #5)","J.K. Rowling, Mary GrandPré",2.656446323018611,117
+35,The Alchemist,"Paulo Coelho, Alan R. Clarke",1.8317831411524768,117
+55,Brave New World,Aldous Huxley,1.3195944516181104,117
+13,1984,"George Orwell, Erich Fromm, Celâl Üster",2.7703673782159717,86
+80,The Little Prince,"Antoine de Saint-Exupéry, Richard Howard, Dom Marcos Barbosa, Melina Karakosta",1.7960226369647918,86
+94,One Hundred Years of Solitude,"Gabriel García Márquez, Gregory Rabassa",1.613701586600029,86
+35,The Alchemist,"Paulo Coelho, Alan R. Clarke",1.443196396959241,86
+113,Catch-22,Joseph Heller,1.4153279317504557,86
+50,Where the Sidewalk Ends,Shel Silverstein,2.545110216400637,90
+59,Charlotte's Web,"E.B. White, Garth Williams, Rosemary Wells",2.1695581653341836,90
+178,The Bell Jar,Sylvia Plath,1.9012809698768767,90
+90,The Outsiders,S.E. Hinton,1.780422683963641,90
+101,Me Talk Pretty One Day,David Sedaris,1.7019614120699733,90
+113,Catch-22,Joseph Heller,2.2850390420234468,116
+180,Siddhartha,"Hermann Hesse, Hilda Rosner",2.1475891045811655,116
+8,The Catcher in the Rye,J.D. Salinger,1.978574367267435,116
+121,Lolita,"Vladimir Nabokov, Craig Raine",1.9653332706800681,116
+55,Brave New World,Aldous Huxley,1.8992252121917108,116
+31,The Help,Kathryn Stockett,3.8489301019368294,123
+33,Memoirs of a Geisha,Arthur Golden,3.3600125117888537,123
+44,"The Notebook (The Notebook, #1)",Nicholas Sparks,2.532699409145036,123
+35,The Alchemist,"Paulo Coelho, Alan R. Clarke",2.088925945493374,123
+9,"Angels & Demons  (Robert Langdon, #1)",Dan Brown,2.021800378772134,123
+5,The Great Gatsby,F. Scott Fitzgerald,2.949827991140249,124
+755,"Mort (Death, #1; Discworld, #4)",Terry Pratchett,2.653558021225376,124
+7,The Hobbit,J.R.R. Tolkien,2.6516998243506604,124
+43,Jane Eyre,"Charlotte Brontë, Michael Mason",2.612102329513569,124
+429,"The Color of Magic (Discworld, #1; Rincewind #1)",Terry Pratchett,2.6000994798251456,124
+5,The Great Gatsby,F. Scott Fitzgerald,2.4927955055526594,125
+36,"The Giver (The Giver, #1)",Lois Lowry,2.39627508711106,125
+79,The Odyssey,"Homer, Robert Fagles, E.V. Rieu, Frédéric Mugler, Bernard Knox",2.081471447209179,125
+115,Middlesex,Jeffrey Eugenides,2.0576880500179473,125
+14,Animal Farm,George Orwell,2.0047318292040757,125
+82,Into the Wild,Jon Krakauer,2.2160432710610998,126
+236,Into Thin Air: A Personal Account of the Mount Everest Disaster,Jon Krakauer,2.0602707311912476,126
+193,Outliers: The Story of Success,Malcolm Gladwell,1.9930285611823146,126
+54,"The Hitchhiker's Guide to the Galaxy (Hitchhiker's Guide to the Galaxy, #1)",Douglas Adams,1.9382885473534635,126
+115,Middlesex,Jeffrey Eugenides,1.8001808578382663,126
+16,"The Girl with the Dragon Tattoo (Millennium, #1)","Stieg Larsson, Reg Keeland",3.782757018027064,128
+47,The Book Thief,Markus Zusak,2.368686222950201,128
+146,The Goldfinch,Donna Tartt,1.7193135937220483,128
+46,Water for Elephants,Sara Gruen,1.6895142940854926,128
+217,"The Devil in the White City: Murder, Magic, and Madness at the Fair That Changed America","Erik Larson, Tony Goldwyn",1.583169885694433,128
+43,Jane Eyre,"Charlotte Brontë, Michael Mason",2.799784145729041,129
+171,Emma,"Jane Austen, Fiona Stafford",2.400409496848094,129
+101,Me Talk Pretty One Day,David Sedaris,1.6379676689893465,129
+119,The Handmaid's Tale,Margaret Atwood,1.3401379850068333,129
+471,Mansfield Park,"Jane Austen, Kathryn Sutherland, Tony Tanner, Claire Lamont",1.296325318022262,129
+141,The Martian,Andy Weir,2.695513415303824,135
+492,"Speaker for the Dead (Ender's Saga, #2)",Orson Scott Card,2.3234956749494273,135
+432,"I, Robot (Robot #0.1)",Isaac Asimov,2.1780375360922806,135
+65,Slaughterhouse-Five,Kurt Vonnegut Jr.,1.9431392487446444,135
+789,Foundation and Empire (Foundation #2),Isaac Asimov,1.7934722835850367,135
+13,1984,"George Orwell, Erich Fromm, Celâl Üster",1.7215998829617702,122
+33,Memoirs of a Geisha,Arthur Golden,1.519212582469,122
+5,The Great Gatsby,F. Scott Fitzgerald,1.413835415101157,122
+177,Crime and Punishment,"Fyodor Dostoyevsky, David McDuff",1.3389884094005071,122
+213,The Metamorphosis,"Franz Kafka, Stanley Corngold",1.311824962719405,122
+25,"Harry Potter and the Deathly Hallows (Harry Potter, #7)","J.K. Rowling, Mary GrandPré",3.2168331439856312,137
+48,Fahrenheit 451,Ray Bradbury,2.7180086058618445,137
+11,The Kite Runner,Khaled Hosseini,2.550172085159281,137
+58,The Adventures of Huckleberry Finn,"Mark Twain, John Seelye, Guy Cardwell",2.1745311940428738,137
+219,"The Chronicles of Narnia (Chronicles of Narnia, #1-7)","C.S. Lewis, Pauline Baynes",2.11780723962079,137
+65,Slaughterhouse-Five,Kurt Vonnegut Jr.,2.4011246411033107,136
+131,The Grapes of Wrath,John Steinbeck,1.798210481264248,136
+264,The Sun Also Rises,Ernest Hemingway,1.7936181659655874,136
+121,Lolita,"Vladimir Nabokov, Craig Raine",1.6888181761127847,136
+113,Catch-22,Joseph Heller,1.6591433435683907,136
+67,A Thousand Splendid Suns,Khaled Hosseini,1.9495241479276042,141
+157,Green Eggs and Ham,"Dr. Seuss, לאה נאור",1.9289965210896356,141
+102,Where the Wild Things Are,Maurice Sendak,1.9001128494200739,141
+113,Catch-22,Joseph Heller,1.8078666088534368,141
+59,Charlotte's Web,"E.B. White, Garth Williams, Rosemary Wells",1.746961502745749,141
+60,The Curious Incident of the Dog in the Night-Time,Mark Haddon,2.9655829989728457,142
+14,Animal Farm,George Orwell,2.9396932869375574,142
+119,The Handmaid's Tale,Margaret Atwood,2.4470725185218476,142
+28,Lord of the Flies,William Golding,2.349875315045968,142
+516,The Amazing Adventures of Kavalier & Clay,Michael Chabon,2.2783232796229855,142
+143,All the Light We Cannot See,Anthony Doerr,3.318124457915523,143
+30,Gone Girl,Gillian Flynn,3.0758322025239684,143
+61,The Girl on the Train,Paula Hawkins,2.850696785651891,143
+67,A Thousand Splendid Suns,Khaled Hosseini,2.5870551009341374,143
+56,"Breaking Dawn (Twilight, #4)",Stephenie Meyer,2.505627349348964,143
+55,Brave New World,Aldous Huxley,3.350853418129212,149
+7,The Hobbit,J.R.R. Tolkien,2.359967578689064,149
+62,"The Golden Compass (His Dark Materials, #1)",Philip Pullman,1.879728097172173,149
+89,The Princess Bride ,William Goldman,1.8190014034097617,149
+191,Watchmen,"Alan Moore, Dave Gibbons, John Higgins",1.8037276745163606,149
+14,Animal Farm,George Orwell,3.1166483423258637,151
+372,Dress Your Family in Corduroy and Denim,David Sedaris,1.9695668917250835,151
+59,Charlotte's Web,"E.B. White, Garth Williams, Rosemary Wells",1.9659699352149067,151
+87,Night (The Night Trilogy #1),"Elie Wiesel, Marion Wiesel",1.8275044623907004,151
+32,Of Mice and Men,John Steinbeck,1.7251260779154252,151
+25,"Harry Potter and the Deathly Hallows (Harry Potter, #7)","J.K. Rowling, Mary GrandPré",2.753775913697825,156
+101,Me Talk Pretty One Day,David Sedaris,2.0250357454557526,156
+60,The Curious Incident of the Dog in the Night-Time,Mark Haddon,1.6568190372149192,156
+14,Animal Farm,George Orwell,1.639374532737692,156
+45,Life of Pi,Yann Martel,1.6163800188873079,156
+4,To Kill a Mockingbird,Harper Lee,2.291068089996664,130
+50,Where the Sidewalk Ends,Shel Silverstein,1.9931277147141204,130
+163,"The Lost Hero (The Heroes of Olympus, #1)",Rick Riordan,1.9066295732508773,130
+65,Slaughterhouse-Five,Kurt Vonnegut Jr.,1.7573652387221184,130
+19,"The Fellowship of the Ring (The Lord of the Rings, #1)",J.R.R. Tolkien,1.740253893943123,130
+670,The Dead Zone,Stephen King,3.1064591670678485,158
+675,Firestarter,Stephen King,2.9664382602746255,158
+967,The Dark Half,Stephen King,2.629683026028179,158
+1123,Skeleton Crew,Stephen King,2.5899556921902085,158
+24,"Harry Potter and the Goblet of Fire (Harry Potter, #4)","J.K. Rowling, Mary GrandPré",2.4766677156435106,158
+119,The Handmaid's Tale,Margaret Atwood,2.6309778721833528,164
+76,Sense and Sensibility,"Jane Austen, Tony Tanner, Ros Ballaster",2.623157216564662,164
+4,To Kill a Mockingbird,Harper Lee,2.2470790658852926,164
+101,Me Talk Pretty One Day,David Sedaris,2.1695955315480857,164
+33,Memoirs of a Geisha,Arthur Golden,2.1675507465500856,164
+11,The Kite Runner,Khaled Hosseini,2.800263514051369,36
+8,The Catcher in the Rye,J.D. Salinger,2.6261040799441315,36
+20,"Mockingjay (The Hunger Games, #3)",Suzanne Collins,2.520093081218949,36
+56,"Breaking Dawn (Twilight, #4)",Stephenie Meyer,2.513031943905806,36
+62,"The Golden Compass (His Dark Materials, #1)",Philip Pullman,2.463103505118017,36
+13,1984,"George Orwell, Erich Fromm, Celâl Üster",1.549566113386765,167
+131,The Grapes of Wrath,John Steinbeck,1.370723963599057,167
+55,Brave New World,Aldous Huxley,1.3643425139359164,167
+65,Slaughterhouse-Five,Kurt Vonnegut Jr.,1.3554346023620827,167
+162,The Stranger,"Albert Camus, Matthew    Ward",1.3498850612546018,167
+32,Of Mice and Men,John Steinbeck,3.106270696291121,169
+13,1984,"George Orwell, Erich Fromm, Celâl Üster",2.508746550213437,169
+154,Macbeth,William Shakespeare,2.4703486373966452,169
+22,The Lovely Bones,Alice Sebold,2.4471624372072407,169
+100,The Poisonwood Bible,Barbara Kingsolver,2.2894357855857046,169
+61,The Girl on the Train,Paula Hawkins,3.504737787165823,173
+5,The Great Gatsby,F. Scott Fitzgerald,2.5667168962162514,173
+144,"Unbroken: A World War II Story of Survival, Resilience, and Redemption",Laura Hillenbrand,2.4211539107733064,173
+60,The Curious Incident of the Dog in the Night-Time,Mark Haddon,2.3156782428987093,173
+190,Wild: From Lost to Found on the Pacific Crest Trail,Cheryl Strayed,2.190416749298438,173
+100,The Poisonwood Bible,Barbara Kingsolver,3.278084267186591,174
+57,The Secret Life of Bees,Sue Monk Kidd,3.1403290196109075,174
+46,Water for Elephants,Sara Gruen,2.709129473674981,174
+118,The Joy Luck Club,Amy Tan,2.4632517492316266,174
+119,The Handmaid's Tale,Margaret Atwood,2.1696735966350644,174
+43,Jane Eyre,"Charlotte Brontë, Michael Mason",2.8142606133178396,175
+63,Wuthering Heights,"Emily Brontë, Richard J. Dunn",1.780911694812861,175
+100,The Poisonwood Bible,Barbara Kingsolver,1.716820626669955,175
+118,The Joy Luck Club,Amy Tan,1.6078563374370123,175
+42,"Little Women (Little Women, #1)",Louisa May Alcott,1.5323525566383367,175
+22,The Lovely Bones,Alice Sebold,3.1161123615773483,177
+45,Life of Pi,Yann Martel,2.944698749221746,177
+31,The Help,Kathryn Stockett,2.7529115401712403,177
+119,The Handmaid's Tale,Margaret Atwood,2.1321568792286905,177
+32,Of Mice and Men,John Steinbeck,1.9443935208293157,177
+9,"Angels & Demons  (Robert Langdon, #1)",Dan Brown,2.10251999744631,176
+7,The Hobbit,J.R.R. Tolkien,2.0275956292637773,176
+19,"The Fellowship of the Ring (The Lord of the Rings, #1)",J.R.R. Tolkien,1.8887913226993527,176
+233,Love in the Time of Cholera,"Gabriel García Márquez, Edith Grossman",1.620874446648554,176
+121,Lolita,"Vladimir Nabokov, Craig Raine",1.5655845763563918,176
+32,Of Mice and Men,John Steinbeck,2.111834855973466,180
+14,Animal Farm,George Orwell,1.5425670282273443,180
+13,1984,"George Orwell, Erich Fromm, Celâl Üster",1.4373639803388683,180
+115,Middlesex,Jeffrey Eugenides,1.421505618513265,180
+155,"The Two Towers (The Lord of the Rings, #2)",J.R.R. Tolkien,1.4145526638237684,180
+115,Middlesex,Jeffrey Eugenides,2.8929215297940267,178
+45,Life of Pi,Yann Martel,2.1620962467852274,178
+212,Atonement,Ian McEwan,2.1509675994619095,178
+233,Love in the Time of Cholera,"Gabriel García Márquez, Edith Grossman",2.0927670989465055,178
+101,Me Talk Pretty One Day,David Sedaris,1.9768732419890733,178
+106,Bossypants,Tina Fey,2.26531327230025,183
+45,Life of Pi,Yann Martel,1.8283646548021593,183
+104,The Road,Cormac McCarthy,1.7145982257764119,183
+534,When You Are Engulfed in Flames,David Sedaris,1.6911319039546278,183
+82,Into the Wild,Jon Krakauer,1.6574067796991327,183
+130,The Old Man and the Sea,Ernest Hemingway,1.6216564616141376,171
+177,Crime and Punishment,"Fyodor Dostoyevsky, David McDuff",1.5672575545939469,171
+131,The Grapes of Wrath,John Steinbeck,1.472042270887089,171
+116,The Adventures of Tom Sawyer,"Mark Twain, Guy Cardwell, John Seelye",1.4127012220501234,171
+180,Siddhartha,"Hermann Hesse, Hilda Rosner",1.3653202968539004,171
+4,To Kill a Mockingbird,Harper Lee,2.911286630291644,184
+27,"Harry Potter and the Half-Blood Prince (Harry Potter, #6)","J.K. Rowling, Mary GrandPré",2.3346728231042504,184
+101,Me Talk Pretty One Day,David Sedaris,2.3052415487670537,184
+21,"Harry Potter and the Order of the Phoenix (Harry Potter, #5)","J.K. Rowling, Mary GrandPré",2.270956261486735,184
+25,"Harry Potter and the Deathly Hallows (Harry Potter, #7)","J.K. Rowling, Mary GrandPré",2.2581016444563895,184
+55,Brave New World,Aldous Huxley,1.9635655266758882,185
+4,To Kill a Mockingbird,Harper Lee,1.929982444649071,185
+39,"A Game of Thrones (A Song of Ice and Fire, #1)",George R.R. Martin,1.9256708115700465,185
+45,Life of Pi,Yann Martel,1.9198976927927596,185
+32,Of Mice and Men,John Steinbeck,1.7047029030324867,185
+23,"Harry Potter and the Chamber of Secrets (Harry Potter, #2)","J.K. Rowling, Mary GrandPré",3.9608153471129524,187
+22,The Lovely Bones,Alice Sebold,3.253644002811301,187
+10,Pride and Prejudice,Jane Austen,2.9221548093027097,187
+100,The Poisonwood Bible,Barbara Kingsolver,2.9183023581782543,187
+87,Night (The Night Trilogy #1),"Elie Wiesel, Marion Wiesel",2.722301124353203,187
+63,Wuthering Heights,"Emily Brontë, Richard J. Dunn",2.402169025305612,189
+15,The Diary of a Young Girl,"Anne Frank, Eleanor Roosevelt, B.M. Mooyaart-Doubleday",2.23759561118561,189
+28,Lord of the Flies,William Golding,2.176879042144125,189
+232,"The Gunslinger (The Dark Tower, #1)",Stephen King,2.068405028019076,189
+32,Of Mice and Men,John Steinbeck,1.9927024963144537,189
+7,The Hobbit,J.R.R. Tolkien,3.658873268146618,168
+25,"Harry Potter and the Deathly Hallows (Harry Potter, #7)","J.K. Rowling, Mary GrandPré",3.445455900824155,168
+189,"The Lord of the Rings (The Lord of the Rings, #1-3)",J.R.R. Tolkien,1.9186370560879746,168
+37,"The Lion, the Witch, and the Wardrobe (Chronicles of Narnia, #1)",C.S. Lewis,1.6465606841428808,168
+104,The Road,Cormac McCarthy,1.4633768534293017,168
+353,Othello,William Shakespeare,2.3316694402575076,190
+32,Of Mice and Men,John Steinbeck,2.2430115971565865,190
+48,Fahrenheit 451,Ray Bradbury,2.231227934236828,190
+65,Slaughterhouse-Five,Kurt Vonnegut Jr.,1.9264587062586074,190
+79,The Odyssey,"Homer, Robert Fagles, E.V. Rieu, Frédéric Mugler, Bernard Knox",1.8580294795367671,190
+26,"The Da Vinci Code (Robert Langdon, #2)",Dan Brown,1.6040116230377666,106
+35,The Alchemist,"Paulo Coelho, Alan R. Clarke",1.084784912570043,106
+67,A Thousand Splendid Suns,Khaled Hosseini,0.9406054837926495,106
+4,To Kill a Mockingbird,Harper Lee,0.7985712165502468,106
+33,Memoirs of a Geisha,Arthur Golden,0.7798871519860121,106
+5,The Great Gatsby,F. Scott Fitzgerald,3.283545251459354,191
+55,Brave New World,Aldous Huxley,2.796290690289211,191
+27,"Harry Potter and the Half-Blood Prince (Harry Potter, #6)","J.K. Rowling, Mary GrandPré",2.618546615306666,191
+23,"Harry Potter and the Chamber of Secrets (Harry Potter, #2)","J.K. Rowling, Mary GrandPré",2.5641858234691184,191
+87,Night (The Night Trilogy #1),"Elie Wiesel, Marion Wiesel",1.9543312677835727,191
+55,Brave New World,Aldous Huxley,3.062252905846951,194
+5,The Great Gatsby,F. Scott Fitzgerald,2.9987291501391407,194
+48,Fahrenheit 451,Ray Bradbury,2.574664786441122,194
+117,"A Wrinkle in Time (A Wrinkle in Time Quintet, #1)",Madeleine L'Engle,2.243328018529534,194
+129,One Flew Over the Cuckoo's Nest,Ken Kesey,1.9559525132746984,194
+372,Dress Your Family in Corduroy and Denim,David Sedaris,1.642452782539545,195
+75,"Bridget Jones's Diary (Bridget Jones, #1)",Helen Fielding,1.5184573429451222,195
+344,Naked,David Sedaris,1.4997354591609562,195
+115,Middlesex,Jeffrey Eugenides,1.4942252748797116,195
+47,The Book Thief,Markus Zusak,1.4032102963866664,195
+4,To Kill a Mockingbird,Harper Lee,2.468127918636567,196
+14,Animal Farm,George Orwell,2.415392440186737,196
+76,Sense and Sensibility,"Jane Austen, Tony Tanner, Ros Ballaster",2.2497321264311485,196
+48,Fahrenheit 451,Ray Bradbury,2.219879052029167,196
+171,Emma,"Jane Austen, Fiona Stafford",1.8729217562987501,196
+13,1984,"George Orwell, Erich Fromm, Celâl Üster",2.0330244986871326,197
+94,One Hundred Years of Solitude,"Gabriel García Márquez, Gregory Rabassa",1.6267360230398054,197
+33,Memoirs of a Geisha,Arthur Golden,1.4666678073298307,197
+155,"The Two Towers (The Lord of the Rings, #2)",J.R.R. Tolkien,1.4218211880716731,197
+201,"The Lost Symbol (Robert Langdon, #3)",Dan Brown,1.4202604370300471,197
+1,"The Hunger Games (The Hunger Games, #1)",Suzanne Collins,3.067829264827855,199
+32,Of Mice and Men,John Steinbeck,2.1968764315941924,199
+60,The Curious Incident of the Dog in the Night-Time,Mark Haddon,1.8213019876298326,199
+36,"The Giver (The Giver, #1)",Lois Lowry,1.708873745629412,199
+118,The Joy Luck Club,Amy Tan,1.5936660502127806,199
+60,The Curious Incident of the Dog in the Night-Time,Mark Haddon,3.5450632177102186,179
+22,The Lovely Bones,Alice Sebold,2.489547369479373,179
+38,The Time Traveler's Wife,Audrey Niffenegger,2.4158983650140806,179
+119,The Handmaid's Tale,Margaret Atwood,1.9622474587440115,179
+100,The Poisonwood Bible,Barbara Kingsolver,1.9000337595720942,179
+7,The Hobbit,J.R.R. Tolkien,3.0117143134889126,10
+100,The Poisonwood Bible,Barbara Kingsolver,2.3791861975554305,10
+43,Jane Eyre,"Charlotte Brontë, Michael Mason",2.2793649596481864,10
+30,Gone Girl,Gillian Flynn,2.123078663358243,10
+189,"The Lord of the Rings (The Lord of the Rings, #1-3)",J.R.R. Tolkien,2.1228979632845286,10
+79,The Odyssey,"Homer, Robert Fagles, E.V. Rieu, Frédéric Mugler, Bernard Knox",3.2712977167876898,202
+85,The Giving Tree,Shel Silverstein,2.798512008054349,202
+102,Where the Wild Things Are,Maurice Sendak,2.488471938968326,202
+71,Frankenstein,"Mary Wollstonecraft Shelley, Percy Bysshe Shelley, Maurice Hindle",2.3237640359624296,202
+353,Othello,William Shakespeare,2.2523236618350406,202
+43,Jane Eyre,"Charlotte Brontë, Michael Mason",2.6348384990372264,203
+1821,"Fearless Fourteen (Stephanie Plum, #14)",Janet Evanovich,2.5941030577629505,203
+31,The Help,Kathryn Stockett,2.5310592107800796,203
+1959,"Finger Lickin' Fifteen (Stephanie Plum, #15)",Janet Evanovich,2.3699964067064396,203
+42,"Little Women (Little Women, #1)",Louisa May Alcott,2.257558754057393,203
+177,Crime and Punishment,"Fyodor Dostoyevsky, David McDuff",2.844166129355761,204
+248,A Midsummer Night's Dream,"William Shakespeare, Barbara A. Mowat, Paul Werstine, Catherine Belsey",2.6070147116366,204
+213,The Metamorphosis,"Franz Kafka, Stanley Corngold",2.588391091475381,204
+264,The Sun Also Rises,Ernest Hemingway,2.3417942201125865,204
+353,Othello,William Shakespeare,2.299695440745917,204
+11,The Kite Runner,Khaled Hosseini,2.2178183302047345,205
+129,One Flew Over the Cuckoo's Nest,Ken Kesey,2.1929288517155316,205
+130,The Old Man and the Sea,Ernest Hemingway,2.1634346330826464,205
+55,Brave New World,Aldous Huxley,2.0565986978360216,205
+177,Crime and Punishment,"Fyodor Dostoyevsky, David McDuff",1.8970736614448114,205
+36,"The Giver (The Giver, #1)",Lois Lowry,2.7746339617377007,207
+8,The Catcher in the Rye,J.D. Salinger,2.062238463319632,207
+55,Brave New World,Aldous Huxley,2.0149720461873155,207
+10,Pride and Prejudice,Jane Austen,2.0132846951906553,207
+28,Lord of the Flies,William Golding,1.9475909989372162,207
+101,Me Talk Pretty One Day,David Sedaris,2.380952603339027,206
+60,The Curious Incident of the Dog in the Night-Time,Mark Haddon,2.233101645290936,206
+119,The Handmaid's Tale,Margaret Atwood,2.226309406439021,206
+59,Charlotte's Web,"E.B. White, Garth Williams, Rosemary Wells",2.023916889770925,206
+115,Middlesex,Jeffrey Eugenides,2.0171338571791764,206
+172,Anna Karenina,"Leo Tolstoy, Louise Maude, Leo Tolstoj, Aylmer Maude",2.5856460923035662,210
+121,Lolita,"Vladimir Nabokov, Craig Raine",2.579785648631043,210
+35,The Alchemist,"Paulo Coelho, Alan R. Clarke",2.388896661981131,210
+180,Siddhartha,"Hermann Hesse, Hilda Rosner",2.3711467013663317,210
+65,Slaughterhouse-Five,Kurt Vonnegut Jr.,2.2856681880214644,210
+154,Macbeth,William Shakespeare,4.473711847537503,212
+25,"Harry Potter and the Deathly Hallows (Harry Potter, #7)","J.K. Rowling, Mary GrandPré",3.0962241033440896,212
+13,1984,"George Orwell, Erich Fromm, Celâl Üster",2.8060630481170183,212
+19,"The Fellowship of the Ring (The Lord of the Rings, #1)",J.R.R. Tolkien,2.435752559078149,212
+773,The Taming of the Shrew,William Shakespeare,1.7712180579251868,212
+55,Brave New World,Aldous Huxley,2.400468795465316,214
+113,Catch-22,Joseph Heller,2.3611029930200784,214
+129,One Flew Over the Cuckoo's Nest,Ken Kesey,2.0580431525199048,214
+177,Crime and Punishment,"Fyodor Dostoyevsky, David McDuff",1.837566417748524,214
+225,East of Eden,John Steinbeck,1.7263228442151708,214
+13,1984,"George Orwell, Erich Fromm, Celâl Üster",3.00620151464513,219
+94,One Hundred Years of Solitude,"Gabriel García Márquez, Gregory Rabassa",2.5488524347583845,219
+65,Slaughterhouse-Five,Kurt Vonnegut Jr.,2.431035312594316,219
+28,Lord of the Flies,William Golding,2.3807648805157133,219
+80,The Little Prince,"Antoine de Saint-Exupéry, Richard Howard, Dom Marcos Barbosa, Melina Karakosta",2.187645122231995,219
+54,"The Hitchhiker's Guide to the Galaxy (Hitchhiker's Guide to the Galaxy, #1)",Douglas Adams,2.236572344415698,220
+101,Me Talk Pretty One Day,David Sedaris,1.8429451617649755,220
+65,Slaughterhouse-Five,Kurt Vonnegut Jr.,1.8391318079514727,220
+239,World War Z: An Oral History of the Zombie War,Max Brooks,1.7011038035958421,220
+196,Fight Club,Chuck Palahniuk,1.6779830257875055,220
+22,The Lovely Bones,Alice Sebold,3.564062605230194,223
+32,Of Mice and Men,John Steinbeck,2.467054404114449,223
+198,The Color Purple,Alice Walker,2.1168804418895704,223
+344,Naked,David Sedaris,2.1118818225178013,223
+212,Atonement,Ian McEwan,2.052415560270916,223
+70,"Ender's Game (Ender's Saga, #1)",Orson Scott Card,3.7529320636581827,228
+13,1984,"George Orwell, Erich Fromm, Celâl Üster",2.9665043692506563,228
+32,Of Mice and Men,John Steinbeck,2.488632963737019,228
+37,"The Lion, the Witch, and the Wardrobe (Chronicles of Narnia, #1)",C.S. Lewis,2.389683853718969,228
+55,Brave New World,Aldous Huxley,2.3221734185758236,228
+46,Water for Elephants,Sara Gruen,3.8049664451088945,229
+108,"Confessions of a Shopaholic (Shopaholic, #1)",Sophie Kinsella,2.3362920594785552,229
+9,"Angels & Demons  (Robert Langdon, #1)",Dan Brown,2.2361549188593064,229
+45,Life of Pi,Yann Martel,2.107040197258153,229
+100,The Poisonwood Bible,Barbara Kingsolver,1.9961568482646792,229
+47,The Book Thief,Markus Zusak,4.270540438105118,230
+43,Jane Eyre,"Charlotte Brontë, Michael Mason",2.317549318546931,230
+22,The Lovely Bones,Alice Sebold,2.183978505301999,230
+267,The Nightingale,Kristin Hannah,2.1833685730770735,230
+119,The Handmaid's Tale,Margaret Atwood,2.1645475514790764,230
+113,Catch-22,Joseph Heller,2.5026925231135624,232
+55,Brave New World,Aldous Huxley,2.448742334392553,232
+162,The Stranger,"Albert Camus, Matthew    Ward",2.2601345580736227,232
+121,Lolita,"Vladimir Nabokov, Craig Raine",2.2241765798596624,232
+129,One Flew Over the Cuckoo's Nest,Ken Kesey,2.142322389213379,232
+87,Night (The Night Trilogy #1),"Elie Wiesel, Marion Wiesel",2.4874516177080164,233
+85,The Giving Tree,Shel Silverstein,2.414281077836685,233
+125,Hamlet,"William Shakespeare, Richard Andrews, Rex Gibson",2.2537620156173643,233
+178,The Bell Jar,Sylvia Plath,2.0700247392663553,233
+154,Macbeth,William Shakespeare,2.023114412481015,233
+5,The Great Gatsby,F. Scott Fitzgerald,1.5247999327034245,42
+13,1984,"George Orwell, Erich Fromm, Celâl Üster",1.494590250087588,42
+177,Crime and Punishment,"Fyodor Dostoyevsky, David McDuff",1.329967916818061,42
+121,Lolita,"Vladimir Nabokov, Craig Raine",1.276002996861405,42
+65,Slaughterhouse-Five,Kurt Vonnegut Jr.,1.2263048685088036,42
+28,Lord of the Flies,William Golding,3.4966915299467276,237
+57,The Secret Life of Bees,Sue Monk Kidd,3.1365648659404832,237
+100,The Poisonwood Bible,Barbara Kingsolver,2.790503584513084,237
+75,"Bridget Jones's Diary (Bridget Jones, #1)",Helen Fielding,2.412574327588503,237
+29,Romeo and Juliet,"William Shakespeare, Robert           Jackson",2.3394139581395,237
+165,"A Feast for Crows (A Song of Ice and Fire, #4)",George R.R. Martin,2.7349281191028703,239
+45,Life of Pi,Yann Martel,1.989252987004065,239
+43,Jane Eyre,"Charlotte Brontë, Michael Mason",1.8879796815865666,239
+161,"The Return of the King (The Lord of the Rings, #3)",J.R.R. Tolkien,1.882751809471488,239
+133,"Anne of Green Gables (Anne of Green Gables, #1)",L.M. Montgomery,1.863201593070225,239
+31,The Help,Kathryn Stockett,4.4318899588549305,240
+25,"Harry Potter and the Deathly Hallows (Harry Potter, #7)","J.K. Rowling, Mary GrandPré",4.091066737508101,240
+33,Memoirs of a Geisha,Arthur Golden,2.9962037829063757,240
+75,"Bridget Jones's Diary (Bridget Jones, #1)",Helen Fielding,2.2808230853622598,240
+11,The Kite Runner,Khaled Hosseini,2.081946445913015,240
+23,"Harry Potter and the Chamber of Secrets (Harry Potter, #2)","J.K. Rowling, Mary GrandPré",2.8064487967229517,245
+25,"Harry Potter and the Deathly Hallows (Harry Potter, #7)","J.K. Rowling, Mary GrandPré",2.6775974038056676,245
+7,The Hobbit,J.R.R. Tolkien,2.3841515317651876,245
+58,The Adventures of Huckleberry Finn,"Mark Twain, John Seelye, Guy Cardwell",2.2325586603312457,245
+15,The Diary of a Young Girl,"Anne Frank, Eleanor Roosevelt, B.M. Mooyaart-Doubleday",2.155093820190483,245
+35,The Alchemist,"Paulo Coelho, Alan R. Clarke",2.284162241490543,242
+80,The Little Prince,"Antoine de Saint-Exupéry, Richard Howard, Dom Marcos Barbosa, Melina Karakosta",2.1227948765709748,242
+189,"The Lord of the Rings (The Lord of the Rings, #1-3)",J.R.R. Tolkien,1.9712759662884294,242
+79,The Odyssey,"Homer, Robert Fagles, E.V. Rieu, Frédéric Mugler, Bernard Knox",1.942775138743471,242
+58,The Adventures of Huckleberry Finn,"Mark Twain, John Seelye, Guy Cardwell",1.863419923752483,242
+115,Middlesex,Jeffrey Eugenides,3.0424138747424365,247
+25,"Harry Potter and the Deathly Hallows (Harry Potter, #7)","J.K. Rowling, Mary GrandPré",2.9187999597602947,247
+104,The Road,Cormac McCarthy,2.621650080696434,247
+178,The Bell Jar,Sylvia Plath,2.588860298862349,247
+121,Lolita,"Vladimir Nabokov, Craig Raine",2.549426216206215,247
+126,Dune (Dune Chronicles #1),Frank Herbert,2.0607659175838533,246
+141,The Martian,Andy Weir,2.039124519058463,246
+167,"American Gods (American Gods, #1)",Neil Gaiman,1.9721069890076877,246
+11,The Kite Runner,Khaled Hosseini,1.8168291124654006,246
+35,The Alchemist,"Paulo Coelho, Alan R. Clarke",1.7991455354320283,246
+11,The Kite Runner,Khaled Hosseini,4.285180182932091,248
+33,Memoirs of a Geisha,Arthur Golden,3.2174873240963557,248
+38,The Time Traveler's Wife,Audrey Niffenegger,3.092417116783802,248
+32,Of Mice and Men,John Steinbeck,2.991663191519488,248
+42,"Little Women (Little Women, #1)",Louisa May Alcott,2.8358715346757033,248
+46,Water for Elephants,Sara Gruen,2.8036805270120757,250
+8,The Catcher in the Rye,J.D. Salinger,2.733710778583967,250
+69,"Insurgent (Divergent, #2)",Veronica Roth,2.2647696833899778,250
+13,1984,"George Orwell, Erich Fromm, Celâl Üster",2.219256038937568,250
+42,"Little Women (Little Women, #1)",Louisa May Alcott,2.0193070601939516,250
+14,Animal Farm,George Orwell,3.2119356817006253,253
+115,Middlesex,Jeffrey Eugenides,2.7694683953105814,253
+56,"Breaking Dawn (Twilight, #4)",Stephenie Meyer,2.3262239435882117,253
+38,The Time Traveler's Wife,Audrey Niffenegger,2.1578858960398173,253
+104,The Road,Cormac McCarthy,2.1323691875632487,253
+11,The Kite Runner,Khaled Hosseini,3.0621613222225155,255
+65,Slaughterhouse-Five,Kurt Vonnegut Jr.,1.8994576740343267,255
+94,One Hundred Years of Solitude,"Gabriel García Márquez, Gregory Rabassa",1.775177258167797,255
+101,Me Talk Pretty One Day,David Sedaris,1.6948092888717292,255
+35,The Alchemist,"Paulo Coelho, Alan R. Clarke",1.6827758646690119,255
+43,Jane Eyre,"Charlotte Brontë, Michael Mason",2.5234262193781736,256
+32,Of Mice and Men,John Steinbeck,2.423901015745177,256
+85,The Giving Tree,Shel Silverstein,2.2064785911878726,256
+81,The Glass Castle,Jeannette Walls,2.035583323660167,256
+131,The Grapes of Wrath,John Steinbeck,1.8454153028002904,256
+130,The Old Man and the Sea,Ernest Hemingway,2.040796084684151,257
+213,The Metamorphosis,"Franz Kafka, Stanley Corngold",1.9653106754493037,257
+129,One Flew Over the Cuckoo's Nest,Ken Kesey,1.9618561726037727,257
+5,The Great Gatsby,F. Scott Fitzgerald,1.9460785983002158,257
+264,The Sun Also Rises,Ernest Hemingway,1.9191903369611685,257
+45,Life of Pi,Yann Martel,3.069917924429285,258
+100,The Poisonwood Bible,Barbara Kingsolver,2.960762664665294,258
+118,The Joy Luck Club,Amy Tan,2.520573930178882,258
+50,Where the Sidewalk Ends,Shel Silverstein,2.3032852138976074,258
+150,The Red Tent,Anita Diamant,2.289795372603695,258
+94,One Hundred Years of Solitude,"Gabriel García Márquez, Gregory Rabassa",1.6770966949335682,238
+180,Siddhartha,"Hermann Hesse, Hilda Rosner",1.546370348335422,238
+130,The Old Man and the Sea,Ernest Hemingway,1.505296558548897,238
+121,Lolita,"Vladimir Nabokov, Craig Raine",1.3858899461344616,238
+95,The Picture of Dorian Gray,"Oscar Wilde, Jeffrey Eugenides",1.2844378578415596,238
+162,The Stranger,"Albert Camus, Matthew    Ward",1.3483966650599746,77
+177,Crime and Punishment,"Fyodor Dostoyevsky, David McDuff",1.305911803946255,77
+213,The Metamorphosis,"Franz Kafka, Stanley Corngold",1.210920111944784,77
+180,Siddhartha,"Hermann Hesse, Hilda Rosner",1.1709673324804477,77
+121,Lolita,"Vladimir Nabokov, Craig Raine",1.1499902817635843,77
+59,Charlotte's Web,"E.B. White, Garth Williams, Rosemary Wells",1.1656215095519267,162
+31,The Help,Kathryn Stockett,1.0831460877372736,162
+15,The Diary of a Young Girl,"Anne Frank, Eleanor Roosevelt, B.M. Mooyaart-Doubleday",1.0528254494544846,162
+117,"A Wrinkle in Time (A Wrinkle in Time Quintet, #1)",Madeleine L'Engle,0.974054930035608,162
+106,Bossypants,Tina Fey,0.936134601557858,162
+5,The Great Gatsby,F. Scott Fitzgerald,4.234696629266934,263
+20,"Mockingjay (The Hunger Games, #3)",Suzanne Collins,2.79741408275519,263
+43,Jane Eyre,"Charlotte Brontë, Michael Mason",2.4333861782810766,263
+372,Dress Your Family in Corduroy and Denim,David Sedaris,2.2803493888515973,263
+54,"The Hitchhiker's Guide to the Galaxy (Hitchhiker's Guide to the Galaxy, #1)",Douglas Adams,1.9300758715167512,263
+125,Hamlet,"William Shakespeare, Richard Andrews, Rex Gibson",2.7969624931617045,264
+15,The Diary of a Young Girl,"Anne Frank, Eleanor Roosevelt, B.M. Mooyaart-Doubleday",2.544556685921377,264
+63,Wuthering Heights,"Emily Brontë, Richard J. Dunn",2.438100584206583,264
+76,Sense and Sensibility,"Jane Austen, Tony Tanner, Ros Ballaster",2.33253793704342,264
+7,The Hobbit,J.R.R. Tolkien,1.9315540982948407,264
+64,My Sister's Keeper,Jodi Picoult,2.487578056635129,265
+47,The Book Thief,Markus Zusak,2.139785629229593,265
+124,Room,Emma Donoghue,2.0004007132556803,265
+104,The Road,Cormac McCarthy,1.797818026022216,265
+119,The Handmaid's Tale,Margaret Atwood,1.7220254641792698,265
+26,"The Da Vinci Code (Robert Langdon, #2)",Dan Brown,1.4514264813651971,155
+15,The Diary of a Young Girl,"Anne Frank, Eleanor Roosevelt, B.M. Mooyaart-Doubleday",1.402104323296801,155
+33,Memoirs of a Geisha,Arthur Golden,1.3819856657930547,155
+45,Life of Pi,Yann Martel,1.2156050330016637,155
+95,The Picture of Dorian Gray,"Oscar Wilde, Jeffrey Eugenides",1.0985337370181851,155
+43,Jane Eyre,"Charlotte Brontë, Michael Mason",2.634272501053491,269
+212,Atonement,Ian McEwan,2.1072934013106788,269
+45,Life of Pi,Yann Martel,2.0244848946739,269
+63,Wuthering Heights,"Emily Brontë, Richard J. Dunn",1.9797142020995742,269
+172,Anna Karenina,"Leo Tolstoy, Louise Maude, Leo Tolstoj, Aylmer Maude",1.512814189736224,269
+98,"The Girl Who Played with Fire (Millennium, #2)","Stieg Larsson, Reg Keeland",2.172765298983181,101
+33,Memoirs of a Geisha,Arthur Golden,1.9850417920495667,101
+22,The Lovely Bones,Alice Sebold,1.9387738274144444,101
+106,Bossypants,Tina Fey,1.845569043135147,101
+26,"The Da Vinci Code (Robert Langdon, #2)",Dan Brown,1.7700797775024624,101
+28,Lord of the Flies,William Golding,3.68634234981673,274
+58,The Adventures of Huckleberry Finn,"Mark Twain, John Seelye, Guy Cardwell",3.4447970545774,274
+119,The Handmaid's Tale,Margaret Atwood,3.3433028560405877,274
+80,The Little Prince,"Antoine de Saint-Exupéry, Richard Howard, Dom Marcos Barbosa, Melina Karakosta",3.3383001772999092,274
+189,"The Lord of the Rings (The Lord of the Rings, #1-3)",J.R.R. Tolkien,3.241260249153997,274
+46,Water for Elephants,Sara Gruen,3.197278949516799,271
+38,The Time Traveler's Wife,Audrey Niffenegger,2.910354588225285,271
+81,The Glass Castle,Jeannette Walls,2.3304334202119326,271
+115,Middlesex,Jeffrey Eugenides,2.325771917779734,271
+47,The Book Thief,Markus Zusak,2.245019263916186,271
+43,Jane Eyre,"Charlotte Brontë, Michael Mason",3.3237359584742503,276
+5,The Great Gatsby,F. Scott Fitzgerald,2.695165469015677,276
+45,Life of Pi,Yann Martel,2.1252728497302256,276
+9,"Angels & Demons  (Robert Langdon, #1)",Dan Brown,1.9178722716911214,276
+183,"Clockwork Angel (The Infernal Devices, #1)",Cassandra Clare,1.8009180196058372,276
+5,The Great Gatsby,F. Scott Fitzgerald,1.8068590613232633,278
+231,Sarah's Key,Tatiana de Rosnay,1.7496890531970635,278
+100,The Poisonwood Bible,Barbara Kingsolver,1.6947575141569058,278
+64,My Sister's Keeper,Jodi Picoult,1.6160500720411628,278
+185,The Night Circus,Erin Morgenstern,1.5682299246730225,278
+25,"Harry Potter and the Deathly Hallows (Harry Potter, #7)","J.K. Rowling, Mary GrandPré",3.411113156218765,21
+80,The Little Prince,"Antoine de Saint-Exupéry, Richard Howard, Dom Marcos Barbosa, Melina Karakosta",1.5416055780596696,21
+9,"Angels & Demons  (Robert Langdon, #1)",Dan Brown,1.5191857380000477,21
+5,The Great Gatsby,F. Scott Fitzgerald,1.4436669788369736,21
+13,1984,"George Orwell, Erich Fromm, Celâl Üster",1.401382985937567,21
+67,A Thousand Splendid Suns,Khaled Hosseini,2.7266951056549282,283
+111,The Memory Keeper's Daughter,Kim Edwards,2.593650787710258,283
+118,The Joy Luck Club,Amy Tan,2.403896612761754,283
+15,The Diary of a Young Girl,"Anne Frank, Eleanor Roosevelt, B.M. Mooyaart-Doubleday",2.303647836815036,283
+5,The Great Gatsby,F. Scott Fitzgerald,2.1275205546821083,283
+126,Dune (Dune Chronicles #1),Frank Herbert,2.292824212730727,285
+70,"Ender's Game (Ender's Saga, #1)",Orson Scott Card,2.018496267476702,285
+189,"The Lord of the Rings (The Lord of the Rings, #1-3)",J.R.R. Tolkien,1.9533391995369755,285
+4,To Kill a Mockingbird,Harper Lee,1.7177672981986631,285
+30,Gone Girl,Gillian Flynn,1.629841445327219,285
+176,It,Stephen King,3.2768542321376977,286
+243,Misery,Stephen King,2.9417488861672827,286
+305,Pet Sematary,Stephen King,2.6887918882385766,286
+553,Needful Things,Stephen King,2.3248544523809285,286
+670,The Dead Zone,Stephen King,2.1804652458863263,286
+43,Jane Eyre,"Charlotte Brontë, Michael Mason",2.6866523224558625,279
+5,The Great Gatsby,F. Scott Fitzgerald,2.1774796163314725,279
+42,"Little Women (Little Women, #1)",Louisa May Alcott,1.8704103859779433,279
+63,Wuthering Heights,"Emily Brontë, Richard J. Dunn",1.7738438613370937,279
+322,Neverwhere,Neil Gaiman,1.6186937083709856,279
+18,"Harry Potter and the Prisoner of Azkaban (Harry Potter, #3)","J.K. Rowling, Mary GrandPré, Rufus Beck",2.5240632046110267,131
+24,"Harry Potter and the Goblet of Fire (Harry Potter, #4)","J.K. Rowling, Mary GrandPré",2.4953726434054184,131
+4,To Kill a Mockingbird,Harper Lee,1.4386361553342688,131
+8,The Catcher in the Rye,J.D. Salinger,1.4318360877385978,131
+35,The Alchemist,"Paulo Coelho, Alan R. Clarke",1.4056615058748165,131
+283,"Good Omens: The Nice and Accurate Prophecies of Agnes Nutter, Witch","Terry Pratchett, Neil Gaiman",4.578404214579128,287
+2881,"Making Money (Discworld, #36; Moist Von Lipwig, #2)",Terry Pratchett,3.9715327590333303,287
+3654,"Unseen Academicals (Discworld, #37; Rincewind #8)",Terry Pratchett,3.1459468675795015,287
+3462,"Snuff (Discworld, #39; City Watch #8)",Terry Pratchett,2.908135870568184,287
+167,"American Gods (American Gods, #1)",Neil Gaiman,2.7473414714237103,287
+521,"The Lincoln Lawyer (Mickey Haller, #1; Harry Bosch Universe, #16)",Michael Connelly,2.4795607334186163,284
+2384,"The Fifth Witness (Mickey Haller, #5; Harry Bosch Universe, #20)",Michael Connelly,1.736410822842682,284
+2596,"The Reversal (Harry Bosch, #16; Mickey Haller, #4; Harry Bosch Universe, #19)",Michael Connelly,1.687225968377335,284
+2639,"The Brass Verdict (Harry Bosch, #14; Mickey Haller, #2; Harry Bosch Universe, #17)",Michael Connelly,1.6523427952371625,284
+1607,"The Poet (Jack McEvoy, #1; Harry Bosch Universe, #5)",Michael Connelly,1.6066182687978934,284
+722,"The Shadow Rising (Wheel of Time, #4)",Robert Jordan,4.966384121636451,289
+39,"A Game of Thrones (A Song of Ice and Fire, #1)",George R.R. Martin,4.3018700277425825,289
+960,"The Gathering Storm (Wheel of Time, #12)","Robert Jordan, Brandon Sanderson",3.7827251651115525,289
+988,"Towers of Midnight (Wheel of Time, #13)","Robert Jordan, Brandon Sanderson",3.4121958887545483,289
+62,"The Golden Compass (His Dark Materials, #1)",Philip Pullman,2.79277868633567,289
+125,Hamlet,"William Shakespeare, Richard Andrews, Rex Gibson",1.964480610731915,243
+154,Macbeth,William Shakespeare,1.8343900765967953,243
+80,The Little Prince,"Antoine de Saint-Exupéry, Richard Howard, Dom Marcos Barbosa, Melina Karakosta",1.655685807010554,243
+67,A Thousand Splendid Suns,Khaled Hosseini,1.5969488371182974,243
+119,The Handmaid's Tale,Margaret Atwood,1.5320488249166129,243
+25,"Harry Potter and the Deathly Hallows (Harry Potter, #7)","J.K. Rowling, Mary GrandPré",2.466048407927435,296
+32,Of Mice and Men,John Steinbeck,2.285091530255976,296
+15,The Diary of a Young Girl,"Anne Frank, Eleanor Roosevelt, B.M. Mooyaart-Doubleday",2.1518995040167184,296
+28,Lord of the Flies,William Golding,2.1369303603860192,296
+237,Carrie,Stephen King,2.126494299366516,296
+4,To Kill a Mockingbird,Harper Lee,1.766339651261289,297
+54,"The Hitchhiker's Guide to the Galaxy (Hitchhiker's Guide to the Galaxy, #1)",Douglas Adams,1.437803940034235,297
+11,The Kite Runner,Khaled Hosseini,1.4329054080517762,297
+19,"The Fellowship of the Ring (The Lord of the Rings, #1)",J.R.R. Tolkien,1.3774094591578017,297
+55,Brave New World,Aldous Huxley,1.3571637429208405,297
+161,"The Return of the King (The Lord of the Rings, #3)",J.R.R. Tolkien,3.421700796273745,215
+42,"Little Women (Little Women, #1)",Louisa May Alcott,2.30076218246294,215
+85,The Giving Tree,Shel Silverstein,2.0665783330403844,215
+168,The Stand,"Stephen King, Bernie Wrightson",2.0475232873217424,215
+72,The Shining (The Shining #1),Stephen King,1.9707925399332198,215
+65,Slaughterhouse-Five,Kurt Vonnegut Jr.,3.153520131882998,298
+115,Middlesex,Jeffrey Eugenides,2.2676698423354726,298
+45,Life of Pi,Yann Martel,2.173998700741316,298
+372,Dress Your Family in Corduroy and Denim,David Sedaris,2.003304576429937,298
+344,Naked,David Sedaris,2.002084010467537,298
+1337,"Going Postal (Discworld, #33; Moist von Lipwig, #1)",Terry Pratchett,3.096522730280298,301
+2271,"Feet of Clay (Discworld, #19; City Watch, #3)",Terry Pratchett,2.9747460020833723,301
+25,"Harry Potter and the Deathly Hallows (Harry Potter, #7)","J.K. Rowling, Mary GrandPré",2.910808772182984,301
+2501,"Soul Music (Discworld, #16; Death, #3)",Terry Pratchett,2.7144869749354656,301
+2109,"Sourcery (Discworld, #5; Rincewind #3)",Terry Pratchett,2.661447881132739,301
+43,Jane Eyre,"Charlotte Brontë, Michael Mason",2.2640010833753172,302
+63,Wuthering Heights,"Emily Brontë, Richard J. Dunn",1.9078432668539373,302
+55,Brave New World,Aldous Huxley,1.738967273598929,302
+95,The Picture of Dorian Gray,"Oscar Wilde, Jeffrey Eugenides",1.6633611436854543,302
+180,Siddhartha,"Hermann Hesse, Hilda Rosner",1.393068511147048,302
+141,The Martian,Andy Weir,1.7785376587043062,311
+215,Ready Player One,Ernest Cline,1.4675043385379447,311
+217,"The Devil in the White City: Murder, Magic, and Madness at the Fair That Changed America","Erik Larson, Tony Goldwyn",1.4099813364662632,311
+104,The Road,Cormac McCarthy,1.2221536694751074,311
+60,The Curious Incident of the Dog in the Night-Time,Mark Haddon,1.2161808753844199,311
+55,Brave New World,Aldous Huxley,1.7869436132154028,299
+65,Slaughterhouse-Five,Kurt Vonnegut Jr.,1.7842715219269776,299
+54,"The Hitchhiker's Guide to the Galaxy (Hitchhiker's Guide to the Galaxy, #1)",Douglas Adams,1.6416117263919292,299
+102,Where the Wild Things Are,Maurice Sendak,1.3371760358162705,299
+125,Hamlet,"William Shakespeare, Richard Andrews, Rex Gibson",1.2661103309014226,299
+9,"Angels & Demons  (Robert Langdon, #1)",Dan Brown,2.162676162746367,300
+94,One Hundred Years of Solitude,"Gabriel García Márquez, Gregory Rabassa",1.6252064499454963,300
+10,Pride and Prejudice,Jane Austen,1.602570059961266,300
+95,The Picture of Dorian Gray,"Oscar Wilde, Jeffrey Eugenides",1.2373944170500208,300
+66,Gone with the Wind,Margaret Mitchell,1.2177937184158074,300
+23,"Harry Potter and the Chamber of Secrets (Harry Potter, #2)","J.K. Rowling, Mary GrandPré",2.7670826677366795,110
+55,Brave New World,Aldous Huxley,1.6656850354999047,110
+29,Romeo and Juliet,"William Shakespeare, Robert           Jackson",1.6015545958608342,110
+8,The Catcher in the Rye,J.D. Salinger,1.5594538077080122,110
+5,The Great Gatsby,F. Scott Fitzgerald,1.3828752205857529,110
+553,Needful Things,Stephen King,1.907447047639822,317
+232,"The Gunslinger (The Dark Tower, #1)",Stephen King,1.8863694145277072,317
+670,The Dead Zone,Stephen King,1.8396810976484548,317
+488,The Green Mile,Stephen King,1.7592728865098508,317
+578,Christine,"Stephen King, Marie Milpois",1.7244956552158377,317
+117,"A Wrinkle in Time (A Wrinkle in Time Quintet, #1)",Madeleine L'Engle,2.592656405308786,318
+184,Matilda,"Roald Dahl, Quentin Blake",2.290102086430932,318
+22,The Lovely Bones,Alice Sebold,1.8205266193129441,318
+119,The Handmaid's Tale,Margaret Atwood,1.7589374995418898,318
+372,Dress Your Family in Corduroy and Denim,David Sedaris,1.6752330249234477,318
+65,Slaughterhouse-Five,Kurt Vonnegut Jr.,2.6324713394981667,303
+113,Catch-22,Joseph Heller,2.3839972012571207,303
+177,Crime and Punishment,"Fyodor Dostoyevsky, David McDuff",2.1030559557729287,303
+5,The Great Gatsby,F. Scott Fitzgerald,2.0984453284245026,303
+11,The Kite Runner,Khaled Hosseini,1.9208340443863954,303
+167,"American Gods (American Gods, #1)",Neil Gaiman,3.4005391726620173,319
+322,Neverwhere,Neil Gaiman,2.5479405995548943,319
+283,"Good Omens: The Nice and Accurate Prophecies of Agnes Nutter, Witch","Terry Pratchett, Neil Gaiman",2.498244948423356,319
+65,Slaughterhouse-Five,Kurt Vonnegut Jr.,2.3954135012963675,319
+10,Pride and Prejudice,Jane Austen,2.1264571118679663,319
+21,"Harry Potter and the Order of the Phoenix (Harry Potter, #5)","J.K. Rowling, Mary GrandPré",2.3946265132184124,159
+80,The Little Prince,"Antoine de Saint-Exupéry, Richard Howard, Dom Marcos Barbosa, Melina Karakosta",2.075057381720609,159
+14,Animal Farm,George Orwell,1.9442580754176437,159
+213,The Metamorphosis,"Franz Kafka, Stanley Corngold",1.3873323049919608,159
+94,One Hundred Years of Solitude,"Gabriel García Márquez, Gregory Rabassa",1.3468554544079279,159
+25,"Harry Potter and the Deathly Hallows (Harry Potter, #7)","J.K. Rowling, Mary GrandPré",3.663330683330222,320
+368,"The Subtle Knife (His Dark Materials, #2)",Philip Pullman,2.485076589486199,320
+33,Memoirs of a Geisha,Arthur Golden,2.4549705258610697,320
+63,Wuthering Heights,"Emily Brontë, Richard J. Dunn",2.2757354514263524,320
+480,"The Amber Spyglass (His Dark Materials, #3)",Philip Pullman,2.1614976486922526,320
+33,Memoirs of a Geisha,Arthur Golden,3.898685121247204,325
+43,Jane Eyre,"Charlotte Brontë, Michael Mason",2.9937753283902255,325
+18,"Harry Potter and the Prisoner of Azkaban (Harry Potter, #3)","J.K. Rowling, Mary GrandPré, Rufus Beck",2.686425852049021,325
+60,The Curious Incident of the Dog in the Night-Time,Mark Haddon,2.541545175567053,325
+100,The Poisonwood Bible,Barbara Kingsolver,2.5368903015911903,325
+85,The Giving Tree,Shel Silverstein,2.004160812622675,324
+26,"The Da Vinci Code (Robert Langdon, #2)",Dan Brown,1.8871081015627416,324
+50,Where the Sidewalk Ends,Shel Silverstein,1.738666416908945,324
+59,Charlotte's Web,"E.B. White, Garth Williams, Rosemary Wells",1.6181580779819618,324
+278,A Light in the Attic,Shel Silverstein,1.58856490785233,324
+50,Where the Sidewalk Ends,Shel Silverstein,2.8569566155457804,322
+56,"Breaking Dawn (Twilight, #4)",Stephenie Meyer,2.381499400172819,322
+278,A Light in the Attic,Shel Silverstein,1.9102844647952495,322
+59,Charlotte's Web,"E.B. White, Garth Williams, Rosemary Wells",1.7957392568287094,322
+391,The Lorax,Dr. Seuss,1.5145644421230067,322
+68,The Perks of Being a Wallflower,Stephen Chbosky,2.200089936030381,323
+143,All the Light We Cannot See,Anthony Doerr,1.917272408774239,323
+142,"The Pillars of the Earth (The Kingsbridge Series, #1)",Ken Follett,1.858920443605973,323
+193,Outliers: The Story of Success,Malcolm Gladwell,1.829067406477883,323
+36,"The Giver (The Giver, #1)",Lois Lowry,1.826238392755745,323
+48,Fahrenheit 451,Ray Bradbury,1.5820380741422535,330
+65,Slaughterhouse-Five,Kurt Vonnegut Jr.,1.4249210629809714,330
+60,The Curious Incident of the Dog in the Night-Time,Mark Haddon,1.3228317483536949,330
+162,The Stranger,"Albert Camus, Matthew    Ward",1.3121038987957683,330
+8,The Catcher in the Rye,J.D. Salinger,1.2988255875885284,330
+47,The Book Thief,Markus Zusak,1.8668740315639551,332
+101,Me Talk Pretty One Day,David Sedaris,1.7008539123792452,332
+38,The Time Traveler's Wife,Audrey Niffenegger,1.603596294073193,332
+62,"The Golden Compass (His Dark Materials, #1)",Philip Pullman,1.5611917708552974,332
+146,The Goldfinch,Donna Tartt,1.4021604407861163,332
+28,Lord of the Flies,William Golding,3.3174121297354304,338
+60,The Curious Incident of the Dog in the Night-Time,Mark Haddon,3.293861672344535,338
+162,The Stranger,"Albert Camus, Matthew    Ward",3.183254997517073,338
+119,The Handmaid's Tale,Margaret Atwood,2.802047804489103,338
+59,Charlotte's Web,"E.B. White, Garth Williams, Rosemary Wells",2.712048426361783,338
+191,Watchmen,"Alan Moore, Dave Gibbons, John Higgins",1.8459831913062141,340
+167,"American Gods (American Gods, #1)",Neil Gaiman,1.7979650347811051,340
+11,The Kite Runner,Khaled Hosseini,1.5200079874238541,340
+322,Neverwhere,Neil Gaiman,1.4618638582803918,340
+5,The Great Gatsby,F. Scott Fitzgerald,1.457640630235344,340
+56,"Breaking Dawn (Twilight, #4)",Stephenie Meyer,3.751703324163985,312
+102,Where the Wild Things Are,Maurice Sendak,2.6834533138383523,312
+251,The Cat in the Hat,Dr. Seuss,1.807376877399039,312
+364,How the Grinch Stole Christmas!,Dr. Seuss,1.538122239311106,312
+219,"The Chronicles of Narnia (Chronicles of Narnia, #1-7)","C.S. Lewis, Pauline Baynes",1.5136435803087898,312
+80,The Little Prince,"Antoine de Saint-Exupéry, Richard Howard, Dom Marcos Barbosa, Melina Karakosta",1.4473906024420193,68
+5,The Great Gatsby,F. Scott Fitzgerald,1.4436904602967893,68
+55,Brave New World,Aldous Huxley,1.3530489189009387,68
+94,One Hundred Years of Solitude,"Gabriel García Márquez, Gregory Rabassa",0.9847601839086557,68
+48,Fahrenheit 451,Ray Bradbury,0.940568366393191,68
+76,Sense and Sensibility,"Jane Austen, Tony Tanner, Ros Ballaster",1.749131260438166,304
+94,One Hundred Years of Solitude,"Gabriel García Márquez, Gregory Rabassa",1.582480356758655,304
+15,The Diary of a Young Girl,"Anne Frank, Eleanor Roosevelt, B.M. Mooyaart-Doubleday",1.3881149938555246,304
+171,Emma,"Jane Austen, Fiona Stafford",1.314526545490251,304
+233,Love in the Time of Cholera,"Gabriel García Márquez, Edith Grossman",1.2634849191926587,304
+5,The Great Gatsby,F. Scott Fitzgerald,2.738207632629248,344
+55,Brave New World,Aldous Huxley,2.018544686766186,344
+113,Catch-22,Joseph Heller,1.9657024227744466,344
+106,Bossypants,Tina Fey,1.889730547514412,344
+54,"The Hitchhiker's Guide to the Galaxy (Hitchhiker's Guide to the Galaxy, #1)",Douglas Adams,1.828252602221801,344
+45,Life of Pi,Yann Martel,3.2491731944428017,345
+22,The Lovely Bones,Alice Sebold,3.009558580470319,345
+8,The Catcher in the Rye,J.D. Salinger,2.88893651824553,345
+129,One Flew Over the Cuckoo's Nest,Ken Kesey,2.3354502266808996,345
+131,The Grapes of Wrath,John Steinbeck,2.1176412250337853,345
+135,"A Storm of Swords (A Song of Ice and Fire, #3)",George R.R. Martin,2.5523833203752826,270
+165,"A Feast for Crows (A Song of Ice and Fire, #4)",George R.R. Martin,2.1312406051064583,270
+1,"The Hunger Games (The Hunger Games, #1)",Suzanne Collins,1.9603971540618739,270
+167,"American Gods (American Gods, #1)",Neil Gaiman,1.6674618907386074,270
+70,"Ender's Game (Ender's Saga, #1)",Orson Scott Card,1.6590927002778226,270
+5,The Great Gatsby,F. Scott Fitzgerald,2.8359810419559004,347
+32,Of Mice and Men,John Steinbeck,1.949339313719759,347
+113,Catch-22,Joseph Heller,1.8729412092758877,347
+189,"The Lord of the Rings (The Lord of the Rings, #1-3)",J.R.R. Tolkien,1.8022373619187966,347
+129,One Flew Over the Cuckoo's Nest,Ken Kesey,1.7417740627125928,347
+143,All the Light We Cannot See,Anthony Doerr,2.8758481826367985,351
+190,Wild: From Lost to Found on the Pacific Crest Trail,Cheryl Strayed,1.8870114910573543,351
+217,"The Devil in the White City: Murder, Magic, and Madness at the Fair That Changed America","Erik Larson, Tony Goldwyn",1.8708164639311426,351
+45,Life of Pi,Yann Martel,1.8504059880684982,351
+119,The Handmaid's Tale,Margaret Atwood,1.7440243994267102,351
+48,Fahrenheit 451,Ray Bradbury,3.0517328622160225,352
+14,Animal Farm,George Orwell,2.8695056178486023,352
+62,"The Golden Compass (His Dark Materials, #1)",Philip Pullman,2.51918911120039,352
+871,"Dead in the Family (Sookie Stackhouse, #10)",Charlaine Harris,2.203393736688031,352
+135,"A Storm of Swords (A Song of Ice and Fire, #3)",George R.R. Martin,2.0448307076966676,352
+281,The Pelican Brief,John Grisham,3.3565232121578736,342
+104,The Road,Cormac McCarthy,2.014364345020614,342
+168,The Stand,"Stephen King, Bernie Wrightson",1.9703007526929255,342
+84,"Jurassic Park (Jurassic Park, #1)",Michael Crichton,1.8788459835667333,342
+8,The Catcher in the Rye,J.D. Salinger,1.8739236555060514,342
+21,"Harry Potter and the Order of the Phoenix (Harry Potter, #5)","J.K. Rowling, Mary GrandPré",3.4470743012506317,356
+23,"Harry Potter and the Chamber of Secrets (Harry Potter, #2)","J.K. Rowling, Mary GrandPré",3.437028493353178,356
+56,"Breaking Dawn (Twilight, #4)",Stephenie Meyer,1.95141332658976,356
+15,The Diary of a Young Girl,"Anne Frank, Eleanor Roosevelt, B.M. Mooyaart-Doubleday",1.930864795144722,356
+37,"The Lion, the Witch, and the Wardrobe (Chronicles of Narnia, #1)",C.S. Lewis,1.9168274253022441,356
+189,"The Lord of the Rings (The Lord of the Rings, #1-3)",J.R.R. Tolkien,2.9151900966060187,357
+54,"The Hitchhiker's Guide to the Galaxy (Hitchhiker's Guide to the Galaxy, #1)",Douglas Adams,2.744194118224463,357
+65,Slaughterhouse-Five,Kurt Vonnegut Jr.,2.491536662605433,357
+32,Of Mice and Men,John Steinbeck,2.1703013876036974,357
+50,Where the Sidewalk Ends,Shel Silverstein,2.137757185678567,357
+176,It,Stephen King,2.9046584699659297,361
+10,Pride and Prejudice,Jane Austen,2.120846567823424,361
+670,The Dead Zone,Stephen King,1.9689683600515824,361
+556,Cujo,Stephen King,1.8851737853203328,361
+739,Different Seasons,Stephen King,1.8335941025468168,361
+8,The Catcher in the Rye,J.D. Salinger,2.675641901741931,362
+13,1984,"George Orwell, Erich Fromm, Celâl Üster",2.405176730229486,362
+45,Life of Pi,Yann Martel,2.2339422996489446,362
+2,"Harry Potter and the Sorcerer's Stone (Harry Potter, #1)","J.K. Rowling, Mary GrandPré",2.15428793438859,362
+32,Of Mice and Men,John Steinbeck,2.129525084857683,362
+31,The Help,Kathryn Stockett,2.9886169840633743,363
+56,"Breaking Dawn (Twilight, #4)",Stephenie Meyer,2.538034700525305,363
+871,"Dead in the Family (Sookie Stackhouse, #10)",Charlaine Harris,2.162155947430763,363
+39,"A Game of Thrones (A Song of Ice and Fire, #1)",George R.R. Martin,1.806927233616149,363
+33,Memoirs of a Geisha,Arthur Golden,1.692171144333413,363
+38,The Time Traveler's Wife,Audrey Niffenegger,1.638584129878721,364
+136,Divine Secrets of the Ya-Ya Sisterhood,Rebecca Wells,1.3415091936916006,364
+372,Dress Your Family in Corduroy and Denim,David Sedaris,1.283064617238361,364
+60,The Curious Incident of the Dog in the Night-Time,Mark Haddon,1.1414295294901846,364
+118,The Joy Luck Club,Amy Tan,1.1412772875893518,364
+18,"Harry Potter and the Prisoner of Azkaban (Harry Potter, #3)","J.K. Rowling, Mary GrandPré, Rufus Beck",2.29644415425669,360
+23,"Harry Potter and the Chamber of Secrets (Harry Potter, #2)","J.K. Rowling, Mary GrandPré",2.15292025852833,360
+119,The Handmaid's Tale,Margaret Atwood,1.7846655902728106,360
+167,"American Gods (American Gods, #1)",Neil Gaiman,1.7459784498215962,360
+60,The Curious Incident of the Dog in the Night-Time,Mark Haddon,1.7442373204883879,360
+5,The Great Gatsby,F. Scott Fitzgerald,1.716944847116072,316
+92,"Freakonomics: A Rogue Economist Explores the Hidden Side of Everything (Freakonomics, #1)","Steven D. Levitt, Stephen J. Dubner",1.107052156692483,316
+101,Me Talk Pretty One Day,David Sedaris,1.0752567223864657,316
+127,The Tipping Point: How Little Things Can Make a Big Difference,Malcolm Gladwell,1.0693491310010725,316
+211,Blink: The Power of Thinking Without Thinking,Malcolm Gladwell,0.9574442312488519,316
+14,Animal Farm,George Orwell,2.6579287540200776,337
+5,The Great Gatsby,F. Scott Fitzgerald,2.5470977538035657,337
+28,Lord of the Flies,William Golding,2.2148246797989954,337
+102,Where the Wild Things Are,Maurice Sendak,1.8918313577111814,337
+85,The Giving Tree,Shel Silverstein,1.8642902904154952,337
+25,"Harry Potter and the Deathly Hallows (Harry Potter, #7)","J.K. Rowling, Mary GrandPré",3.49518380715789,370
+330,"The Eye of the World (Wheel of Time, #1)",Robert Jordan,2.4984797017662745,370
+336,"1st to Die (Women's Murder Club, #1)",James Patterson,2.306079899065125,370
+1275,"An Echo in the Bone (Outlander, #7)",Diana Gabaldon,2.108222171550319,370
+596,The Rainmaker,John Grisham,1.9731941594505122,370
+65,Slaughterhouse-Five,Kurt Vonnegut Jr.,3.050681648041266,154
+63,Wuthering Heights,"Emily Brontë, Richard J. Dunn",2.9868399936483985,154
+7,The Hobbit,J.R.R. Tolkien,2.3824397899773384,154
+172,Anna Karenina,"Leo Tolstoy, Louise Maude, Leo Tolstoj, Aylmer Maude",2.340374630700372,154
+130,The Old Man and the Sea,Ernest Hemingway,2.142280101998753,154
+67,A Thousand Splendid Suns,Khaled Hosseini,2.3462724037547815,375
+115,Middlesex,Jeffrey Eugenides,1.9269918686246452,375
+189,"The Lord of the Rings (The Lord of the Rings, #1-3)",J.R.R. Tolkien,1.8177893717214348,375
+150,The Red Tent,Anita Diamant,1.6865298085811977,375
+58,The Adventures of Huckleberry Finn,"Mark Twain, John Seelye, Guy Cardwell",1.5115340214750728,375
+54,"The Hitchhiker's Guide to the Galaxy (Hitchhiker's Guide to the Galaxy, #1)",Douglas Adams,2.35374143829265,378
+353,Othello,William Shakespeare,2.0842552128031437,378
+65,Slaughterhouse-Five,Kurt Vonnegut Jr.,1.9942256869891428,378
+10,Pride and Prejudice,Jane Austen,1.9301842323080647,378
+85,The Giving Tree,Shel Silverstein,1.8155510639414758,378
+1630,"Turn Coat (The Dresden Files, #11)",Jim Butcher,2.713815551228955,379
+1602,"Changes (The Dresden Files, #12)",Jim Butcher,2.711931168139958,379
+1690,"Ghost Story (The Dresden Files,  #13)",Jim Butcher,2.406836003323142,379
+1654,"Cold Days (The Dresden Files, #14)",Jim Butcher,2.217489303925296,379
+19,"The Fellowship of the Ring (The Lord of the Rings, #1)",J.R.R. Tolkien,1.9839082874450225,379
+14,Animal Farm,George Orwell,3.061872112579568,331
+48,Fahrenheit 451,Ray Bradbury,2.2955051747157973,331
+133,"Anne of Green Gables (Anne of Green Gables, #1)",L.M. Montgomery,2.2617158024207944,331
+189,"The Lord of the Rings (The Lord of the Rings, #1-3)",J.R.R. Tolkien,2.0003426118387067,331
+58,The Adventures of Huckleberry Finn,"Mark Twain, John Seelye, Guy Cardwell",1.964738236887514,331
+5,The Great Gatsby,F. Scott Fitzgerald,2.6145133548544632,384
+46,Water for Elephants,Sara Gruen,2.3816426787545955,384
+8,The Catcher in the Rye,J.D. Salinger,2.272777219835356,384
+38,The Time Traveler's Wife,Audrey Niffenegger,2.131565662256892,384
+10,Pride and Prejudice,Jane Austen,1.9527902261430532,384
+31,The Help,Kathryn Stockett,2.859593318529053,385
+100,The Poisonwood Bible,Barbara Kingsolver,2.0270557090198777,385
+57,The Secret Life of Bees,Sue Monk Kidd,1.9565286402004876,385
+104,The Road,Cormac McCarthy,1.94780324439545,385
+124,Room,Emma Donoghue,1.9433385638560268,385
+2,"Harry Potter and the Sorcerer's Stone (Harry Potter, #1)","J.K. Rowling, Mary GrandPré",3.6616726058146303,387
+292,"The Voyage of the Dawn Treader (Chronicles of Narnia, #3)","C.S. Lewis, Pauline Baynes",2.2185332303245215,387
+44,"The Notebook (The Notebook, #1)",Nicholas Sparks,2.1475366934212365,387
+40,"Eat, Pray, Love",Elizabeth Gilbert,2.0410068793028855,387
+602,"The Silver Chair (Chronicles of Narnia, #4)","C.S. Lewis, Pauline Baynes",2.016516564433508,387
+5,The Great Gatsby,F. Scott Fitzgerald,2.0274257969744034,388
+133,"Anne of Green Gables (Anne of Green Gables, #1)",L.M. Montgomery,1.4859089641986498,388
+112,"Me Before You (Me Before You, #1)",Jojo Moyes,1.402440531897501,388
+74,Looking for Alaska,John Green,1.3501970734763673,388
+36,"The Giver (The Giver, #1)",Lois Lowry,1.318913003983386,388
+25,"Harry Potter and the Deathly Hallows (Harry Potter, #7)","J.K. Rowling, Mary GrandPré",2.5644180582372162,386
+58,The Adventures of Huckleberry Finn,"Mark Twain, John Seelye, Guy Cardwell",1.5329014982034557,386
+15,The Diary of a Young Girl,"Anne Frank, Eleanor Roosevelt, B.M. Mooyaart-Doubleday",1.420624162221837,386
+79,The Odyssey,"Homer, Robert Fagles, E.V. Rieu, Frédéric Mugler, Bernard Knox",1.4026410686606887,386
+26,"The Da Vinci Code (Robert Langdon, #2)",Dan Brown,1.2445937729308336,386
+101,Me Talk Pretty One Day,David Sedaris,2.9679252762748223,389
+11,The Kite Runner,Khaled Hosseini,2.9095270775557025,389
+113,Catch-22,Joseph Heller,2.8916521701926223,389
+162,The Stranger,"Albert Camus, Matthew    Ward",2.6640785382829395,389
+180,Siddhartha,"Hermann Hesse, Hilda Rosner",2.5674469725560845,389
+70,"Ender's Game (Ender's Saga, #1)",Orson Scott Card,2.284991395749528,222
+165,"A Feast for Crows (A Song of Ice and Fire, #4)",George R.R. Martin,2.2698864095482976,222
+188,"A Dance with Dragons (A Song of Ice and Fire, #5)",George R.R. Martin,2.117586557885062,222
+20,"Mockingjay (The Hunger Games, #3)",Suzanne Collins,2.058232164781465,222
+104,The Road,Cormac McCarthy,1.7559985782869612,222
+121,Lolita,"Vladimir Nabokov, Craig Raine",2.227657045798753,393
+162,The Stranger,"Albert Camus, Matthew    Ward",2.113389037767031,393
+130,The Old Man and the Sea,Ernest Hemingway,2.0478390402494564,393
+59,Charlotte's Web,"E.B. White, Garth Williams, Rosemary Wells",1.9109242985016195,393
+191,Watchmen,"Alan Moore, Dave Gibbons, John Higgins",1.8967991127983903,393
+25,"Harry Potter and the Deathly Hallows (Harry Potter, #7)","J.K. Rowling, Mary GrandPré",4.273014876888403,394
+60,The Curious Incident of the Dog in the Night-Time,Mark Haddon,2.6322319988543073,394
+119,The Handmaid's Tale,Margaret Atwood,2.1731790469565,394
+55,Brave New World,Aldous Huxley,1.9827917664422336,394
+28,Lord of the Flies,William Golding,1.9562218383360621,394
+18,"Harry Potter and the Prisoner of Azkaban (Harry Potter, #3)","J.K. Rowling, Mary GrandPré, Rufus Beck",3.038742180001572,395
+23,"Harry Potter and the Chamber of Secrets (Harry Potter, #2)","J.K. Rowling, Mary GrandPré",2.7947695349646295,395
+5,The Great Gatsby,F. Scott Fitzgerald,2.389145987690134,395
+171,Emma,"Jane Austen, Fiona Stafford",2.2918828221698595,395
+42,"Little Women (Little Women, #1)",Louisa May Alcott,2.2810108609677755,395
+67,A Thousand Splendid Suns,Khaled Hosseini,3.4208280512185136,396
+124,Room,Emma Donoghue,2.340341830410642,396
+231,Sarah's Key,Tatiana de Rosnay,2.0715296264143337,396
+118,The Joy Luck Club,Amy Tan,1.941085402278519,396
+1,"The Hunger Games (The Hunger Games, #1)",Suzanne Collins,1.9342233116358052,396
+5,The Great Gatsby,F. Scott Fitzgerald,3.241958947840524,372
+19,"The Fellowship of the Ring (The Lord of the Rings, #1)",J.R.R. Tolkien,2.4620279754565466,372
+42,"Little Women (Little Women, #1)",Louisa May Alcott,2.20519839347257,372
+230,Persuasion,"Jane Austen, James Kinsley, Deidre Shauna Lynch",2.1860629165360366,372
+29,Romeo and Juliet,"William Shakespeare, Robert           Jackson",2.0396935965579384,372
+125,Hamlet,"William Shakespeare, Richard Andrews, Rex Gibson",1.8755467753119968,399
+154,Macbeth,William Shakespeare,1.788242800341445,399
+117,"A Wrinkle in Time (A Wrinkle in Time Quintet, #1)",Madeleine L'Engle,1.6265393586387507,399
+59,Charlotte's Web,"E.B. White, Garth Williams, Rosemary Wells",1.5129015130291381,399
+119,The Handmaid's Tale,Margaret Atwood,1.3148768707734122,399
+28,Lord of the Flies,William Golding,3.193875391041484,400
+38,The Time Traveler's Wife,Audrey Niffenegger,2.8222196060486926,400
+55,Brave New World,Aldous Huxley,2.734907339789895,400
+871,"Dead in the Family (Sookie Stackhouse, #10)",Charlaine Harris,2.692863800548005,400
+48,Fahrenheit 451,Ray Bradbury,2.6010629198707607,400
+43,Jane Eyre,"Charlotte Brontë, Michael Mason",3.564934611055702,402
+5,The Great Gatsby,F. Scott Fitzgerald,3.2562021004975263,402
+65,Slaughterhouse-Five,Kurt Vonnegut Jr.,2.583431603211039,402
+63,Wuthering Heights,"Emily Brontë, Richard J. Dunn",2.5243751683639357,402
+42,"Little Women (Little Women, #1)",Louisa May Alcott,2.2543820476609686,402
+22,The Lovely Bones,Alice Sebold,3.3068717058541113,403
+101,Me Talk Pretty One Day,David Sedaris,2.706336488594901,403
+50,Where the Sidewalk Ends,Shel Silverstein,2.6822928158296118,403
+171,Emma,"Jane Austen, Fiona Stafford",2.485473269914046,403
+46,Water for Elephants,Sara Gruen,2.4212857685514444,403
+14,Animal Farm,George Orwell,2.403382561750493,404
+162,The Stranger,"Albert Camus, Matthew    Ward",2.1315808041591553,404
+213,The Metamorphosis,"Franz Kafka, Stanley Corngold",1.8792781027801966,404
+248,A Midsummer Night's Dream,"William Shakespeare, Barbara A. Mowat, Paul Werstine, Catherine Belsey",1.876138237058308,404
+113,Catch-22,Joseph Heller,1.7858644222277682,404
+24,"Harry Potter and the Goblet of Fire (Harry Potter, #4)","J.K. Rowling, Mary GrandPré",3.456537066185227,401
+29,Romeo and Juliet,"William Shakespeare, Robert           Jackson",2.477060283400053,401
+714,King Lear,William Shakespeare,1.7570189477931324,401
+1,"The Hunger Games (The Hunger Games, #1)",Suzanne Collins,1.6964966415194227,401
+20,"Mockingjay (The Hunger Games, #3)",Suzanne Collins,1.4242132722498626,401
+39,"A Game of Thrones (A Song of Ice and Fire, #1)",George R.R. Martin,2.7934454476305857,410
+146,The Goldfinch,Donna Tartt,1.725105049740143,410
+143,All the Light We Cannot See,Anthony Doerr,1.5045449797384491,410
+104,The Road,Cormac McCarthy,1.4999082992546267,410
+45,Life of Pi,Yann Martel,1.4195825879435435,410
+15,The Diary of a Young Girl,"Anne Frank, Eleanor Roosevelt, B.M. Mooyaart-Doubleday",3.34798616394042,413
+28,Lord of the Flies,William Golding,2.2691227413966875,413
+60,The Curious Incident of the Dog in the Night-Time,Mark Haddon,2.1354576247425925,413
+54,"The Hitchhiker's Guide to the Galaxy (Hitchhiker's Guide to the Galaxy, #1)",Douglas Adams,2.016296603653587,413
+80,The Little Prince,"Antoine de Saint-Exupéry, Richard Howard, Dom Marcos Barbosa, Melina Karakosta",1.848463611856556,413
+36,"The Giver (The Giver, #1)",Lois Lowry,1.9380391821131013,415
+15,The Diary of a Young Girl,"Anne Frank, Eleanor Roosevelt, B.M. Mooyaart-Doubleday",1.6151406224802036,415
+73,"The Host (The Host, #1)",Stephenie Meyer,1.4605250076031775,415
+77,"Holes (Holes, #1)","Louis Sachar, Louis Sachar",1.1918639630454835,415
+22,The Lovely Bones,Alice Sebold,1.1594841049581317,415
+47,The Book Thief,Markus Zusak,3.066447945217305,416
+267,The Nightingale,Kristin Hannah,2.7868399887851347,416
+49,"New Moon (Twilight, #2)",Stephenie Meyer,2.624326675107888,416
+81,The Glass Castle,Jeannette Walls,2.449902329202922,416
+64,My Sister's Keeper,Jodi Picoult,2.20810094684802,416
+146,The Goldfinch,Donna Tartt,2.8634786047464527,417
+67,A Thousand Splendid Suns,Khaled Hosseini,2.1668434762541127,417
+47,The Book Thief,Markus Zusak,2.1067540558261455,417
+208,The Immortal Life of Henrietta Lacks,Rebecca Skloot,2.0820053175626345,417
+45,Life of Pi,Yann Martel,2.0261153792158035,417
+35,The Alchemist,"Paulo Coelho, Alan R. Clarke",1.7227658414012297,418
+180,Siddhartha,"Hermann Hesse, Hilda Rosner",1.1152901658497978,418
+233,Love in the Time of Cholera,"Gabriel García Márquez, Edith Grossman",1.0399590053742225,418
+13,1984,"George Orwell, Erich Fromm, Celâl Üster",1.0258795513879113,418
+323,The Unbearable Lightness of Being,"Milan Kundera, Michael Henry Heim",0.990678228478609,418
+27,"Harry Potter and the Half-Blood Prince (Harry Potter, #6)","J.K. Rowling, Mary GrandPré",1.6428868449558607,406
+21,"Harry Potter and the Order of the Phoenix (Harry Potter, #5)","J.K. Rowling, Mary GrandPré",1.6366273695536655,406
+23,"Harry Potter and the Chamber of Secrets (Harry Potter, #2)","J.K. Rowling, Mary GrandPré",1.5445854831326657,406
+165,"A Feast for Crows (A Song of Ice and Fire, #4)",George R.R. Martin,1.5168418815627023,406
+188,"A Dance with Dragons (A Song of Ice and Fire, #5)",George R.R. Martin,1.4538097358096251,406
+25,"Harry Potter and the Deathly Hallows (Harry Potter, #7)","J.K. Rowling, Mary GrandPré",3.3399818093179916,425
+10,Pride and Prejudice,Jane Austen,3.2046758861025153,425
+117,"A Wrinkle in Time (A Wrinkle in Time Quintet, #1)",Madeleine L'Engle,3.1382236980682783,425
+53,"Eragon (The Inheritance Cycle, #1)",Christopher Paolini,3.1316280777705248,425
+191,Watchmen,"Alan Moore, Dave Gibbons, John Higgins",2.972014363558854,425
+125,Hamlet,"William Shakespeare, Richard Andrews, Rex Gibson",2.9192477101431473,226
+154,Macbeth,William Shakespeare,2.8610271602830397,226
+13,1984,"George Orwell, Erich Fromm, Celâl Üster",2.037663764373906,226
+27,"Harry Potter and the Half-Blood Prince (Harry Potter, #6)","J.K. Rowling, Mary GrandPré",1.9912715088039725,226
+25,"Harry Potter and the Deathly Hallows (Harry Potter, #7)","J.K. Rowling, Mary GrandPré",1.9806027314006471,226
+92,"Freakonomics: A Rogue Economist Explores the Hidden Side of Everything (Freakonomics, #1)","Steven D. Levitt, Stephen J. Dubner",2.1654732578645364,427
+100,The Poisonwood Bible,Barbara Kingsolver,1.8213750511241207,427
+35,The Alchemist,"Paulo Coelho, Alan R. Clarke",1.7020389898985957,427
+193,Outliers: The Story of Success,Malcolm Gladwell,1.5425040442431446,427
+15,The Diary of a Young Girl,"Anne Frank, Eleanor Roosevelt, B.M. Mooyaart-Doubleday",1.5296084897721363,427
+100,The Poisonwood Bible,Barbara Kingsolver,2.3822127401834132,429
+56,"Breaking Dawn (Twilight, #4)",Stephenie Meyer,2.3625471876782402,429
+60,The Curious Incident of the Dog in the Night-Time,Mark Haddon,2.3502720070394747,429
+146,The Goldfinch,Donna Tartt,1.965810248193171,429
+212,Atonement,Ian McEwan,1.9323362016495276,429
+25,"Harry Potter and the Deathly Hallows (Harry Potter, #7)","J.K. Rowling, Mary GrandPré",4.223256818637679,209
+71,Frankenstein,"Mary Wollstonecraft Shelley, Percy Bysshe Shelley, Maurice Hindle",2.9391633332356486,209
+55,Brave New World,Aldous Huxley,2.795110243964458,209
+130,The Old Man and the Sea,Ernest Hemingway,2.1514642274463083,209
+95,The Picture of Dorian Gray,"Oscar Wilde, Jeffrey Eugenides",1.9914614214286142,209
+23,"Harry Potter and the Chamber of Secrets (Harry Potter, #2)","J.K. Rowling, Mary GrandPré",4.241528321640309,333
+157,Green Eggs and Ham,"Dr. Seuss, לאה נאור",1.7464615846904243,333
+102,Where the Wild Things Are,Maurice Sendak,1.6911746681865496,333
+158,"Charlie and the Chocolate Factory (Charlie Bucket, #1)","Roald Dahl, Quentin Blake",1.663417927289603,333
+59,Charlotte's Web,"E.B. White, Garth Williams, Rosemary Wells",1.4835351010660156,333
+32,Of Mice and Men,John Steinbeck,3.021712664554929,366
+55,Brave New World,Aldous Huxley,2.168572211642945,366
+104,The Road,Cormac McCarthy,2.030160050404216,366
+131,The Grapes of Wrath,John Steinbeck,2.0191051259168007,366
+54,"The Hitchhiker's Guide to the Galaxy (Hitchhiker's Guide to the Galaxy, #1)",Douglas Adams,2.000722261314334,366
+26,"The Da Vinci Code (Robert Langdon, #2)",Dan Brown,3.910251113447107,439
+60,The Curious Incident of the Dog in the Night-Time,Mark Haddon,2.531969273909294,439
+57,The Secret Life of Bees,Sue Monk Kidd,2.4371940644399928,439
+189,"The Lord of the Rings (The Lord of the Rings, #1-3)",J.R.R. Tolkien,2.406573450348636,439
+184,Matilda,"Roald Dahl, Quentin Blake",2.2492025833924902,439
+32,Of Mice and Men,John Steinbeck,2.8921481032482013,440
+15,The Diary of a Young Girl,"Anne Frank, Eleanor Roosevelt, B.M. Mooyaart-Doubleday",2.456609738756894,440
+22,The Lovely Bones,Alice Sebold,2.429658172047702,440
+46,Water for Elephants,Sara Gruen,2.3261830317583234,440
+45,Life of Pi,Yann Martel,2.3150956287708535,440
+115,Middlesex,Jeffrey Eugenides,1.6142774418943702,423
+30,Gone Girl,Gillian Flynn,1.372530839030276,423
+32,Of Mice and Men,John Steinbeck,1.1781848916982722,423
+372,Dress Your Family in Corduroy and Denim,David Sedaris,1.1119220920859367,423
+344,Naked,David Sedaris,1.107190070370948,423
+8,The Catcher in the Rye,J.D. Salinger,1.8878249235282287,444
+130,The Old Man and the Sea,Ernest Hemingway,1.7455301471238673,444
+65,Slaughterhouse-Five,Kurt Vonnegut Jr.,1.7331517830517844,444
+180,Siddhartha,"Hermann Hesse, Hilda Rosner",1.6035536448843228,444
+50,Where the Sidewalk Ends,Shel Silverstein,1.564156725835832,444
+85,The Giving Tree,Shel Silverstein,3.4603985816297556,446
+64,My Sister's Keeper,Jodi Picoult,3.2655486867905994,446
+31,The Help,Kathryn Stockett,3.1290948852644447,446
+32,Of Mice and Men,John Steinbeck,3.1150666624207077,446
+93,The Secret Garden,Frances Hodgson Burnett,3.051863383022475,446
+59,Charlotte's Web,"E.B. White, Garth Williams, Rosemary Wells",2.7270211935087914,447
+32,Of Mice and Men,John Steinbeck,2.482468270657014,447
+47,The Book Thief,Markus Zusak,2.233994764312732,447
+20,"Mockingjay (The Hunger Games, #3)",Suzanne Collins,2.190111275568172,447
+81,The Glass Castle,Jeannette Walls,2.1559802711308804,447
+31,The Help,Kathryn Stockett,1.8098966600633977,200
+102,Where the Wild Things Are,Maurice Sendak,1.6475827565063366,200
+50,Where the Sidewalk Ends,Shel Silverstein,1.6422048911147205,200
+85,The Giving Tree,Shel Silverstein,1.5428364842934668,200
+59,Charlotte's Web,"E.B. White, Garth Williams, Rosemary Wells",1.3210329880886011,200
+37,"The Lion, the Witch, and the Wardrobe (Chronicles of Narnia, #1)",C.S. Lewis,2.7301786383682685,449
+63,Wuthering Heights,"Emily Brontë, Richard J. Dunn",2.254958522500533,449
+76,Sense and Sensibility,"Jane Austen, Tony Tanner, Ros Ballaster",2.1886517423403156,449
+25,"Harry Potter and the Deathly Hallows (Harry Potter, #7)","J.K. Rowling, Mary GrandPré",2.156158142874946,449
+125,Hamlet,"William Shakespeare, Richard Andrews, Rex Gibson",2.1258931735359496,449
+118,The Joy Luck Club,Amy Tan,3.2219884033074333,452
+43,Jane Eyre,"Charlotte Brontë, Michael Mason",2.952981441213759,452
+22,The Lovely Bones,Alice Sebold,2.6221858476755244,452
+11,The Kite Runner,Khaled Hosseini,2.565390272067903,452
+65,Slaughterhouse-Five,Kurt Vonnegut Jr.,2.5103179029942213,452
+162,The Stranger,"Albert Camus, Matthew    Ward",3.3641747363174983,453
+113,Catch-22,Joseph Heller,2.866655000061416,453
+213,The Metamorphosis,"Franz Kafka, Stanley Corngold",2.708398219738408,453
+154,Macbeth,William Shakespeare,2.601241651973265,453
+129,One Flew Over the Cuckoo's Nest,Ken Kesey,2.4015196228550733,453
+113,Catch-22,Joseph Heller,2.8715191891020515,454
+104,The Road,Cormac McCarthy,2.3597183644660573,454
+297,Cat's Cradle,Kurt Vonnegut Jr.,2.1408836296132967,454
+167,"American Gods (American Gods, #1)",Neil Gaiman,1.855928223972889,454
+225,East of Eden,John Steinbeck,1.8524179326633197,454
+64,My Sister's Keeper,Jodi Picoult,2.3194214175226047,433
+57,The Secret Life of Bees,Sue Monk Kidd,2.0782571181595935,433
+124,Room,Emma Donoghue,2.05700995321975,433
+4,To Kill a Mockingbird,Harper Lee,2.030379878799917,433
+235,The Husband's Secret,Liane Moriarty,1.8563713549388339,433
+28,Lord of the Flies,William Golding,3.1807416822064094,455
+58,The Adventures of Huckleberry Finn,"Mark Twain, John Seelye, Guy Cardwell",2.3310375398465735,455
+84,"Jurassic Park (Jurassic Park, #1)",Michael Crichton,2.184760810830146,455
+963,The Partner,John Grisham,2.108058079636821,455
+11,The Kite Runner,Khaled Hosseini,2.0658843298209617,455
+184,Matilda,"Roald Dahl, Quentin Blake",2.135793544676428,456
+11,The Kite Runner,Khaled Hosseini,1.824189605341808,456
+15,The Diary of a Young Girl,"Anne Frank, Eleanor Roosevelt, B.M. Mooyaart-Doubleday",1.7535989758211479,456
+117,"A Wrinkle in Time (A Wrinkle in Time Quintet, #1)",Madeleine L'Engle,1.710375591956032,456
+102,Where the Wild Things Are,Maurice Sendak,1.7034740187197768,456
+10,Pride and Prejudice,Jane Austen,4.0700540339668505,457
+42,"Little Women (Little Women, #1)",Louisa May Alcott,3.0210169495113584,457
+86,A Time to Kill,John Grisham,2.8309675996215944,457
+2,"Harry Potter and the Sorcerer's Stone (Harry Potter, #1)","J.K. Rowling, Mary GrandPré",2.562153484300711,457
+294,"The Son of Neptune (The Heroes of Olympus, #2)",Rick Riordan,2.4998481957445016,457
+48,Fahrenheit 451,Ray Bradbury,2.1201792417320324,458
+161,"The Return of the King (The Lord of the Rings, #3)",J.R.R. Tolkien,2.091184214315823,458
+71,Frankenstein,"Mary Wollstonecraft Shelley, Percy Bysshe Shelley, Maurice Hindle",1.764662216150149,458
+50,Where the Sidewalk Ends,Shel Silverstein,1.700553620763815,458
+855,Twelfth Night,William Shakespeare,1.5344111826440492,458
+1033,"The Wide Window (A Series of Unfortunate Events, #3)","Lemony Snicket, Brett Helquist",2.973724456472611,451
+223,"Artemis Fowl (Artemis Fowl, #1)",Eoin Colfer,2.7201259581455077,451
+184,Matilda,"Roald Dahl, Quentin Blake",2.5755735427710675,451
+345,"Eldest (The Inheritance Cycle, #2)",Christopher Paolini,2.266240490055665,451
+245,Bridge to Terabithia,Katherine Paterson,2.052244890792719,451
+54,"The Hitchhiker's Guide to the Galaxy (Hitchhiker's Guide to the Galaxy, #1)",Douglas Adams,2.688071834250536,463
+63,Wuthering Heights,"Emily Brontë, Richard J. Dunn",2.553836119261904,463
+48,Fahrenheit 451,Ray Bradbury,2.500943676208017,463
+15,The Diary of a Young Girl,"Anne Frank, Eleanor Roosevelt, B.M. Mooyaart-Doubleday",2.377713972598639,463
+960,"The Gathering Storm (Wheel of Time, #12)","Robert Jordan, Brandon Sanderson",2.235273283297389,463
+7,The Hobbit,J.R.R. Tolkien,3.0095007585512192,465
+65,Slaughterhouse-Five,Kurt Vonnegut Jr.,2.62652405829436,465
+8,The Catcher in the Rye,J.D. Salinger,2.302567501379879,465
+113,Catch-22,Joseph Heller,2.1462415044659764,465
+189,"The Lord of the Rings (The Lord of the Rings, #1-3)",J.R.R. Tolkien,2.099932691099781,465
+57,The Secret Life of Bees,Sue Monk Kidd,3.577059991595396,468
+43,Jane Eyre,"Charlotte Brontë, Michael Mason",2.7524648173628554,468
+100,The Poisonwood Bible,Barbara Kingsolver,2.6907400374732755,468
+45,Life of Pi,Yann Martel,2.6704482628452992,468
+142,"The Pillars of the Earth (The Kingsbridge Series, #1)",Ken Follett,2.1445966069695745,468
+16,"The Girl with the Dragon Tattoo (Millennium, #1)","Stieg Larsson, Reg Keeland",2.303855637268243,473
+94,One Hundred Years of Solitude,"Gabriel García Márquez, Gregory Rabassa",1.4159812501240836,473
+115,Middlesex,Jeffrey Eugenides,1.4020269985336964,473
+100,The Poisonwood Bible,Barbara Kingsolver,1.3008531028780193,473
+43,Jane Eyre,"Charlotte Brontë, Michael Mason",1.2536008724452945,473
+60,The Curious Incident of the Dog in the Night-Time,Mark Haddon,2.5858936043971554,462
+39,"A Game of Thrones (A Song of Ice and Fire, #1)",George R.R. Martin,2.398270329283041,462
+93,The Secret Garden,Frances Hodgson Burnett,2.327672436332235,462
+368,"The Subtle Knife (His Dark Materials, #2)",Philip Pullman,2.090745032671958,462
+135,"A Storm of Swords (A Song of Ice and Fire, #3)",George R.R. Martin,2.0846002242616084,462
+55,Brave New World,Aldous Huxley,3.274929966000875,475
+48,Fahrenheit 451,Ray Bradbury,2.441113543150764,475
+80,The Little Prince,"Antoine de Saint-Exupéry, Richard Howard, Dom Marcos Barbosa, Melina Karakosta",2.2931263972825717,475
+297,Cat's Cradle,Kurt Vonnegut Jr.,2.1649465824051366,475
+180,Siddhartha,"Hermann Hesse, Hilda Rosner",2.1241574263781096,475
+52,"Eclipse (Twilight, #3)",Stephenie Meyer,3.415527255485519,428
+624,"All Together Dead (Sookie Stackhouse, #7)",Charlaine Harris,2.3449226591517403,428
+724,"From Dead to Worse (Sookie Stackhouse, #8)",Charlaine Harris,2.236244884920262,428
+748,"Dead and Gone (Sookie Stackhouse, #9)",Charlaine Harris,2.1330283679258684,428
+871,"Dead in the Family (Sookie Stackhouse, #10)",Charlaine Harris,1.814685296019637,428
+70,"Ender's Game (Ender's Saga, #1)",Orson Scott Card,2.7305411569021643,482
+35,The Alchemist,"Paulo Coelho, Alan R. Clarke",1.6663208604127897,482
+247,The 7 Habits of Highly Effective People: Powerful Lessons in Personal Change,Stephen R. Covey,1.4889477438782373,482
+236,Into Thin Air: A Personal Account of the Mount Everest Disaster,Jon Krakauer,1.4195887253128707,482
+15,The Diary of a Young Girl,"Anne Frank, Eleanor Roosevelt, B.M. Mooyaart-Doubleday",1.4190315742199353,482
+31,The Help,Kathryn Stockett,2.7269419605153633,480
+33,Memoirs of a Geisha,Arthur Golden,2.367789510094688,480
+22,The Lovely Bones,Alice Sebold,2.366557328757349,480
+143,All the Light We Cannot See,Anthony Doerr,2.2260393445957174,480
+26,"The Da Vinci Code (Robert Langdon, #2)",Dan Brown,2.217296476596373,480
+8,The Catcher in the Rye,J.D. Salinger,2.27476450172579,420
+65,Slaughterhouse-Five,Kurt Vonnegut Jr.,2.173502202235336,420
+5,The Great Gatsby,F. Scott Fitzgerald,1.9531758171358315,420
+131,The Grapes of Wrath,John Steinbeck,1.7865980888472237,420
+60,The Curious Incident of the Dog in the Night-Time,Mark Haddon,1.777903933825567,420
+13,1984,"George Orwell, Erich Fromm, Celâl Üster",2.7441403899444508,483
+33,Memoirs of a Geisha,Arthur Golden,2.2888559058491422,483
+42,"Little Women (Little Women, #1)",Louisa May Alcott,2.259702400313566,483
+32,Of Mice and Men,John Steinbeck,2.2339013837764163,483
+106,Bossypants,Tina Fey,2.2082223053496977,483
+59,Charlotte's Web,"E.B. White, Garth Williams, Rosemary Wells",2.385240533439197,481
+157,Green Eggs and Ham,"Dr. Seuss, לאה נאור",2.254207344955789,481
+251,The Cat in the Hat,Dr. Seuss,1.712138964744224,481
+65,Slaughterhouse-Five,Kurt Vonnegut Jr.,1.6719671888343228,481
+54,"The Hitchhiker's Guide to the Galaxy (Hitchhiker's Guide to the Galaxy, #1)",Douglas Adams,1.555194614538321,481
+25,"Harry Potter and the Deathly Hallows (Harry Potter, #7)","J.K. Rowling, Mary GrandPré",4.301877245260584,485
+28,Lord of the Flies,William Golding,3.7956841935637504,485
+55,Brave New World,Aldous Huxley,3.0440410500934703,485
+113,Catch-22,Joseph Heller,1.9087478887138545,485
+121,Lolita,"Vladimir Nabokov, Craig Raine",1.8559151384242847,485
+58,The Adventures of Huckleberry Finn,"Mark Twain, John Seelye, Guy Cardwell",3.6763440281207176,488
+25,"Harry Potter and the Deathly Hallows (Harry Potter, #7)","J.K. Rowling, Mary GrandPré",2.932389090086267,488
+129,One Flew Over the Cuckoo's Nest,Ken Kesey,2.9162126953794196,488
+5,The Great Gatsby,F. Scott Fitzgerald,2.835002079109001,488
+116,The Adventures of Tom Sawyer,"Mark Twain, Guy Cardwell, John Seelye",2.479766795640407,488
+8,The Catcher in the Rye,J.D. Salinger,3.042180691272777,487
+353,Othello,William Shakespeare,2.627271354948387,487
+60,The Curious Incident of the Dog in the Night-Time,Mark Haddon,2.54866857425826,487
+22,The Lovely Bones,Alice Sebold,2.5021571501419255,487
+33,Memoirs of a Geisha,Arthur Golden,2.451562307474015,487
+43,Jane Eyre,"Charlotte Brontë, Michael Mason",3.127615629498752,489
+871,"Dead in the Family (Sookie Stackhouse, #10)",Charlaine Harris,2.841523699308179,489
+63,Wuthering Heights,"Emily Brontë, Richard J. Dunn",2.101455966802695,489
+1201,"Dead Reckoning (Sookie Stackhouse, #11)",Charlaine Harris,2.072844360828649,489
+230,Persuasion,"Jane Austen, James Kinsley, Deidre Shauna Lynch",1.9551585146168875,489
+104,The Road,Cormac McCarthy,1.4688652560308046,367
+119,The Handmaid's Tale,Margaret Atwood,1.3869356395324635,367
+94,One Hundred Years of Solitude,"Gabriel García Márquez, Gregory Rabassa",1.386156827988353,367
+143,All the Light We Cannot See,Anthony Doerr,1.2218884951825084,367
+233,Love in the Time of Cholera,"Gabriel García Márquez, Edith Grossman",1.19493462281586,367
+61,The Girl on the Train,Paula Hawkins,4.411452363267202,466
+262,Big Little Lies,Liane Moriarty,3.0143434771765567,466
+146,The Goldfinch,Donna Tartt,3.0141641487905244,466
+6,The Fault in Our Stars,John Green,2.8029403378988307,466
+31,The Help,Kathryn Stockett,2.6761220652391655,466
+24,"Harry Potter and the Goblet of Fire (Harry Potter, #4)","J.K. Rowling, Mary GrandPré",3.0218260609666068,495
+25,"Harry Potter and the Deathly Hallows (Harry Potter, #7)","J.K. Rowling, Mary GrandPré",2.9873274449395164,495
+248,A Midsummer Night's Dream,"William Shakespeare, Barbara A. Mowat, Paul Werstine, Catherine Belsey",2.8178843743779773,495
+13,1984,"George Orwell, Erich Fromm, Celâl Üster",2.3499110694926695,495
+14,Animal Farm,George Orwell,2.2776115288658163,495
+118,The Joy Luck Club,Amy Tan,2.9309448758487116,498
+55,Brave New World,Aldous Huxley,2.631522370700228,498
+85,The Giving Tree,Shel Silverstein,2.5316393398682124,498
+50,Where the Sidewalk Ends,Shel Silverstein,2.5107937291588462,498
+133,"Anne of Green Gables (Anne of Green Gables, #1)",L.M. Montgomery,2.343501859131102,498
+14,Animal Farm,George Orwell,2.656840171408537,499
+119,The Handmaid's Tale,Margaret Atwood,2.308748315251533,499
+121,Lolita,"Vladimir Nabokov, Craig Raine",2.0675346287963,499
+115,Middlesex,Jeffrey Eugenides,2.053337686647421,499
+101,Me Talk Pretty One Day,David Sedaris,1.9799803131020672,499
+65,Slaughterhouse-Five,Kurt Vonnegut Jr.,2.5872040691084366,497
+55,Brave New World,Aldous Huxley,2.0708436258488976,497
+225,East of Eden,John Steinbeck,1.81290156164323,497
+48,Fahrenheit 451,Ray Bradbury,1.7619169124823868,497
+130,The Old Man and the Sea,Ernest Hemingway,1.7209632562968307,497
+28,Lord of the Flies,William Golding,2.6443944957550465,490
+48,Fahrenheit 451,Ray Bradbury,2.280156727527083,490
+113,Catch-22,Joseph Heller,2.2611010340705646,490
+167,"American Gods (American Gods, #1)",Neil Gaiman,2.165688975281774,490
+131,The Grapes of Wrath,John Steinbeck,1.9242669812953122,490
+25,"Harry Potter and the Deathly Hallows (Harry Potter, #7)","J.K. Rowling, Mary GrandPré",4.2857438651070945,503
+57,The Secret Life of Bees,Sue Monk Kidd,3.2328088098304213,503
+45,Life of Pi,Yann Martel,3.061161672120886,503
+81,The Glass Castle,Jeannette Walls,3.044825642393938,503
+40,"Eat, Pray, Love",Elizabeth Gilbert,2.4445730284677993,503
+58,The Adventures of Huckleberry Finn,"Mark Twain, John Seelye, Guy Cardwell",3.0324656980216464,506
+36,"The Giver (The Giver, #1)",Lois Lowry,2.411002546354624,506
+15,The Diary of a Young Girl,"Anne Frank, Eleanor Roosevelt, B.M. Mooyaart-Doubleday",2.349477695332002,506
+48,Fahrenheit 451,Ray Bradbury,2.316554663639993,506
+79,The Odyssey,"Homer, Robert Fagles, E.V. Rieu, Frédéric Mugler, Bernard Knox",1.9373217387991408,506
+37,"The Lion, the Witch, and the Wardrobe (Chronicles of Narnia, #1)",C.S. Lewis,2.5234991183605633,511
+188,"A Dance with Dragons (A Song of Ice and Fire, #5)",George R.R. Martin,2.5190190855872805,511
+30,Gone Girl,Gillian Flynn,1.5041010242068582,511
+347,"Prince Caspian (Chronicles of Narnia, #2)",C.S. Lewis,1.2857270391368651,511
+80,The Little Prince,"Antoine de Saint-Exupéry, Richard Howard, Dom Marcos Barbosa, Melina Karakosta",1.213410126550322,511
+54,"The Hitchhiker's Guide to the Galaxy (Hitchhiker's Guide to the Galaxy, #1)",Douglas Adams,3.6876009320970935,512
+219,"The Chronicles of Narnia (Chronicles of Narnia, #1-7)","C.S. Lewis, Pauline Baynes",2.5856798505131713,512
+32,Of Mice and Men,John Steinbeck,2.1261261094974264,512
+157,Green Eggs and Ham,"Dr. Seuss, לאה נאור",2.0746857810719095,512
+33,Memoirs of a Geisha,Arthur Golden,1.91298768825245,512
+85,The Giving Tree,Shel Silverstein,4.266219064855897,513
+230,Persuasion,"Jane Austen, James Kinsley, Deidre Shauna Lynch",3.0683158660702725,513
+32,Of Mice and Men,John Steinbeck,2.75054928333035,513
+131,The Grapes of Wrath,John Steinbeck,2.4478945650302917,513
+160,Great Expectations,Charles Dickens,2.445945279646393,513
+10,Pride and Prejudice,Jane Austen,3.40908855078496,443
+36,"The Giver (The Giver, #1)",Lois Lowry,2.145815443118559,443
+171,Emma,"Jane Austen, Fiona Stafford",2.08807709541297,443
+230,Persuasion,"Jane Austen, James Kinsley, Deidre Shauna Lynch",1.8018235214963325,443
+8,The Catcher in the Rye,J.D. Salinger,1.7939964587092059,443
+55,Brave New World,Aldous Huxley,3.134853366181557,516
+54,"The Hitchhiker's Guide to the Galaxy (Hitchhiker's Guide to the Galaxy, #1)",Douglas Adams,3.0880755355078486,516
+126,Dune (Dune Chronicles #1),Frank Herbert,2.9914294308314835,516
+113,Catch-22,Joseph Heller,2.2071853513037376,516
+8,The Catcher in the Rye,J.D. Salinger,2.161816074399664,516
+106,Bossypants,Tina Fey,1.747018822847035,448
+13,1984,"George Orwell, Erich Fromm, Celâl Üster",1.5727957537833288,448
+54,"The Hitchhiker's Guide to the Galaxy (Hitchhiker's Guide to the Galaxy, #1)",Douglas Adams,1.5449103633239119,448
+101,Me Talk Pretty One Day,David Sedaris,1.5288415230277084,448
+36,"The Giver (The Giver, #1)",Lois Lowry,1.4532583300896695,448
+432,"I, Robot (Robot #0.1)",Isaac Asimov,2.372623612610989,517
+119,The Handmaid's Tale,Margaret Atwood,2.158308293391029,517
+113,Catch-22,Joseph Heller,2.1260995711412574,517
+371,Stranger in a Strange Land,Robert A. Heinlein,2.115431777690677,517
+442,Snow Crash,Neal Stephenson,2.0605111146497452,517
+167,"American Gods (American Gods, #1)",Neil Gaiman,3.6339973642475103,518
+322,Neverwhere,Neil Gaiman,2.7895502983415126,518
+283,"Good Omens: The Nice and Accurate Prophecies of Agnes Nutter, Witch","Terry Pratchett, Neil Gaiman",2.188406028162565,518
+377,Stardust,Neil Gaiman,2.136202375733268,518
+666,Anansi Boys,Neil Gaiman,2.0818245135522226,518
+165,"A Feast for Crows (A Song of Ice and Fire, #4)",George R.R. Martin,2.3220741400856224,519
+188,"A Dance with Dragons (A Song of Ice and Fire, #5)",George R.R. Martin,2.175256551678356,519
+104,The Road,Cormac McCarthy,1.3607438073349425,519
+106,Bossypants,Tina Fey,1.3007976647630433,519
+222,"The Bourne Identity (Jason Bourne, #1)",Robert Ludlum,1.2078527572580775,519
+105,"Allegiant (Divergent, #3)",Veronica Roth,3.0101677822819592,520
+57,The Secret Life of Bees,Sue Monk Kidd,2.7782926109524597,520
+45,Life of Pi,Yann Martel,2.25371344472215,520
+60,The Curious Incident of the Dog in the Night-Time,Mark Haddon,2.1913606535571706,520
+81,The Glass Castle,Jeannette Walls,1.95574232709357,520
+14,Animal Farm,George Orwell,2.6317425319427987,521
+28,Lord of the Flies,William Golding,2.022201515261549,521
+113,Catch-22,Joseph Heller,2.008225562136255,521
+162,The Stranger,"Albert Camus, Matthew    Ward",1.8630171999933756,521
+129,One Flew Over the Cuckoo's Nest,Ken Kesey,1.6663568409431384,521
+55,Brave New World,Aldous Huxley,2.13997065206323,522
+65,Slaughterhouse-Five,Kurt Vonnegut Jr.,1.7958864045211094,522
+48,Fahrenheit 451,Ray Bradbury,1.5591586313443977,522
+113,Catch-22,Joseph Heller,1.380383011692407,522
+8,The Catcher in the Rye,J.D. Salinger,1.354133736972005,522
+56,"Breaking Dawn (Twilight, #4)",Stephenie Meyer,3.6285307875704764,504
+125,Hamlet,"William Shakespeare, Richard Andrews, Rex Gibson",2.550835665092823,504
+64,My Sister's Keeper,Jodi Picoult,2.0347288895975892,504
+32,Of Mice and Men,John Steinbeck,1.980627719581259,504
+43,Jane Eyre,"Charlotte Brontë, Michael Mason",1.8602091391884619,504
+94,One Hundred Years of Solitude,"Gabriel García Márquez, Gregory Rabassa",3.1510553144734446,531
+85,The Giving Tree,Shel Silverstein,2.716251564646414,531
+22,The Lovely Bones,Alice Sebold,2.5200154252788156,531
+121,Lolita,"Vladimir Nabokov, Craig Raine",2.355767521380469,531
+180,Siddhartha,"Hermann Hesse, Hilda Rosner",2.1746571998642175,531
+13,1984,"George Orwell, Erich Fromm, Celâl Üster",3.3921276666561258,532
+59,Charlotte's Web,"E.B. White, Garth Williams, Rosemary Wells",2.6751347972526696,532
+54,"The Hitchhiker's Guide to the Galaxy (Hitchhiker's Guide to the Galaxy, #1)",Douglas Adams,2.311105117399401,532
+43,Jane Eyre,"Charlotte Brontë, Michael Mason",2.163306236348768,532
+33,Memoirs of a Geisha,Arthur Golden,2.0808753958235475,532
+123,"The Firm (Penguin Readers, Level 5)",John Grisham,3.103535091953779,533
+25,"Harry Potter and the Deathly Hallows (Harry Potter, #7)","J.K. Rowling, Mary GrandPré",3.020714371336733,533
+11,The Kite Runner,Khaled Hosseini,2.7406165030524448,533
+56,"Breaking Dawn (Twilight, #4)",Stephenie Meyer,1.9632310135771052,533
+833,The Chamber,John Grisham,1.6655454592668872,533
+161,"The Return of the King (The Lord of the Rings, #3)",J.R.R. Tolkien,3.2788437385882703,535
+14,Animal Farm,George Orwell,2.9175532491286,535
+37,"The Lion, the Witch, and the Wardrobe (Chronicles of Narnia, #1)",C.S. Lewis,2.8142240029055814,535
+65,Slaughterhouse-Five,Kurt Vonnegut Jr.,2.6482615741114355,535
+28,Lord of the Flies,William Golding,2.401911857268801,535
+24,"Harry Potter and the Goblet of Fire (Harry Potter, #4)","J.K. Rowling, Mary GrandPré",4.273070893597937,530
+5,The Great Gatsby,F. Scott Fitzgerald,3.218456780099891,530
+92,"Freakonomics: A Rogue Economist Explores the Hidden Side of Everything (Freakonomics, #1)","Steven D. Levitt, Stephen J. Dubner",2.6047963832206507,530
+15,The Diary of a Young Girl,"Anne Frank, Eleanor Roosevelt, B.M. Mooyaart-Doubleday",2.109186838512429,530
+65,Slaughterhouse-Five,Kurt Vonnegut Jr.,2.0157496262337466,530
+4,To Kill a Mockingbird,Harper Lee,3.2344114046949617,537
+25,"Harry Potter and the Deathly Hallows (Harry Potter, #7)","J.K. Rowling, Mary GrandPré",3.1939660561409577,537
+50,Where the Sidewalk Ends,Shel Silverstein,2.526106534330093,537
+35,The Alchemist,"Paulo Coelho, Alan R. Clarke",2.3540349146176727,537
+2547,"Violets Are Blue (Alex Cross, #7)",James Patterson,2.1746683233263107,537
+25,"Harry Potter and the Deathly Hallows (Harry Potter, #7)","J.K. Rowling, Mary GrandPré",4.2997654367689755,538
+13,1984,"George Orwell, Erich Fromm, Celâl Üster",1.9575265764204126,538
+42,"Little Women (Little Women, #1)",Louisa May Alcott,1.8592277258727026,538
+32,Of Mice and Men,John Steinbeck,1.8576258329575865,538
+64,My Sister's Keeper,Jodi Picoult,1.685248715800612,538
+5,The Great Gatsby,F. Scott Fitzgerald,3.3779444822184117,539
+115,Middlesex,Jeffrey Eugenides,2.670274804583079,539
+45,Life of Pi,Yann Martel,2.465546576880701,539
+60,The Curious Incident of the Dog in the Night-Time,Mark Haddon,2.1018860662797403,539
+162,The Stranger,"Albert Camus, Matthew    Ward",1.816628309413732,539
+806,"Wizard and Glass (The Dark Tower, #4)","Stephen King, Dave McKean",2.880717758213006,540
+243,Misery,Stephen King,2.6025879911425,540
+953,"The Dark Tower (The Dark Tower, #7)",Stephen King,2.5539655136750388,540
+65,Slaughterhouse-Five,Kurt Vonnegut Jr.,2.5367693388147843,540
+675,Firestarter,Stephen King,2.277754855250355,540
+213,The Metamorphosis,"Franz Kafka, Stanley Corngold",2.2336870183372652,542
+80,The Little Prince,"Antoine de Saint-Exupéry, Richard Howard, Dom Marcos Barbosa, Melina Karakosta",2.0075237917268907,542
+129,One Flew Over the Cuckoo's Nest,Ken Kesey,1.855096433562361,542
+178,The Bell Jar,Sylvia Plath,1.8158072533371226,542
+485,The Brothers Karamazov,"Fyodor Dostoyevsky, Richard Pevear, Larissa Volokhonsky",1.776794882297229,542
+28,Lord of the Flies,William Golding,3.730171335944525,546
+162,The Stranger,"Albert Camus, Matthew    Ward",2.9382868151117343,546
+7,The Hobbit,J.R.R. Tolkien,2.5454017659480477,546
+50,Where the Sidewalk Ends,Shel Silverstein,2.45895948137208,546
+177,Crime and Punishment,"Fyodor Dostoyevsky, David McDuff",2.337048249982954,546
+11,The Kite Runner,Khaled Hosseini,3.2701748728460958,547
+101,Me Talk Pretty One Day,David Sedaris,2.5390753853898334,547
+326,White Oleander,Janet Fitch,2.343063129577623,547
+325,A Prayer for Owen Meany,John Irving,2.1315596838554267,547
+409,Fried Green Tomatoes at the Whistle Stop Cafe,Fannie Flagg,2.023316015667653,547
+54,"The Hitchhiker's Guide to the Galaxy (Hitchhiker's Guide to the Galaxy, #1)",Douglas Adams,3.0068737418174463,548
+48,Fahrenheit 451,Ray Bradbury,2.91754536966257,548
+55,Brave New World,Aldous Huxley,2.8194605848384175,548
+432,"I, Robot (Robot #0.1)",Isaac Asimov,1.8499128245727685,548
+360,Do Androids Dream of Electric Sheep?,"Philip K. Dick, Roger Zelazny",1.6911166358356038,548
+146,The Goldfinch,Donna Tartt,2.7110493489760152,544
+112,"Me Before You (Me Before You, #1)",Jojo Moyes,2.0729428369479086,544
+8,The Catcher in the Rye,J.D. Salinger,1.9628020448742172,544
+267,The Nightingale,Kristin Hannah,1.908822045539952,544
+28,Lord of the Flies,William Golding,1.591127160405866,544
+188,"A Dance with Dragons (A Song of Ice and Fire, #5)",George R.R. Martin,3.2670627661619847,550
+70,"Ender's Game (Ender's Saga, #1)",Orson Scott Card,2.188125960528161,550
+118,The Joy Luck Club,Amy Tan,2.0581763192774796,550
+100,The Poisonwood Bible,Barbara Kingsolver,1.9170356223648506,550
+115,Middlesex,Jeffrey Eugenides,1.885337377595616,550
+140,"The Girl Who Kicked the Hornet's Nest (Millennium, #3)","Stieg Larsson, Reg Keeland",2.1853107741379474,552
+65,Slaughterhouse-Five,Kurt Vonnegut Jr.,2.0472205669489494,552
+162,The Stranger,"Albert Camus, Matthew    Ward",1.6567429877503153,552
+24,"Harry Potter and the Goblet of Fire (Harry Potter, #4)","J.K. Rowling, Mary GrandPré",1.5901845631497227,552
+21,"Harry Potter and the Order of the Phoenix (Harry Potter, #5)","J.K. Rowling, Mary GrandPré",1.5436722061464558,552
+313,The Light Between Oceans,M.L. Stedman,2.3029106877746757,267
+30,Gone Girl,Gillian Flynn,2.2775940734051137,267
+144,"Unbroken: A World War II Story of Survival, Resilience, and Redemption",Laura Hillenbrand,1.717986724328024,267
+359,And the Mountains Echoed,Khaled Hosseini,1.6487745788400319,267
+567,The Language of Flowers,Vanessa Diffenbaugh,1.5773983309648132,267
+84,"Jurassic Park (Jurassic Park, #1)",Michael Crichton,1.783675472960266,554
+54,"The Hitchhiker's Guide to the Galaxy (Hitchhiker's Guide to the Galaxy, #1)",Douglas Adams,1.7670152818934872,554
+227,The Client,John Grisham,1.7493606604653382,554
+157,Green Eggs and Ham,"Dr. Seuss, לאה נאור",1.6734282108264475,554
+10,Pride and Prejudice,Jane Austen,1.6396457096564792,554
+8,The Catcher in the Rye,J.D. Salinger,2.8169629163030194,549
+5,The Great Gatsby,F. Scott Fitzgerald,2.397429521657893,549
+65,Slaughterhouse-Five,Kurt Vonnegut Jr.,1.9463627007932238,549
+7,The Hobbit,J.R.R. Tolkien,1.8494945169663017,549
+113,Catch-22,Joseph Heller,1.6973020682915636,549
+368,"The Subtle Knife (His Dark Materials, #2)",Philip Pullman,2.96721721731168,557
+480,"The Amber Spyglass (His Dark Materials, #3)",Philip Pullman,2.6484336639393113,557
+263,Ella Enchanted,Gail Carson Levine,2.3818973233393885,557
+223,"Artemis Fowl (Artemis Fowl, #1)",Eoin Colfer,2.3287498087162124,557
+38,The Time Traveler's Wife,Audrey Niffenegger,2.2952982349027358,557
+167,"American Gods (American Gods, #1)",Neil Gaiman,2.6629590434901127,529
+322,Neverwhere,Neil Gaiman,1.8718194931202266,529
+104,The Road,Cormac McCarthy,1.8488219443525773,529
+196,Fight Club,Chuck Palahniuk,1.8350117775010713,529
+97,Dracula,"Bram Stoker, Nina Auerbach, David J. Skal",1.7405232533630521,529
+46,Water for Elephants,Sara Gruen,3.3410184475248323,558
+47,The Book Thief,Markus Zusak,3.18823496115234,558
+219,"The Chronicles of Narnia (Chronicles of Narnia, #1-7)","C.S. Lewis, Pauline Baynes",2.216047344889167,558
+11,The Kite Runner,Khaled Hosseini,1.953410234548387,558
+175,"The Last Olympian (Percy Jackson and the Olympians, #5)",Rick Riordan,1.9222117338149367,558
+11,The Kite Runner,Khaled Hosseini,1.5874040036362431,543
+191,Watchmen,"Alan Moore, Dave Gibbons, John Higgins",1.5775848075794303,543
+184,Matilda,"Roald Dahl, Quentin Blake",1.5504221671102631,543
+7,The Hobbit,J.R.R. Tolkien,1.5111269419908742,543
+292,"The Voyage of the Dawn Treader (Chronicles of Narnia, #3)","C.S. Lewis, Pauline Baynes",1.4783140100941714,543
+25,"Harry Potter and the Deathly Hallows (Harry Potter, #7)","J.K. Rowling, Mary GrandPré",4.413287335623054,561
+10,Pride and Prejudice,Jane Austen,3.3925570772269795,561
+188,"A Dance with Dragons (A Song of Ice and Fire, #5)",George R.R. Martin,3.3625933775490497,561
+46,Water for Elephants,Sara Gruen,2.7545491156673063,561
+47,The Book Thief,Markus Zusak,1.9999105275278213,561
+28,Lord of the Flies,William Golding,2.097901115171646,562
+48,Fahrenheit 451,Ray Bradbury,2.0536965865523342,562
+45,Life of Pi,Yann Martel,1.7397724021769472,562
+177,Crime and Punishment,"Fyodor Dostoyevsky, David McDuff",1.7302628457662796,562
+119,The Handmaid's Tale,Margaret Atwood,1.5847066713840878,562
+56,"Breaking Dawn (Twilight, #4)",Stephenie Meyer,3.842823160989116,563
+184,Matilda,"Roald Dahl, Quentin Blake",2.621396974099697,563
+158,"Charlie and the Chocolate Factory (Charlie Bucket, #1)","Roald Dahl, Quentin Blake",2.47256141728215,563
+373,The BFG,"Roald Dahl, Quentin Blake",1.830184250777484,563
+77,"Holes (Holes, #1)","Louis Sachar, Louis Sachar",1.8097010009961325,563
+171,Emma,"Jane Austen, Fiona Stafford",2.2046480967357995,564
+115,Middlesex,Jeffrey Eugenides,2.1411262120095227,564
+50,Where the Sidewalk Ends,Shel Silverstein,2.096547731249993,564
+119,The Handmaid's Tale,Margaret Atwood,1.7464273694635912,564
+38,The Time Traveler's Wife,Audrey Niffenegger,1.6789087170550065,564
+344,Naked,David Sedaris,2.7440516308808616,566
+119,The Handmaid's Tale,Margaret Atwood,2.488661875974824,566
+29,Romeo and Juliet,"William Shakespeare, Robert           Jackson",2.487849123235919,566
+40,"Eat, Pray, Love",Elizabeth Gilbert,2.4753592027125477,566
+59,Charlotte's Web,"E.B. White, Garth Williams, Rosemary Wells",2.368175692575247,566
+188,"A Dance with Dragons (A Song of Ice and Fire, #5)",George R.R. Martin,2.377691809578367,569
+117,"A Wrinkle in Time (A Wrinkle in Time Quintet, #1)",Madeleine L'Engle,1.951533399464442,569
+65,Slaughterhouse-Five,Kurt Vonnegut Jr.,1.7499829219648901,569
+5,The Great Gatsby,F. Scott Fitzgerald,1.7175806173038042,569
+126,Dune (Dune Chronicles #1),Frank Herbert,1.6750423123322054,569
+14,Animal Farm,George Orwell,2.7838609493698896,573
+36,"The Giver (The Giver, #1)",Lois Lowry,2.640147521348147,573
+29,Romeo and Juliet,"William Shakespeare, Robert           Jackson",2.6106334411337833,573
+32,Of Mice and Men,John Steinbeck,2.5719326323154967,573
+59,Charlotte's Web,"E.B. White, Garth Williams, Rosemary Wells",2.2770471419844434,573
+104,The Road,Cormac McCarthy,2.2042371463509314,574
+233,Love in the Time of Cholera,"Gabriel García Márquez, Edith Grossman",2.1242642429734473,574
+65,Slaughterhouse-Five,Kurt Vonnegut Jr.,2.085498000698005,574
+82,Into the Wild,Jon Krakauer,2.0396083234400377,574
+212,Atonement,Ian McEwan,2.028998625439482,574
+188,"A Dance with Dragons (A Song of Ice and Fire, #5)",George R.R. Martin,3.2166618450286046,578
+960,"The Gathering Storm (Wheel of Time, #12)","Robert Jordan, Brandon Sanderson",3.1797859348190487,578
+988,"Towers of Midnight (Wheel of Time, #13)","Robert Jordan, Brandon Sanderson",2.914739617903162,578
+1374,"A Memory of Light (Wheel of Time, #14)","Robert Jordan, Brandon Sanderson",2.349862277539992,578
+45,Life of Pi,Yann Martel,1.934478356683218,578
+24,"Harry Potter and the Goblet of Fire (Harry Potter, #4)","J.K. Rowling, Mary GrandPré",2.987572131271985,493
+119,The Handmaid's Tale,Margaret Atwood,2.4985571782678226,493
+42,"Little Women (Little Women, #1)",Louisa May Alcott,2.3996325240052943,493
+292,"The Voyage of the Dawn Treader (Chronicles of Narnia, #3)","C.S. Lewis, Pauline Baynes",2.228761745230019,493
+133,"Anne of Green Gables (Anne of Green Gables, #1)",L.M. Montgomery,2.214438334530847,493
+30,Gone Girl,Gillian Flynn,2.6971575423238034,582
+141,The Martian,Andy Weir,2.1318282755475693,582
+68,The Perks of Being a Wallflower,Stephen Chbosky,1.8438447787642394,582
+215,Ready Player One,Ernest Cline,1.7565412055789538,582
+185,The Night Circus,Erin Morgenstern,1.540095255995302,582
+43,Jane Eyre,"Charlotte Brontë, Michael Mason",2.945453839691654,583
+189,"The Lord of the Rings (The Lord of the Rings, #1-3)",J.R.R. Tolkien,1.9664355623756151,583
+137,"Outlander (Outlander, #1)",Diana Gabaldon,1.933543908905006,583
+79,The Odyssey,"Homer, Robert Fagles, E.V. Rieu, Frédéric Mugler, Bernard Knox",1.6976472845398052,583
+714,King Lear,William Shakespeare,1.6924662203481071,583
+133,"Anne of Green Gables (Anne of Green Gables, #1)",L.M. Montgomery,1.466632016707304,580
+8,The Catcher in the Rye,J.D. Salinger,1.416951217819828,580
+311,The Thorn Birds,Colleen McCullough,1.2139342528466008,580
+198,The Color Purple,Alice Walker,1.1026061285967894,580
+117,"A Wrinkle in Time (A Wrinkle in Time Quintet, #1)",Madeleine L'Engle,1.0494127774136979,580
+871,"Dead in the Family (Sookie Stackhouse, #10)",Charlaine Harris,2.2197847746148547,555
+19,"The Fellowship of the Ring (The Lord of the Rings, #1)",J.R.R. Tolkien,1.969650746671811,555
+7,The Hobbit,J.R.R. Tolkien,1.5834791497852958,555
+1201,"Dead Reckoning (Sookie Stackhouse, #11)",Charlaine Harris,1.5783074551681702,555
+4,To Kill a Mockingbird,Harper Lee,1.4776811641030851,555
+33,Memoirs of a Geisha,Arthur Golden,2.312019168904951,585
+60,The Curious Incident of the Dog in the Night-Time,Mark Haddon,2.1272664637800123,585
+66,Gone with the Wind,Margaret Mitchell,1.567651920788611,585
+67,A Thousand Splendid Suns,Khaled Hosseini,1.5606309185184042,585
+57,The Secret Life of Bees,Sue Monk Kidd,1.4772457956015053,585
+25,"Harry Potter and the Deathly Hallows (Harry Potter, #7)","J.K. Rowling, Mary GrandPré",3.5442956142421047,590
+50,Where the Sidewalk Ends,Shel Silverstein,1.8950058374685337,590
+353,Othello,William Shakespeare,1.6818256250411316,590
+117,"A Wrinkle in Time (A Wrinkle in Time Quintet, #1)",Madeleine L'Engle,1.5097599763851168,590
+28,Lord of the Flies,William Golding,1.4978332119911697,590
+5,The Great Gatsby,F. Scott Fitzgerald,2.409498039283498,307
+143,All the Light We Cannot See,Anthony Doerr,2.097589222954103,307
+104,The Road,Cormac McCarthy,1.7888697701123346,307
+8,The Catcher in the Rye,J.D. Salinger,1.7733932049975132,307
+6,The Fault in Our Stars,John Green,1.7224677342679624,307
+33,Memoirs of a Geisha,Arthur Golden,2.819670367430033,592
+60,The Curious Incident of the Dog in the Night-Time,Mark Haddon,2.6580349461627866,592
+38,The Time Traveler's Wife,Audrey Niffenegger,2.590503433807264,592
+28,Lord of the Flies,William Golding,2.40771785068755,592
+140,"The Girl Who Kicked the Hornet's Nest (Millennium, #3)","Stieg Larsson, Reg Keeland",2.1569084895139228,592
+347,"Prince Caspian (Chronicles of Narnia, #2)",C.S. Lewis,2.9760240224890526,589
+141,The Martian,Andy Weir,2.684729887206761,589
+167,"American Gods (American Gods, #1)",Neil Gaiman,2.3706449166399275,589
+232,"The Gunslinger (The Dark Tower, #1)",Stephen King,2.3423190683190294,589
+104,The Road,Cormac McCarthy,2.0722081839388307,589
+14,Animal Farm,George Orwell,2.495752224753587,595
+92,"Freakonomics: A Rogue Economist Explores the Hidden Side of Everything (Freakonomics, #1)","Steven D. Levitt, Stephen J. Dubner",2.219856663910571,595
+8,The Catcher in the Rye,J.D. Salinger,2.131196253822233,595
+87,Night (The Night Trilogy #1),"Elie Wiesel, Marion Wiesel",2.0300496874737024,595
+79,The Odyssey,"Homer, Robert Fagles, E.V. Rieu, Frédéric Mugler, Bernard Knox",1.9309445080327161,595
+32,Of Mice and Men,John Steinbeck,2.5648921657076564,598
+8,The Catcher in the Rye,J.D. Salinger,2.5473643014471565,598
+28,Lord of the Flies,William Golding,1.9924660432423957,598
+43,Jane Eyre,"Charlotte Brontë, Michael Mason",1.914796740072286,598
+131,The Grapes of Wrath,John Steinbeck,1.8864238898758192,598
+11,The Kite Runner,Khaled Hosseini,2.6096911703026,579
+60,The Curious Incident of the Dog in the Night-Time,Mark Haddon,1.74191541315409,579
+135,"A Storm of Swords (A Song of Ice and Fire, #3)",George R.R. Martin,1.7022394605419664,579
+45,Life of Pi,Yann Martel,1.6443467361361372,579
+33,Memoirs of a Geisha,Arthur Golden,1.6163044456697138,579
+25,"Harry Potter and the Deathly Hallows (Harry Potter, #7)","J.K. Rowling, Mary GrandPré",3.6613570050581856,599
+154,Macbeth,William Shakespeare,2.455363717721582,599
+219,"The Chronicles of Narnia (Chronicles of Narnia, #1-7)","C.S. Lewis, Pauline Baynes",2.3224764413504158,599
+43,Jane Eyre,"Charlotte Brontë, Michael Mason",2.2308763783721037,599
+77,"Holes (Holes, #1)","Louis Sachar, Louis Sachar",2.175590193375466,599
+25,"Harry Potter and the Deathly Hallows (Harry Potter, #7)","J.K. Rowling, Mary GrandPré",4.489371549010491,600
+31,The Help,Kathryn Stockett,2.922833425222102,600
+33,Memoirs of a Geisha,Arthur Golden,2.5405978091024153,600
+188,"A Dance with Dragons (A Song of Ice and Fire, #5)",George R.R. Martin,2.312239263362026,600
+14,Animal Farm,George Orwell,2.2140192436796657,600
+283,"Good Omens: The Nice and Accurate Prophecies of Agnes Nutter, Witch","Terry Pratchett, Neil Gaiman",4.497456974727692,602
+755,"Mort (Death, #1; Discworld, #4)",Terry Pratchett,3.7086638400830885,602
+322,Neverwhere,Neil Gaiman,3.688167469155089,602
+1089,"Equal Rites (Discworld, #3; Witches #1)",Terry Pratchett,3.309033564283565,602
+1768,"Wyrd Sisters (Discworld, #6; Witches #2)",Terry Pratchett,3.096360369571378,602
+13,1984,"George Orwell, Erich Fromm, Celâl Üster",3.858083617296646,603
+129,One Flew Over the Cuckoo's Nest,Ken Kesey,2.2298584515360798,603
+48,Fahrenheit 451,Ray Bradbury,2.128737494073687,603
+45,Life of Pi,Yann Martel,2.088025050539932,603
+54,"The Hitchhiker's Guide to the Galaxy (Hitchhiker's Guide to the Galaxy, #1)",Douglas Adams,2.0050807200451315,603
+47,The Book Thief,Markus Zusak,2.872689109007993,608
+35,The Alchemist,"Paulo Coelho, Alan R. Clarke",2.699851630610238,608
+115,Middlesex,Jeffrey Eugenides,2.3221894705942194,608
+40,"Eat, Pray, Love",Elizabeth Gilbert,2.2615233614953003,608
+20,"Mockingjay (The Hunger Games, #3)",Suzanne Collins,2.239316292880604,608
+54,"The Hitchhiker's Guide to the Galaxy (Hitchhiker's Guide to the Galaxy, #1)",Douglas Adams,3.8437034625343256,607
+2501,"Soul Music (Discworld, #16; Death, #3)",Terry Pratchett,2.4289296407113934,607
+55,Brave New World,Aldous Huxley,2.3138741850404485,607
+2881,"Making Money (Discworld, #36; Moist Von Lipwig, #2)",Terry Pratchett,2.245882220088546,607
+48,Fahrenheit 451,Ray Bradbury,2.1938020987681197,607
+59,Charlotte's Web,"E.B. White, Garth Williams, Rosemary Wells",2.8236763004958068,610
+158,"Charlie and the Chocolate Factory (Charlie Bucket, #1)","Roald Dahl, Quentin Blake",2.010281131906866,610
+157,Green Eggs and Ham,"Dr. Seuss, לאה נאור",1.9393831042100738,610
+29,Romeo and Juliet,"William Shakespeare, Robert           Jackson",1.7006205735184285,610
+117,"A Wrinkle in Time (A Wrinkle in Time Quintet, #1)",Madeleine L'Engle,1.6638708962766566,610
+25,"Harry Potter and the Deathly Hallows (Harry Potter, #7)","J.K. Rowling, Mary GrandPré",4.253228136346325,613
+205,"Interview with the Vampire (The Vampire Chronicles, #1)",Anne Rice,1.5687085074250604,613
+2549,"Blue Moon (Anita Blake, Vampire Hunter, #8)",Laurell K. Hamilton,1.5529066171710935,613
+126,Dune (Dune Chronicles #1),Frank Herbert,1.4178913632243229,613
+189,"The Lord of the Rings (The Lord of the Rings, #1-3)",J.R.R. Tolkien,1.342381698326437,613
+154,Macbeth,William Shakespeare,3.324217036618895,606
+59,Charlotte's Web,"E.B. White, Garth Williams, Rosemary Wells",2.204898318089874,606
+50,Where the Sidewalk Ends,Shel Silverstein,2.1335206403750924,606
+353,Othello,William Shakespeare,2.107897749901057,606
+57,The Secret Life of Bees,Sue Monk Kidd,2.011324692298371,606
+31,The Help,Kathryn Stockett,3.3657720946476526,605
+33,Memoirs of a Geisha,Arthur Golden,3.296418118979133,605
+111,The Memory Keeper's Daughter,Kim Edwards,2.2745898111841316,605
+81,The Glass Castle,Jeannette Walls,2.1566465722776362,605
+8,The Catcher in the Rye,J.D. Salinger,1.8456791403922537,605
+146,The Goldfinch,Donna Tartt,2.5976195318577435,612
+217,"The Devil in the White City: Murder, Magic, and Madness at the Fair That Changed America","Erik Larson, Tony Goldwyn",2.4527895399578727,612
+119,The Handmaid's Tale,Margaret Atwood,2.2940513632436708,612
+104,The Road,Cormac McCarthy,2.2474658167445325,612
+495,A Heartbreaking Work of Staggering Genius,Dave Eggers,2.1191631828315387,612
+42,"Little Women (Little Women, #1)",Louisa May Alcott,3.730091323765173,615
+46,Water for Elephants,Sara Gruen,2.659161141671816,615
+140,"The Girl Who Kicked the Hornet's Nest (Millennium, #3)","Stieg Larsson, Reg Keeland",2.3837641010424315,615
+60,The Curious Incident of the Dog in the Night-Time,Mark Haddon,2.3241382265562027,615
+57,The Secret Life of Bees,Sue Monk Kidd,2.2544971230460296,615
+76,Sense and Sensibility,"Jane Austen, Tony Tanner, Ros Ballaster",2.5088741880321352,616
+14,Animal Farm,George Orwell,2.000310959683064,616
+138,The Scarlet Letter,"Nathaniel Hawthorne, Thomas E. Connolly, Nina Baym",1.9509591234778543,616
+230,Persuasion,"Jane Austen, James Kinsley, Deidre Shauna Lynch",1.9280132553590488,616
+79,The Odyssey,"Homer, Robert Fagles, E.V. Rieu, Frédéric Mugler, Bernard Knox",1.8883527973269525,616
+68,The Perks of Being a Wallflower,Stephen Chbosky,1.9484624229270822,619
+36,"The Giver (The Giver, #1)",Lois Lowry,1.931901887032864,619
+5,The Great Gatsby,F. Scott Fitzgerald,1.777274842882532,619
+143,All the Light We Cannot See,Anthony Doerr,1.7200746490914023,619
+147,Thirteen Reasons Why,Jay Asher,1.5321464159258005,619
+14,Animal Farm,George Orwell,2.9763282673015543,623
+8,The Catcher in the Rye,J.D. Salinger,2.8855996390205836,623
+60,The Curious Incident of the Dog in the Night-Time,Mark Haddon,2.0961522767991023,623
+18,"Harry Potter and the Prisoner of Azkaban (Harry Potter, #3)","J.K. Rowling, Mary GrandPré, Rufus Beck",1.8852738939395723,623
+27,"Harry Potter and the Half-Blood Prince (Harry Potter, #6)","J.K. Rowling, Mary GrandPré",1.8005583940327314,623
+65,Slaughterhouse-Five,Kurt Vonnegut Jr.,1.8891579541187482,626
+101,Me Talk Pretty One Day,David Sedaris,1.6359934620129364,626
+104,The Road,Cormac McCarthy,1.6040988072046491,626
+624,"All Together Dead (Sookie Stackhouse, #7)",Charlaine Harris,1.3765656971919233,626
+60,The Curious Incident of the Dog in the Night-Time,Mark Haddon,1.277422152358223,626
+141,The Martian,Andy Weir,2.0807502236564557,618
+176,It,Stephen King,1.9881816839756308,618
+232,"The Gunslinger (The Dark Tower, #1)",Stephen King,1.6742199746877156,618
+54,"The Hitchhiker's Guide to the Galaxy (Hitchhiker's Guide to the Galaxy, #1)",Douglas Adams,1.6685851756440677,618
+104,The Road,Cormac McCarthy,1.5792519922772024,618
+2,"Harry Potter and the Sorcerer's Stone (Harry Potter, #1)","J.K. Rowling, Mary GrandPré",3.0146793034831347,628
+477,"Killing Floor (Jack Reacher, #1)",Lee Child,1.9774199992699404,628
+64,My Sister's Keeper,Jodi Picoult,1.871877970143056,628
+1358,"One Shot (Jack Reacher, #9)",Lee Child,1.589383004628375,628
+145,Deception Point,Dan Brown,1.547336462021033,628
+30,Gone Girl,Gillian Flynn,2.827413654744591,630
+140,"The Girl Who Kicked the Hornet's Nest (Millennium, #3)","Stieg Larsson, Reg Keeland",2.5668651986618096,630
+5,The Great Gatsby,F. Scott Fitzgerald,2.505876540165731,630
+86,A Time to Kill,John Grisham,2.001071210207208,630
+167,"American Gods (American Gods, #1)",Neil Gaiman,1.853103913439365,630
+27,"Harry Potter and the Half-Blood Prince (Harry Potter, #6)","J.K. Rowling, Mary GrandPré",3.002473020631535,632
+55,Brave New World,Aldous Huxley,2.7112243556842155,632
+173,A Clockwork Orange,Anthony Burgess,2.277542797026725,632
+5,The Great Gatsby,F. Scott Fitzgerald,2.2658275552742713,632
+350,Fear and Loathing in Las Vegas,"Hunter S. Thompson, Ralph Steadman",1.7973515868997834,632
+23,"Harry Potter and the Chamber of Secrets (Harry Potter, #2)","J.K. Rowling, Mary GrandPré",3.7822703466915737,634
+56,"Breaking Dawn (Twilight, #4)",Stephenie Meyer,3.71376042205676,634
+191,Watchmen,"Alan Moore, Dave Gibbons, John Higgins",2.9636771135493043,634
+5,The Great Gatsby,F. Scott Fitzgerald,2.635976146516911,634
+65,Slaughterhouse-Five,Kurt Vonnegut Jr.,2.624820051314225,634
+60,The Curious Incident of the Dog in the Night-Time,Mark Haddon,3.0315847905623885,635
+18,"Harry Potter and the Prisoner of Azkaban (Harry Potter, #3)","J.K. Rowling, Mary GrandPré, Rufus Beck",2.2904127297776573,635
+63,Wuthering Heights,"Emily Brontë, Richard J. Dunn",2.122539395225447,635
+23,"Harry Potter and the Chamber of Secrets (Harry Potter, #2)","J.K. Rowling, Mary GrandPré",2.0337239760461787,635
+171,Emma,"Jane Austen, Fiona Stafford",1.982244343396351,635
+31,The Help,Kathryn Stockett,3.5353731742856693,637
+38,The Time Traveler's Wife,Audrey Niffenegger,2.989805402604497,637
+9,"Angels & Demons  (Robert Langdon, #1)",Dan Brown,2.608084839022899,637
+136,Divine Secrets of the Ya-Ya Sisterhood,Rebecca Wells,2.2780645446807686,637
+100,The Poisonwood Bible,Barbara Kingsolver,2.1446192395773322,637
+25,"Harry Potter and the Deathly Hallows (Harry Potter, #7)","J.K. Rowling, Mary GrandPré",3.2474467991226463,639
+65,Slaughterhouse-Five,Kurt Vonnegut Jr.,2.1463589516578963,639
+85,The Giving Tree,Shel Silverstein,2.141653185369782,639
+372,Dress Your Family in Corduroy and Denim,David Sedaris,1.8485203733022797,639
+92,"Freakonomics: A Rogue Economist Explores the Hidden Side of Everything (Freakonomics, #1)","Steven D. Levitt, Stephen J. Dubner",1.6270710263461317,639
+5,The Great Gatsby,F. Scott Fitzgerald,3.0142000293523457,494
+45,Life of Pi,Yann Martel,2.4706242531540785,494
+60,The Curious Incident of the Dog in the Night-Time,Mark Haddon,2.467559074133367,494
+143,All the Light We Cannot See,Anthony Doerr,2.3580535004676815,494
+100,The Poisonwood Bible,Barbara Kingsolver,2.106440947702067,494
+7,The Hobbit,J.R.R. Tolkien,3.0758849222339033,627
+332,"The Magician's Nephew (Chronicles of Narnia, #6)",C.S. Lewis,1.8631710513844024,627
+35,The Alchemist,"Paulo Coelho, Alan R. Clarke",1.6256970612457897,627
+145,Deception Point,Dan Brown,1.5119036805152521,627
+189,"The Lord of the Rings (The Lord of the Rings, #1-3)",J.R.R. Tolkien,1.4859185258174203,627
+46,Water for Elephants,Sara Gruen,2.4869176577803023,643
+36,"The Giver (The Giver, #1)",Lois Lowry,2.19637698953283,643
+724,"From Dead to Worse (Sookie Stackhouse, #8)",Charlaine Harris,2.1613802529383848,643
+748,"Dead and Gone (Sookie Stackhouse, #9)",Charlaine Harris,2.070442212916641,643
+15,The Diary of a Young Girl,"Anne Frank, Eleanor Roosevelt, B.M. Mooyaart-Doubleday",2.033804469983095,643
+140,"The Girl Who Kicked the Hornet's Nest (Millennium, #3)","Stieg Larsson, Reg Keeland",2.5137521962968736,234
+205,"Interview with the Vampire (The Vampire Chronicles, #1)",Anne Rice,2.080023295871175,234
+37,"The Lion, the Witch, and the Wardrobe (Chronicles of Narnia, #1)",C.S. Lewis,2.044097291363788,234
+161,"The Return of the King (The Lord of the Rings, #3)",J.R.R. Tolkien,1.883363869082247,234
+155,"The Two Towers (The Lord of the Rings, #2)",J.R.R. Tolkien,1.853436219266378,234
+47,The Book Thief,Markus Zusak,3.3503723383889876,650
+2,"Harry Potter and the Sorcerer's Stone (Harry Potter, #1)","J.K. Rowling, Mary GrandPré",2.8078052217248595,650
+68,The Perks of Being a Wallflower,Stephen Chbosky,2.7446654697583392,650
+74,Looking for Alaska,John Green,2.7152832424035482,650
+46,Water for Elephants,Sara Gruen,2.4930543238252745,650
+35,The Alchemist,"Paulo Coelho, Alan R. Clarke",1.793958281315846,651
+44,"The Notebook (The Notebook, #1)",Nicholas Sparks,1.4216300741838301,651
+201,"The Lost Symbol (Robert Langdon, #3)",Dan Brown,1.4157828265262082,651
+75,"Bridget Jones's Diary (Bridget Jones, #1)",Helen Fielding,1.3626446262762424,651
+11,The Kite Runner,Khaled Hosseini,1.2777732770157484,651
+28,Lord of the Flies,William Golding,2.3826354589278598,648
+22,The Lovely Bones,Alice Sebold,1.8825310952628205,648
+94,One Hundred Years of Solitude,"Gabriel García Márquez, Gregory Rabassa",1.69624400169922,648
+55,Brave New World,Aldous Huxley,1.6405743450221397,648
+554,"Voyager (Outlander, #3)",Diana Gabaldon,1.552464366218239,648
+48,Fahrenheit 451,Ray Bradbury,2.9198206991826168,653
+161,"The Return of the King (The Lord of the Rings, #3)",J.R.R. Tolkien,1.9653956224593643,653
+155,"The Two Towers (The Lord of the Rings, #2)",J.R.R. Tolkien,1.964577701109268,653
+28,Lord of the Flies,William Golding,1.8427914751574992,653
+712,"Drums of Autumn (Outlander, #4)",Diana Gabaldon,1.6116259655355298,653
+45,Life of Pi,Yann Martel,2.4250442185448033,654
+35,The Alchemist,"Paulo Coelho, Alan R. Clarke",2.30755147225034,654
+38,The Time Traveler's Wife,Audrey Niffenegger,2.1622155462875474,654
+67,A Thousand Splendid Suns,Khaled Hosseini,2.13143601193256,654
+4,To Kill a Mockingbird,Harper Lee,1.9668812069396608,654
+67,A Thousand Splendid Suns,Khaled Hosseini,2.7558526921360817,656
+19,"The Fellowship of the Ring (The Lord of the Rings, #1)",J.R.R. Tolkien,2.2398559598537275,656
+92,"Freakonomics: A Rogue Economist Explores the Hidden Side of Everything (Freakonomics, #1)","Steven D. Levitt, Stephen J. Dubner",2.1759372088593154,656
+119,The Handmaid's Tale,Margaret Atwood,2.1390071396359653,656
+47,The Book Thief,Markus Zusak,2.071545931476207,656
+70,"Ender's Game (Ender's Saga, #1)",Orson Scott Card,3.1620072090657496,657
+25,"Harry Potter and the Deathly Hallows (Harry Potter, #7)","J.K. Rowling, Mary GrandPré",3.0611526973920116,657
+188,"A Dance with Dragons (A Song of Ice and Fire, #5)",George R.R. Martin,2.8602775058324763,657
+48,Fahrenheit 451,Ray Bradbury,2.4776818908854072,657
+126,Dune (Dune Chronicles #1),Frank Herbert,1.9793697247139659,657
+45,Life of Pi,Yann Martel,1.5540660411686251,391
+477,"Killing Floor (Jack Reacher, #1)",Lee Child,1.2052549872776177,391
+60,The Curious Incident of the Dog in the Night-Time,Mark Haddon,1.1329640430331736,391
+267,The Nightingale,Kristin Hannah,1.1112134736425494,391
+137,"Outlander (Outlander, #1)",Diana Gabaldon,1.1057004589393058,391
+4,To Kill a Mockingbird,Harper Lee,4.862473732044085,658
+167,"American Gods (American Gods, #1)",Neil Gaiman,2.9475558075979977,658
+55,Brave New World,Aldous Huxley,2.4222346173300444,658
+48,Fahrenheit 451,Ray Bradbury,2.254631636112205,658
+54,"The Hitchhiker's Guide to the Galaxy (Hitchhiker's Guide to the Galaxy, #1)",Douglas Adams,2.2167960557881536,658
+125,Hamlet,"William Shakespeare, Richard Andrews, Rex Gibson",3.082316057380291,624
+102,Where the Wild Things Are,Maurice Sendak,2.1962895146445556,624
+138,The Scarlet Letter,"Nathaniel Hawthorne, Thomas E. Connolly, Nina Baym",2.1685216413336628,624
+15,The Diary of a Young Girl,"Anne Frank, Eleanor Roosevelt, B.M. Mooyaart-Doubleday",2.1304893075425135,624
+37,"The Lion, the Witch, and the Wardrobe (Chronicles of Narnia, #1)",C.S. Lewis,2.1249692477242528,624
+188,"A Dance with Dragons (A Song of Ice and Fire, #5)",George R.R. Martin,2.6293311566491377,84
+146,The Goldfinch,Donna Tartt,1.2807856304631473,84
+17,"Catching Fire (The Hunger Games, #2)",Suzanne Collins,1.0192746391803025,84
+344,Naked,David Sedaris,0.9865663311267338,84
+104,The Road,Cormac McCarthy,0.9639548561007687,84
+64,My Sister's Keeper,Jodi Picoult,2.6288626674603974,662
+57,The Secret Life of Bees,Sue Monk Kidd,2.4193737576411065,662
+136,Divine Secrets of the Ya-Ya Sisterhood,Rebecca Wells,1.795282273579205,662
+38,The Time Traveler's Wife,Audrey Niffenegger,1.7478004053510514,662
+44,"The Notebook (The Notebook, #1)",Nicholas Sparks,1.6774016013197222,662
+4,To Kill a Mockingbird,Harper Lee,1.9040246884953165,665
+65,Slaughterhouse-Five,Kurt Vonnegut Jr.,1.752797774072734,665
+26,"The Da Vinci Code (Robert Langdon, #2)",Dan Brown,1.3786276440543215,665
+32,Of Mice and Men,John Steinbeck,1.3121983523846947,665
+113,Catch-22,Joseph Heller,1.267422019439392,665
+30,Gone Girl,Gillian Flynn,2.362806173599833,587
+141,The Martian,Andy Weir,2.293908759002353,587
+26,"The Da Vinci Code (Robert Langdon, #2)",Dan Brown,1.8822938027501186,587
+31,The Help,Kathryn Stockett,1.7039796857199199,587
+46,Water for Elephants,Sara Gruen,1.5428983069101583,587
+28,Lord of the Flies,William Golding,2.283079002696912,486
+65,Slaughterhouse-Five,Kurt Vonnegut Jr.,1.6172856465850536,486
+154,Macbeth,William Shakespeare,1.6106336321903207,486
+50,Where the Sidewalk Ends,Shel Silverstein,1.5511935819896518,486
+48,Fahrenheit 451,Ray Bradbury,1.4615707716842226,486
+188,"A Dance with Dragons (A Song of Ice and Fire, #5)",George R.R. Martin,2.696685654839397,670
+26,"The Da Vinci Code (Robert Langdon, #2)",Dan Brown,2.00504738083417,670
+22,The Lovely Bones,Alice Sebold,1.7548256534449007,670
+15,The Diary of a Young Girl,"Anne Frank, Eleanor Roosevelt, B.M. Mooyaart-Doubleday",1.7070846407117055,670
+38,The Time Traveler's Wife,Audrey Niffenegger,1.6601444009191597,670
+188,"A Dance with Dragons (A Song of Ice and Fire, #5)",George R.R. Martin,2.9257720675259553,218
+4,To Kill a Mockingbird,Harper Lee,1.5640055112293032,218
+141,The Martian,Andy Weir,1.4837486214902949,218
+146,The Goldfinch,Donna Tartt,1.4470036837531581,218
+115,Middlesex,Jeffrey Eugenides,1.3958776904665462,218
+43,Jane Eyre,"Charlotte Brontë, Michael Mason",2.715921012706613,675
+195,The Guernsey Literary and Potato Peel Pie Society,"Mary Ann Shaffer, Annie Barrows",2.1051844272452356,675
+31,The Help,Kathryn Stockett,2.0712445273232882,675
+171,Emma,"Jane Austen, Fiona Stafford",2.047308819399963,675
+61,The Girl on the Train,Paula Hawkins,1.8582775912580884,675
+54,"The Hitchhiker's Guide to the Galaxy (Hitchhiker's Guide to the Galaxy, #1)",Douglas Adams,2.6172888959913196,679
+70,"Ender's Game (Ender's Saga, #1)",Orson Scott Card,2.3513598630798165,679
+276,Foundation (Foundation #1),Isaac Asimov,1.9637377659669017,679
+209,"The Silence of the Lambs  (Hannibal Lecter, #2)",Thomas Harris,1.881966901810504,679
+39,"A Game of Thrones (A Song of Ice and Fire, #1)",George R.R. Martin,1.76867135025384,679
+38,The Time Traveler's Wife,Audrey Niffenegger,3.199462254026724,647
+24,"Harry Potter and the Goblet of Fire (Harry Potter, #4)","J.K. Rowling, Mary GrandPré",2.2651483066554796,647
+25,"Harry Potter and the Deathly Hallows (Harry Potter, #7)","J.K. Rowling, Mary GrandPré",2.2188651957161896,647
+136,Divine Secrets of the Ya-Ya Sisterhood,Rebecca Wells,2.048824082810367,647
+40,"Eat, Pray, Love",Elizabeth Gilbert,2.020756368970323,647
+871,"Dead in the Family (Sookie Stackhouse, #10)",Charlaine Harris,2.3290500702750636,682
+84,"Jurassic Park (Jurassic Park, #1)",Michael Crichton,2.0861648187929096,682
+9,"Angels & Demons  (Robert Langdon, #1)",Dan Brown,1.8162631208341786,682
+1201,"Dead Reckoning (Sookie Stackhouse, #11)",Charlaine Harris,1.6543890434517163,682
+963,The Partner,John Grisham,1.3904795380053154,682
+162,The Stranger,"Albert Camus, Matthew    Ward",2.7126797770243622,412
+95,The Picture of Dorian Gray,"Oscar Wilde, Jeffrey Eugenides",2.526123875151501,412
+28,Lord of the Flies,William Golding,2.516279872780499,412
+178,The Bell Jar,Sylvia Plath,2.3522045724040357,412
+32,Of Mice and Men,John Steinbeck,2.3509494633542696,412
+8,The Catcher in the Rye,J.D. Salinger,3.1499202658323684,684
+32,Of Mice and Men,John Steinbeck,3.04475700985271,684
+11,The Kite Runner,Khaled Hosseini,2.4591507312641387,684
+101,Me Talk Pretty One Day,David Sedaris,2.282720959275212,684
+59,Charlotte's Web,"E.B. White, Garth Williams, Rosemary Wells",2.2184482841760342,684
+25,"Harry Potter and the Deathly Hallows (Harry Potter, #7)","J.K. Rowling, Mary GrandPré",3.5319015662260704,687
+37,"The Lion, the Witch, and the Wardrobe (Chronicles of Narnia, #1)",C.S. Lewis,1.8134386396186952,687
+93,The Secret Garden,Frances Hodgson Burnett,1.7317385421935407,687
+53,"Eragon (The Inheritance Cycle, #1)",Christopher Paolini,1.7214187584032794,687
+133,"Anne of Green Gables (Anne of Green Gables, #1)",L.M. Montgomery,1.7155540788893682,687
+14,Animal Farm,George Orwell,3.1305138658592178,688
+5,The Great Gatsby,F. Scott Fitzgerald,2.985752844955192,688
+27,"Harry Potter and the Half-Blood Prince (Harry Potter, #6)","J.K. Rowling, Mary GrandPré",2.839564032485597,688
+25,"Harry Potter and the Deathly Hallows (Harry Potter, #7)","J.K. Rowling, Mary GrandPré",2.8197895891147096,688
+48,Fahrenheit 451,Ray Bradbury,2.6431929801632044,688
+1278,"Knife of Dreams (Wheel of Time, #11)",Robert Jordan,4.252161679233236,691
+1374,"A Memory of Light (Wheel of Time, #14)","Robert Jordan, Brandon Sanderson",3.343935398305009,691
+307,"The Wise Man's Fear (The Kingkiller Chronicle, #2)",Patrick Rothfuss,2.9651701162098982,691
+862,"Words of Radiance (The Stormlight Archive, #2)",Brandon Sanderson,2.75006662255407,691
+1018,"Royal Assassin (Farseer Trilogy, #2)",Robin Hobb,2.1615169176749447,691
+162,The Stranger,"Albert Camus, Matthew    Ward",3.0726824631144165,349
+32,Of Mice and Men,John Steinbeck,2.83924299770216,349
+129,One Flew Over the Cuckoo's Nest,Ken Kesey,2.8041159469795045,349
+130,The Old Man and the Sea,Ernest Hemingway,2.717157936607138,349
+180,Siddhartha,"Hermann Hesse, Hilda Rosner",2.5075000782626535,349
+31,The Help,Kathryn Stockett,2.8408580332683555,697
+57,The Secret Life of Bees,Sue Monk Kidd,2.597390156314525,697
+226,Dark Places,Gillian Flynn,2.479444397446262,697
+75,"Bridget Jones's Diary (Bridget Jones, #1)",Helen Fielding,2.370027012938405,697
+124,Room,Emma Donoghue,2.2082985010290166,697
+131,The Grapes of Wrath,John Steinbeck,2.201939877123349,699
+113,Catch-22,Joseph Heller,2.0828116267733403,699
+94,One Hundred Years of Solitude,"Gabriel García Márquez, Gregory Rabassa",1.9103860119786955,699
+115,Middlesex,Jeffrey Eugenides,1.910320143561177,699
+225,East of Eden,John Steinbeck,1.7846485843582598,699
+101,Me Talk Pretty One Day,David Sedaris,3.1433672422268177,698
+94,One Hundred Years of Solitude,"Gabriel García Márquez, Gregory Rabassa",2.672587844580421,698
+162,The Stranger,"Albert Camus, Matthew    Ward",2.465609439188096,698
+113,Catch-22,Joseph Heller,2.3329070054727934,698
+104,The Road,Cormac McCarthy,2.300211550728011,698
+112,"Me Before You (Me Before You, #1)",Jojo Moyes,2.46699844832514,669
+46,Water for Elephants,Sara Gruen,2.3599484419983785,669
+235,The Husband's Secret,Liane Moriarty,2.289483985343793,669
+262,Big Little Lies,Liane Moriarty,2.244418171834807,669
+6,The Fault in Our Stars,John Green,1.9081249097297945,669
+17,"Catching Fire (The Hunger Games, #2)",Suzanne Collins,3.22969239167799,663
+1821,"Fearless Fourteen (Stephanie Plum, #14)",Janet Evanovich,2.4891234021802187,663
+32,Of Mice and Men,John Steinbeck,2.4467637291523148,663
+59,Charlotte's Web,"E.B. White, Garth Williams, Rosemary Wells",2.4411696064747073,663
+624,"All Together Dead (Sookie Stackhouse, #7)",Charlaine Harris,2.283571619878888,663
+43,Jane Eyre,"Charlotte Brontë, Michael Mason",2.815474845321149,706
+119,The Handmaid's Tale,Margaret Atwood,2.804267902383927,706
+63,Wuthering Heights,"Emily Brontë, Richard J. Dunn",1.9335960263815593,706
+101,Me Talk Pretty One Day,David Sedaris,1.7854975301776457,706
+67,A Thousand Splendid Suns,Khaled Hosseini,1.763309802938471,706
+28,Lord of the Flies,William Golding,1.6327798989401408,702
+55,Brave New World,Aldous Huxley,1.5576315159870953,702
+177,Crime and Punishment,"Fyodor Dostoyevsky, David McDuff",1.4591958782084835,702
+95,The Picture of Dorian Gray,"Oscar Wilde, Jeffrey Eugenides",1.311264928709348,702
+32,Of Mice and Men,John Steinbeck,1.2492972271460792,702
+25,"Harry Potter and the Deathly Hallows (Harry Potter, #7)","J.K. Rowling, Mary GrandPré",2.5391289953184453,710
+54,"The Hitchhiker's Guide to the Galaxy (Hitchhiker's Guide to the Galaxy, #1)",Douglas Adams,2.507477170258334,710
+70,"Ender's Game (Ender's Saga, #1)",Orson Scott Card,2.3738810151457597,710
+4,To Kill a Mockingbird,Harper Lee,2.158390088548919,710
+276,Foundation (Foundation #1),Isaac Asimov,1.7670840176823426,710
+25,"Harry Potter and the Deathly Hallows (Harry Potter, #7)","J.K. Rowling, Mary GrandPré",4.346360460837351,712
+5,The Great Gatsby,F. Scott Fitzgerald,4.246097925012494,712
+71,Frankenstein,"Mary Wollstonecraft Shelley, Percy Bysshe Shelley, Maurice Hindle",3.5549379815130755,712
+15,The Diary of a Young Girl,"Anne Frank, Eleanor Roosevelt, B.M. Mooyaart-Doubleday",3.0150359805697304,712
+104,The Road,Cormac McCarthy,2.8664405102934394,712
+25,"Harry Potter and the Deathly Hallows (Harry Potter, #7)","J.K. Rowling, Mary GrandPré",3.7905014281197302,714
+201,"The Lost Symbol (Robert Langdon, #3)",Dan Brown,1.7124270353951134,714
+222,"The Bourne Identity (Jason Bourne, #1)",Robert Ludlum,1.6455243264393842,714
+67,A Thousand Splendid Suns,Khaled Hosseini,1.5934726787043139,714
+288,"The Hunt for Red October (Jack Ryan Universe, #4)",Tom Clancy,1.5253060120408057,714
+48,Fahrenheit 451,Ray Bradbury,2.979106173235031,715
+131,The Grapes of Wrath,John Steinbeck,2.2775412494342273,715
+129,One Flew Over the Cuckoo's Nest,Ken Kesey,2.1318052871082003,715
+344,Naked,David Sedaris,2.0666760246321765,715
+79,The Odyssey,"Homer, Robert Fagles, E.V. Rieu, Frédéric Mugler, Bernard Knox",1.9835876710973503,715
+67,A Thousand Splendid Suns,Khaled Hosseini,2.198419823292882,716
+233,Love in the Time of Cholera,"Gabriel García Márquez, Edith Grossman",2.128841036480182,716
+225,East of Eden,John Steinbeck,2.0841420159154267,716
+115,Middlesex,Jeffrey Eugenides,2.0728866320750248,716
+58,The Adventures of Huckleberry Finn,"Mark Twain, John Seelye, Guy Cardwell",1.9918641003344606,716
+47,The Book Thief,Markus Zusak,1.7564753234142947,689
+33,Memoirs of a Geisha,Arthur Golden,1.6665828620538943,689
+60,The Curious Incident of the Dog in the Night-Time,Mark Haddon,1.5465375579739908,689
+97,Dracula,"Bram Stoker, Nina Auerbach, David J. Skal",1.4913465645216957,689
+167,"American Gods (American Gods, #1)",Neil Gaiman,1.4744974514871132,689
+28,Lord of the Flies,William Golding,2.497487727286913,717
+154,Macbeth,William Shakespeare,2.247166763013588,717
+48,Fahrenheit 451,Ray Bradbury,2.2213652060354905,717
+94,One Hundred Years of Solitude,"Gabriel García Márquez, Gregory Rabassa",2.0843972990361825,717
+8,The Catcher in the Rye,J.D. Salinger,2.056342794257218,717
+43,Jane Eyre,"Charlotte Brontë, Michael Mason",2.103689488319496,718
+155,"The Two Towers (The Lord of the Rings, #2)",J.R.R. Tolkien,1.9872260025659392,718
+161,"The Return of the King (The Lord of the Rings, #3)",J.R.R. Tolkien,1.9870717341438808,718
+177,Crime and Punishment,"Fyodor Dostoyevsky, David McDuff",1.9844648804835305,718
+79,The Odyssey,"Homer, Robert Fagles, E.V. Rieu, Frédéric Mugler, Bernard Knox",1.8817937018861042,718
+14,Animal Farm,George Orwell,2.740327548635112,721
+113,Catch-22,Joseph Heller,1.4589007008078254,721
+32,Of Mice and Men,John Steinbeck,1.3637418247888986,721
+101,Me Talk Pretty One Day,David Sedaris,1.2817264022299812,721
+10,Pride and Prejudice,Jane Austen,1.17780887442925,721
+212,Atonement,Ian McEwan,1.8744912869157817,724
+104,The Road,Cormac McCarthy,1.644177794660025,724
+119,The Handmaid's Tale,Margaret Atwood,1.573496912893128,724
+100,The Poisonwood Bible,Barbara Kingsolver,1.5415101266626052,724
+67,A Thousand Splendid Suns,Khaled Hosseini,1.5350737007419837,724
+20,"Mockingjay (The Hunger Games, #3)",Suzanne Collins,3.238093692100522,725
+143,All the Light We Cannot See,Anthony Doerr,2.9380444541753525,725
+43,Jane Eyre,"Charlotte Brontë, Michael Mason",2.4363381081300624,725
+226,Dark Places,Gillian Flynn,2.322703880362661,725
+10,Pride and Prejudice,Jane Austen,2.1419744811092474,725
+8,The Catcher in the Rye,J.D. Salinger,2.943473914216069,726
+48,Fahrenheit 451,Ray Bradbury,2.350225073488961,726
+162,The Stranger,"Albert Camus, Matthew    Ward",2.1238856253976826,726
+113,Catch-22,Joseph Heller,2.121059190833901,726
+180,Siddhartha,"Hermann Hesse, Hilda Rosner",1.8395079723121177,726
+102,Where the Wild Things Are,Maurice Sendak,3.173133525980558,629
+339,Goodnight Moon,"Margaret Wise Brown, Clement Hurd",2.7787106979652325,629
+278,A Light in the Attic,Shel Silverstein,2.5560991662011525,629
+549,Corduroy,Don Freeman,2.267261742776258,629
+454,If You Give a Mouse a Cookie,"Laura Joffe Numeroff, Felicia Bond",2.2484204201930558,629
+7,The Hobbit,J.R.R. Tolkien,2.576907062489522,731
+58,The Adventures of Huckleberry Finn,"Mark Twain, John Seelye, Guy Cardwell",2.261682520698225,731
+125,Hamlet,"William Shakespeare, Richard Andrews, Rex Gibson",2.159423034980723,731
+48,Fahrenheit 451,Ray Bradbury,1.779569728205445,731
+87,Night (The Night Trilogy #1),"Elie Wiesel, Marion Wiesel",1.7328471695068812,731
+45,Life of Pi,Yann Martel,3.1963395964131065,683
+57,The Secret Life of Bees,Sue Monk Kidd,2.9578418033386322,683
+106,Bossypants,Tina Fey,2.3491894234241704,683
+111,The Memory Keeper's Daughter,Kim Edwards,2.3274217667427943,683
+119,The Handmaid's Tale,Margaret Atwood,2.2686442090272045,683
+94,One Hundred Years of Solitude,"Gabriel García Márquez, Gregory Rabassa",3.1637220170556404,735
+113,Catch-22,Joseph Heller,2.6758331197768155,735
+177,Crime and Punishment,"Fyodor Dostoyevsky, David McDuff",2.5098037950710768,735
+58,The Adventures of Huckleberry Finn,"Mark Twain, John Seelye, Guy Cardwell",2.2466742180868673,735
+213,The Metamorphosis,"Franz Kafka, Stanley Corngold",2.149867972998576,735
+14,Animal Farm,George Orwell,3.098326478551571,695
+114,Tuesdays with Morrie,"Mitch Albom, Saulius Dagys",2.0525176839940658,695
+59,Charlotte's Web,"E.B. White, Garth Williams, Rosemary Wells",2.001957924524326,695
+119,The Handmaid's Tale,Margaret Atwood,1.9905347001277471,695
+118,The Joy Luck Club,Amy Tan,1.9530032037830614,695
+1337,"Going Postal (Discworld, #33; Moist von Lipwig, #1)",Terry Pratchett,2.7191433379922048,741
+2489,"Witches Abroad (Discworld, #12; Witches #3)",Terry Pratchett,2.5195646099999434,741
+54,"The Hitchhiker's Guide to the Galaxy (Hitchhiker's Guide to the Galaxy, #1)",Douglas Adams,2.4659408625132926,741
+25,"Harry Potter and the Deathly Hallows (Harry Potter, #7)","J.K. Rowling, Mary GrandPré",2.4383647614604045,741
+2452,"Pyramids (Discworld, #7)",Terry Pratchett,2.3359364037043506,741
+54,"The Hitchhiker's Guide to the Galaxy (Hitchhiker's Guide to the Galaxy, #1)",Douglas Adams,3.5145815892234205,738
+191,Watchmen,"Alan Moore, Dave Gibbons, John Higgins",2.7239770197220294,738
+13,1984,"George Orwell, Erich Fromm, Celâl Üster",2.316007799517876,738
+188,"A Dance with Dragons (A Song of Ice and Fire, #5)",George R.R. Martin,2.122360132965997,738
+55,Brave New World,Aldous Huxley,1.9270075879013657,738
+48,Fahrenheit 451,Ray Bradbury,2.18606416717985,744
+371,Stranger in a Strange Land,Robert A. Heinlein,1.9368767471351351,744
+1476,"The Slippery Slope (A Series of Unfortunate Events, #10)","Lemony Snicket, Brett Helquist",1.8872990858754017,744
+400,Neuromancer,William Gibson,1.8123045230745578,744
+1774,"The Grim Grotto (A Series of Unfortunate Events, #11)","Lemony Snicket, Brett Helquist",1.8071017877191766,744
+38,The Time Traveler's Wife,Audrey Niffenegger,2.7697363455890476,745
+57,The Secret Life of Bees,Sue Monk Kidd,2.326862603199072,745
+60,The Curious Incident of the Dog in the Night-Time,Mark Haddon,2.291342532529829,745
+136,Divine Secrets of the Ya-Ya Sisterhood,Rebecca Wells,2.080561495458983,745
+33,Memoirs of a Geisha,Arthur Golden,2.0732054332895204,745
+112,"Me Before You (Me Before You, #1)",Jojo Moyes,2.4683101117891066,748
+143,All the Light We Cannot See,Anthony Doerr,2.3758617427791258,748
+5,The Great Gatsby,F. Scott Fitzgerald,2.1497970116155662,748
+76,Sense and Sensibility,"Jane Austen, Tony Tanner, Ros Ballaster",2.1460969910084935,748
+146,The Goldfinch,Donna Tartt,2.061371476197054,748
+14,Animal Farm,George Orwell,3.353727776055241,749
+129,One Flew Over the Cuckoo's Nest,Ken Kesey,2.534316788696293,749
+131,The Grapes of Wrath,John Steinbeck,2.2395364987088104,749
+48,Fahrenheit 451,Ray Bradbury,2.2005068293925194,749
+173,A Clockwork Orange,Anthony Burgess,2.1427347659624654,749
+7,The Hobbit,J.R.R. Tolkien,3.267716551071137,750
+28,Lord of the Flies,William Golding,3.249852899269007,750
+63,Wuthering Heights,"Emily Brontë, Richard J. Dunn",2.582858935547853,750
+87,Night (The Night Trilogy #1),"Elie Wiesel, Marion Wiesel",2.2163472304547813,750
+93,The Secret Garden,Frances Hodgson Burnett,2.193770230382915,750
+33,Memoirs of a Geisha,Arthur Golden,2.6638631338223484,751
+43,Jane Eyre,"Charlotte Brontë, Michael Mason",2.657043136762616,751
+22,The Lovely Bones,Alice Sebold,2.3118973759344,751
+67,A Thousand Splendid Suns,Khaled Hosseini,2.131707856573008,751
+140,"The Girl Who Kicked the Hornet's Nest (Millennium, #3)","Stieg Larsson, Reg Keeland",2.120329470207649,751
+15,The Diary of a Young Girl,"Anne Frank, Eleanor Roosevelt, B.M. Mooyaart-Doubleday",2.1586822538327506,752
+131,The Grapes of Wrath,John Steinbeck,1.971340137827319,752
+26,"The Da Vinci Code (Robert Langdon, #2)",Dan Brown,1.9665775133552754,752
+45,Life of Pi,Yann Martel,1.8781063238662021,752
+5,The Great Gatsby,F. Scott Fitzgerald,1.8760791395076675,752
+4,To Kill a Mockingbird,Harper Lee,3.578663590168196,755
+56,"Breaking Dawn (Twilight, #4)",Stephenie Meyer,2.2763196064002233,755
+104,The Road,Cormac McCarthy,1.9988405479758675,755
+141,The Martian,Andy Weir,1.917690996047328,755
+47,The Book Thief,Markus Zusak,1.7980720394137462,755
+86,A Time to Kill,John Grisham,2.121537083094434,757
+145,Deception Point,Dan Brown,1.9768246837109185,757
+227,The Client,John Grisham,1.9409067939645197,757
+343,The Runaway Jury,John Grisham,1.6865506776018893,757
+201,"The Lost Symbol (Robert Langdon, #3)",Dan Brown,1.4753120678956115,757
+5,The Great Gatsby,F. Scott Fitzgerald,3.720944411595721,759
+871,"Dead in the Family (Sookie Stackhouse, #10)",Charlaine Harris,2.527366448591104,759
+29,Romeo and Juliet,"William Shakespeare, Robert           Jackson",2.1341069453355574,759
+31,The Help,Kathryn Stockett,2.1045425465874645,759
+115,Middlesex,Jeffrey Eugenides,1.9476315039470629,759
+47,The Book Thief,Markus Zusak,2.3895718863627984,760
+26,"The Da Vinci Code (Robert Langdon, #2)",Dan Brown,2.3067915693395915,760
+8,The Catcher in the Rye,J.D. Salinger,2.304235263531726,760
+67,A Thousand Splendid Suns,Khaled Hosseini,2.1752715962116045,760
+30,Gone Girl,Gillian Flynn,2.087695713832459,760
+180,Siddhartha,"Hermann Hesse, Hilda Rosner",2.0725575522611175,763
+162,The Stranger,"Albert Camus, Matthew    Ward",2.0230952637769493,763
+11,The Kite Runner,Khaled Hosseini,1.9626580952161266,763
+264,The Sun Also Rises,Ernest Hemingway,1.831636419265904,763
+177,Crime and Punishment,"Fyodor Dostoyevsky, David McDuff",1.8241666435984447,763
+755,"Mort (Death, #1; Discworld, #4)",Terry Pratchett,4.031999857512995,764
+1089,"Equal Rites (Discworld, #3; Witches #1)",Terry Pratchett,3.675855691037359,764
+2489,"Witches Abroad (Discworld, #12; Witches #3)",Terry Pratchett,3.3763854307634307,764
+2718,"The Fifth Elephant (Discworld, #24; City Watch, #5)",Terry Pratchett,3.303591436803556,764
+2677,"Thief of Time (Discworld, #26; Death, #5)",Terry Pratchett,3.237067872596597,764
+79,The Odyssey,"Homer, Robert Fagles, E.V. Rieu, Frédéric Mugler, Bernard Knox",2.692515811037864,765
+113,Catch-22,Joseph Heller,2.2073391173530403,765
+773,The Taming of the Shrew,William Shakespeare,1.825868065664117,765
+180,Siddhartha,"Hermann Hesse, Hilda Rosner",1.8219456436386918,765
+48,Fahrenheit 451,Ray Bradbury,1.7902180938880963,765
+5,The Great Gatsby,F. Scott Fitzgerald,2.2607618040947717,740
+189,"The Lord of the Rings (The Lord of the Rings, #1-3)",J.R.R. Tolkien,2.0520624021402374,740
+60,The Curious Incident of the Dog in the Night-Time,Mark Haddon,1.8945668444802068,740
+22,The Lovely Bones,Alice Sebold,1.879930246693533,740
+76,Sense and Sensibility,"Jane Austen, Tony Tanner, Ros Ballaster",1.6755532357382543,740
+125,Hamlet,"William Shakespeare, Richard Andrews, Rex Gibson",4.323876214082977,769
+38,The Time Traveler's Wife,Audrey Niffenegger,2.6566411812148294,769
+63,Wuthering Heights,"Emily Brontë, Richard J. Dunn",2.556714097324447,769
+81,The Glass Castle,Jeannette Walls,2.3317828467655866,769
+82,Into the Wild,Jon Krakauer,2.2893728965461944,769
+143,All the Light We Cannot See,Anthony Doerr,2.5640816300483307,770
+124,Room,Emma Donoghue,2.3392962840594747,770
+81,The Glass Castle,Jeannette Walls,2.278145500013724,770
+212,Atonement,Ian McEwan,2.093614715412886,770
+291,Cutting for Stone,Abraham Verghese,2.032110682573904,770
+335,James and the Giant Peach,"Roald Dahl, Quentin Blake",2.9740338083654763,736
+58,The Adventures of Huckleberry Finn,"Mark Twain, John Seelye, Guy Cardwell",2.8930821724990423,736
+71,Frankenstein,"Mary Wollstonecraft Shelley, Percy Bysshe Shelley, Maurice Hindle",2.6719543468201508,736
+59,Charlotte's Web,"E.B. White, Garth Williams, Rosemary Wells",2.3459768366381275,736
+67,A Thousand Splendid Suns,Khaled Hosseini,2.270736885697271,736
+7,The Hobbit,J.R.R. Tolkien,3.996279251907772,756
+1067,"Four to Score (Stephanie Plum, #4)",Janet Evanovich,3.239630995860294,756
+996,"Three to Get Deadly (Stephanie Plum, #3)",Janet Evanovich,3.2369417164904495,756
+912,"Two for the Dough (Stephanie Plum, #2)",Janet Evanovich,3.2168854698236946,756
+5,The Great Gatsby,F. Scott Fitzgerald,2.165116224063611,756
+14,Animal Farm,George Orwell,2.9325475507767433,778
+19,"The Fellowship of the Ring (The Lord of the Rings, #1)",J.R.R. Tolkien,2.9032925785535837,778
+45,Life of Pi,Yann Martel,2.896867968423308,778
+32,Of Mice and Men,John Steinbeck,2.828785552799439,778
+184,Matilda,"Roald Dahl, Quentin Blake",2.6106036709101295,778
+25,"Harry Potter and the Deathly Hallows (Harry Potter, #7)","J.K. Rowling, Mary GrandPré",3.575529245226333,779
+85,The Giving Tree,Shel Silverstein,2.970877864041789,779
+28,Lord of the Flies,William Golding,2.002872019211988,779
+162,The Stranger,"Albert Camus, Matthew    Ward",1.8740974722912909,779
+297,Cat's Cradle,Kurt Vonnegut Jr.,1.785683569965717,779
+25,"Harry Potter and the Deathly Hallows (Harry Potter, #7)","J.K. Rowling, Mary GrandPré",3.408743808603058,781
+429,"The Color of Magic (Discworld, #1; Rincewind #1)",Terry Pratchett,2.1045057727186167,781
+70,"Ender's Game (Ender's Saga, #1)",Orson Scott Card,2.038135080329424,781
+62,"The Golden Compass (His Dark Materials, #1)",Philip Pullman,1.7964890627638086,781
+110,"A Clash of Kings  (A Song of Ice and Fire, #2)",George R.R. Martin,1.777274252569356,781
+140,"The Girl Who Kicked the Hornet's Nest (Millennium, #3)","Stieg Larsson, Reg Keeland",2.150428899207029,782
+93,The Secret Garden,Frances Hodgson Burnett,2.055880122992807,782
+133,"Anne of Green Gables (Anne of Green Gables, #1)",L.M. Montgomery,1.9102878939117838,782
+85,The Giving Tree,Shel Silverstein,1.87039125095401,782
+129,One Flew Over the Cuckoo's Nest,Ken Kesey,1.7265259410732818,782
+31,The Help,Kathryn Stockett,3.9420763234315994,701
+281,The Pelican Brief,John Grisham,3.0471433317928134,701
+11,The Kite Runner,Khaled Hosseini,2.9255531149321556,701
+143,All the Light We Cannot See,Anthony Doerr,2.735898264441285,701
+318,Orphan Train,Christina Baker Kline,2.342460837297005,701
+20,"Mockingjay (The Hunger Games, #3)",Suzanne Collins,2.932521242432983,788
+44,"The Notebook (The Notebook, #1)",Nicholas Sparks,2.8389540881048116,788
+31,The Help,Kathryn Stockett,2.6396432069966367,788
+38,The Time Traveler's Wife,Audrey Niffenegger,2.284690940513569,788
+46,Water for Elephants,Sara Gruen,2.0068931751284036,788
+14,Animal Farm,George Orwell,2.4838087048270308,790
+54,"The Hitchhiker's Guide to the Galaxy (Hitchhiker's Guide to the Galaxy, #1)",Douglas Adams,1.9653030762857777,790
+154,Macbeth,William Shakespeare,1.8842612262672718,790
+71,Frankenstein,"Mary Wollstonecraft Shelley, Percy Bysshe Shelley, Maurice Hindle",1.8651557916068866,790
+219,"The Chronicles of Narnia (Chronicles of Narnia, #1-7)","C.S. Lewis, Pauline Baynes",1.837654221705853,790
+219,"The Chronicles of Narnia (Chronicles of Narnia, #1-7)","C.S. Lewis, Pauline Baynes",3.5889862665875967,791
+5,The Great Gatsby,F. Scott Fitzgerald,2.6791371270008586,791
+358,"Oh, The Places You'll Go!",Dr. Seuss,1.6835242557661034,791
+184,Matilda,"Roald Dahl, Quentin Blake",1.4642164157464723,791
+364,How the Grinch Stole Christmas!,Dr. Seuss,1.441825255194707,791
+76,Sense and Sensibility,"Jane Austen, Tony Tanner, Ros Ballaster",3.9321548057024507,795
+66,Gone with the Wind,Margaret Mitchell,2.6867089410406857,795
+8,The Catcher in the Rye,J.D. Salinger,2.3911865455375017,795
+70,"Ender's Game (Ender's Saga, #1)",Orson Scott Card,2.149767194612552,795
+58,The Adventures of Huckleberry Finn,"Mark Twain, John Seelye, Guy Cardwell",2.134275445440985,795
+100,The Poisonwood Bible,Barbara Kingsolver,2.8359357498902753,797
+143,All the Light We Cannot See,Anthony Doerr,2.7626660853097533,797
+104,The Road,Cormac McCarthy,2.3675066187660794,797
+64,My Sister's Keeper,Jodi Picoult,2.176205319226974,797
+150,The Red Tent,Anita Diamant,2.1725509212621414,797
+59,Charlotte's Web,"E.B. White, Garth Williams, Rosemary Wells",1.9622714628916926,793
+27,"Harry Potter and the Half-Blood Prince (Harry Potter, #6)","J.K. Rowling, Mary GrandPré",1.896273726904568,793
+24,"Harry Potter and the Goblet of Fire (Harry Potter, #4)","J.K. Rowling, Mary GrandPré",1.8343110055263083,793
+36,"The Giver (The Giver, #1)",Lois Lowry,1.8179699005959713,793
+102,Where the Wild Things Are,Maurice Sendak,1.7801784334155348,793
+8,The Catcher in the Rye,J.D. Salinger,3.523416683285616,802
+24,"Harry Potter and the Goblet of Fire (Harry Potter, #4)","J.K. Rowling, Mary GrandPré",2.460384357617201,802
+71,Frankenstein,"Mary Wollstonecraft Shelley, Percy Bysshe Shelley, Maurice Hindle",2.347659579465618,802
+21,"Harry Potter and the Order of the Phoenix (Harry Potter, #5)","J.K. Rowling, Mary GrandPré",2.308157483705427,802
+189,"The Lord of the Rings (The Lord of the Rings, #1-3)",J.R.R. Tolkien,2.266135264958938,802
+125,Hamlet,"William Shakespeare, Richard Andrews, Rex Gibson",2.158957299334478,804
+191,Watchmen,"Alan Moore, Dave Gibbons, John Higgins",1.8135783975550668,804
+2,"Harry Potter and the Sorcerer's Stone (Harry Potter, #1)","J.K. Rowling, Mary GrandPré",1.7340306752711139,804
+126,Dune (Dune Chronicles #1),Frank Herbert,1.664249984580502,804
+117,"A Wrinkle in Time (A Wrinkle in Time Quintet, #1)",Madeleine L'Engle,1.587895778145369,804
+104,The Road,Cormac McCarthy,2.0491859782986466,803
+119,The Handmaid's Tale,Margaret Atwood,2.0252060896743402,803
+30,Gone Girl,Gillian Flynn,2.0041082126422776,803
+100,The Poisonwood Bible,Barbara Kingsolver,1.8072968804594496,803
+249,Extremely Loud and Incredibly Close,Jonathan Safran Foer,1.767716273537544,803
+28,Lord of the Flies,William Golding,3.6204433468230457,806
+27,"Harry Potter and the Half-Blood Prince (Harry Potter, #6)","J.K. Rowling, Mary GrandPré",2.942501998336469,806
+25,"Harry Potter and the Deathly Hallows (Harry Potter, #7)","J.K. Rowling, Mary GrandPré",2.820250865483602,806
+129,One Flew Over the Cuckoo's Nest,Ken Kesey,2.7034783568324894,806
+101,Me Talk Pretty One Day,David Sedaris,2.165057492953171,806
+64,My Sister's Keeper,Jodi Picoult,3.196276875595377,807
+9,"Angels & Demons  (Robert Langdon, #1)",Dan Brown,2.2663827541027413,807
+152,Dear John,Nicholas Sparks,1.7210414588015719,807
+78,"The Devil Wears Prada (The Devil Wears Prada, #1)",Lauren Weisberger,1.7199851589950848,807
+156,"Something Borrowed (Darcy & Rachel, #1)",Emily Giffin,1.6997127763975282,807
+47,The Book Thief,Markus Zusak,2.242505275211974,801
+45,Life of Pi,Yann Martel,2.0403926676715267,801
+81,The Glass Castle,Jeannette Walls,1.6416480534704683,801
+31,The Help,Kathryn Stockett,1.5691677889278042,801
+115,Middlesex,Jeffrey Eugenides,1.5541361681611026,801
+305,Pet Sematary,Stephen King,3.259478752313965,809
+2881,"Making Money (Discworld, #36; Moist Von Lipwig, #2)",Terry Pratchett,2.932808401117392,809
+865,Night Shift,"Stephen King, John D. MacDonald",2.511226944394658,809
+556,Cujo,Stephen King,2.505601772122431,809
+578,Christine,"Stephen King, Marie Milpois",2.4782954694086152,809
+27,"Harry Potter and the Half-Blood Prince (Harry Potter, #6)","J.K. Rowling, Mary GrandPré",3.049709650047008,810
+25,"Harry Potter and the Deathly Hallows (Harry Potter, #7)","J.K. Rowling, Mary GrandPré",3.0156600734072208,810
+292,"The Voyage of the Dawn Treader (Chronicles of Narnia, #3)","C.S. Lewis, Pauline Baynes",1.7739026271442233,810
+131,The Grapes of Wrath,John Steinbeck,1.7349749807336687,810
+48,Fahrenheit 451,Ray Bradbury,1.6946795898637614,810
+157,Green Eggs and Ham,"Dr. Seuss, לאה נאור",3.1103796953606917,811
+28,Lord of the Flies,William Golding,2.6648482645764737,811
+13,1984,"George Orwell, Erich Fromm, Celâl Üster",2.58174000769958,811
+90,The Outsiders,S.E. Hinton,2.4852112228266745,811
+7,The Hobbit,J.R.R. Tolkien,2.227249388759356,811
+43,Jane Eyre,"Charlotte Brontë, Michael Mason",2.889083775000337,813
+11,The Kite Runner,Khaled Hosseini,2.3255956300799636,813
+85,The Giving Tree,Shel Silverstein,2.124107609658416,813
+63,Wuthering Heights,"Emily Brontë, Richard J. Dunn",2.012415960557822,813
+5,The Great Gatsby,F. Scott Fitzgerald,1.9327057819602067,813
+63,Wuthering Heights,"Emily Brontë, Richard J. Dunn",2.7077387591970745,808
+76,Sense and Sensibility,"Jane Austen, Tony Tanner, Ros Ballaster",2.3203400614117333,808
+55,Brave New World,Aldous Huxley,2.295891500683296,808
+48,Fahrenheit 451,Ray Bradbury,2.108806554670559,808
+131,The Grapes of Wrath,John Steinbeck,2.0748838845489184,808
+38,The Time Traveler's Wife,Audrey Niffenegger,2.9683068259901413,783
+67,A Thousand Splendid Suns,Khaled Hosseini,2.7727108204301816,783
+81,The Glass Castle,Jeannette Walls,2.1728349413048655,783
+124,Room,Emma Donoghue,2.034507305704476,783
+40,"Eat, Pray, Love",Elizabeth Gilbert,1.8540872649685332,783
+31,The Help,Kathryn Stockett,3.8295245837999734,392
+22,The Lovely Bones,Alice Sebold,2.868315975846647,392
+38,The Time Traveler's Wife,Audrey Niffenegger,2.579858534975541,392
+81,The Glass Castle,Jeannette Walls,1.9437883817424462,392
+33,Memoirs of a Geisha,Arthur Golden,1.7971213421790286,392
+154,Macbeth,William Shakespeare,3.831529835610836,814
+36,"The Giver (The Giver, #1)",Lois Lowry,2.1942178576777613,814
+42,"Little Women (Little Women, #1)",Louisa May Alcott,2.1536985282468817,814
+15,The Diary of a Young Girl,"Anne Frank, Eleanor Roosevelt, B.M. Mooyaart-Doubleday",2.1368789329690747,814
+32,Of Mice and Men,John Steinbeck,1.992877157208059,814
+167,"American Gods (American Gods, #1)",Neil Gaiman,2.772529810782147,816
+322,Neverwhere,Neil Gaiman,2.2673084794372196,816
+65,Slaughterhouse-Five,Kurt Vonnegut Jr.,2.241594658936326,816
+157,Green Eggs and Ham,"Dr. Seuss, לאה נאור",2.229193704462323,816
+283,"Good Omens: The Nice and Accurate Prophecies of Agnes Nutter, Witch","Terry Pratchett, Neil Gaiman",2.024873246985429,816
+5,The Great Gatsby,F. Scott Fitzgerald,3.4686485989055864,812
+54,"The Hitchhiker's Guide to the Galaxy (Hitchhiker's Guide to the Galaxy, #1)",Douglas Adams,2.9473268262359134,812
+28,Lord of the Flies,William Golding,2.291331596678364,812
+95,The Picture of Dorian Gray,"Oscar Wilde, Jeffrey Eugenides",2.2664910179105933,812
+248,A Midsummer Night's Dream,"William Shakespeare, Barbara A. Mowat, Paul Werstine, Catherine Belsey",2.108996938204901,812
+125,Hamlet,"William Shakespeare, Richard Andrews, Rex Gibson",4.579041468607314,109
+63,Wuthering Heights,"Emily Brontë, Richard J. Dunn",2.392020339678311,109
+43,Jane Eyre,"Charlotte Brontë, Michael Mason",2.3736942739857994,109
+167,"American Gods (American Gods, #1)",Neil Gaiman,2.0481932280557347,109
+87,Night (The Night Trilogy #1),"Elie Wiesel, Marion Wiesel",1.9770562851163842,109
+58,The Adventures of Huckleberry Finn,"Mark Twain, John Seelye, Guy Cardwell",4.647658199367748,819
+76,Sense and Sensibility,"Jane Austen, Tony Tanner, Ros Ballaster",3.799538465862214,819
+441,Under the Dome,Stephen King,3.3848789276061395,819
+24,"Harry Potter and the Goblet of Fire (Harry Potter, #4)","J.K. Rowling, Mary GrandPré",2.9390203518492295,819
+1339,The Mist,Stephen King,2.9018232226831904,819
+36,"The Giver (The Giver, #1)",Lois Lowry,2.3862972819315096,604
+5,The Great Gatsby,F. Scott Fitzgerald,1.7285216343414667,604
+6,The Fault in Our Stars,John Green,1.2477370102364387,604
+154,Macbeth,William Shakespeare,1.1948239730873589,604
+31,The Help,Kathryn Stockett,1.1929865964760367,604
+33,Memoirs of a Geisha,Arthur Golden,3.357963622454668,822
+29,Romeo and Juliet,"William Shakespeare, Robert           Jackson",2.520768650158599,822
+45,Life of Pi,Yann Martel,2.3872189408597784,822
+42,"Little Women (Little Women, #1)",Louisa May Alcott,2.1048552769962208,822
+70,"Ender's Game (Ender's Saga, #1)",Orson Scott Card,1.8534045504619674,822
+6,The Fault in Our Stars,John Green,2.635663090663103,823
+31,The Help,Kathryn Stockett,2.3227334301399623,823
+26,"The Da Vinci Code (Robert Langdon, #2)",Dan Brown,1.768371119389784,823
+185,The Night Circus,Erin Morgenstern,1.393465470479752,823
+3,"Twilight (Twilight, #1)",Stephenie Meyer,1.3828572687512763,823
+45,Life of Pi,Yann Martel,1.7274504557305583,829
+67,A Thousand Splendid Suns,Khaled Hosseini,1.6634100997616104,829
+31,The Help,Kathryn Stockett,1.425058254753461,829
+60,The Curious Incident of the Dog in the Night-Time,Mark Haddon,1.422132011462065,829
+104,The Road,Cormac McCarthy,1.1059061900185845,829
+2881,"Making Money (Discworld, #36; Moist Von Lipwig, #2)",Terry Pratchett,3.3472457581382358,830
+2611,"A Hat Full of Sky (Discworld, #32; Tiffany Aching, #2)",Terry Pratchett,2.7382108664463316,830
+3654,"Unseen Academicals (Discworld, #37; Rincewind #8)",Terry Pratchett,2.66480991222306,830
+165,"A Feast for Crows (A Song of Ice and Fire, #4)",George R.R. Martin,2.5106822580381376,830
+3462,"Snuff (Discworld, #39; City Watch #8)",Terry Pratchett,2.472292230861329,830
+55,Brave New World,Aldous Huxley,2.4729156387899245,839
+28,Lord of the Flies,William Golding,2.1376989224963334,839
+530,Much Ado About Nothing,"William Shakespeare, Barbara A. Mowat, Paul Werstine, Gail Kern Paster, Robert          Jackson",1.6884469000921651,839
+121,Lolita,"Vladimir Nabokov, Craig Raine",1.6738300730072313,839
+48,Fahrenheit 451,Ray Bradbury,1.5849594136458636,839
+140,"The Girl Who Kicked the Hornet's Nest (Millennium, #3)","Stieg Larsson, Reg Keeland",2.237617221013902,826
+839,The Merchant of Venice,"William Shakespeare, Robert          Jackson, Barbara A. Mowat, Paul Werstine",1.6808360637197093,826
+871,"Dead in the Family (Sookie Stackhouse, #10)",Charlaine Harris,1.6698076704698868,826
+46,Water for Elephants,Sara Gruen,1.5262835104961006,826
+1513,"Lover Mine (Black Dagger Brotherhood, #8)",J.R. Ward,1.4769077062503966,826
+65,Slaughterhouse-Five,Kurt Vonnegut Jr.,3.7589151763038267,841
+55,Brave New World,Aldous Huxley,2.8524243957056723,841
+180,Siddhartha,"Hermann Hesse, Hilda Rosner",2.3618391805796377,841
+94,One Hundred Years of Solitude,"Gabriel García Márquez, Gregory Rabassa",2.3154747987856825,841
+48,Fahrenheit 451,Ray Bradbury,2.2153434224407116,841
+18,"Harry Potter and the Prisoner of Azkaban (Harry Potter, #3)","J.K. Rowling, Mary GrandPré, Rufus Beck",3.366132754649545,850
+23,"Harry Potter and the Chamber of Secrets (Harry Potter, #2)","J.K. Rowling, Mary GrandPré",3.153391649960562,850
+55,Brave New World,Aldous Huxley,3.148613569976182,850
+113,Catch-22,Joseph Heller,3.0057323795113446,850
+162,The Stranger,"Albert Camus, Matthew    Ward",2.9678838070112734,850
+46,Water for Elephants,Sara Gruen,2.3483964015493246,857
+1201,"Dead Reckoning (Sookie Stackhouse, #11)",Charlaine Harris,2.022481848524598,857
+64,My Sister's Keeper,Jodi Picoult,1.7706676012089366,857
+44,"The Notebook (The Notebook, #1)",Nicholas Sparks,1.7493407449194052,857
+163,"The Lost Hero (The Heroes of Olympus, #1)",Rick Riordan,1.7451699081050074,857
+31,The Help,Kathryn Stockett,2.2310934299346936,860
+33,Memoirs of a Geisha,Arthur Golden,2.1041349025499327,860
+22,The Lovely Bones,Alice Sebold,2.0349916843702167,860
+59,Charlotte's Web,"E.B. White, Garth Williams, Rosemary Wells",1.8862430972079534,860
+292,"The Voyage of the Dawn Treader (Chronicles of Narnia, #3)","C.S. Lewis, Pauline Baynes",1.8376491303221536,860
+45,Life of Pi,Yann Martel,1.8557795196801736,863
+104,The Road,Cormac McCarthy,1.6190720334018582,863
+233,Love in the Time of Cholera,"Gabriel García Márquez, Edith Grossman",1.5501997389400552,863
+5,The Great Gatsby,F. Scott Fitzgerald,1.444300441125765,863
+101,Me Talk Pretty One Day,David Sedaris,1.4420761767236312,863
+55,Brave New World,Aldous Huxley,3.315504577742378,866
+188,"A Dance with Dragons (A Song of Ice and Fire, #5)",George R.R. Martin,3.283036705776893,866
+32,Of Mice and Men,John Steinbeck,2.4932129510049386,866
+126,Dune (Dune Chronicles #1),Frank Herbert,2.2660193208308024,866
+5,The Great Gatsby,F. Scott Fitzgerald,2.21216211943264,866
+27,"Harry Potter and the Half-Blood Prince (Harry Potter, #6)","J.K. Rowling, Mary GrandPré",2.607256621895861,868
+25,"Harry Potter and the Deathly Hallows (Harry Potter, #7)","J.K. Rowling, Mary GrandPré",2.5476288618154013,868
+624,"All Together Dead (Sookie Stackhouse, #7)",Charlaine Harris,1.6237916133974402,868
+724,"From Dead to Worse (Sookie Stackhouse, #8)",Charlaine Harris,1.5459359080512092,868
+4,To Kill a Mockingbird,Harper Lee,1.4958869759454805,868
+158,"Charlie and the Chocolate Factory (Charlie Bucket, #1)","Roald Dahl, Quentin Blake",2.3570924699902305,840
+133,"Anne of Green Gables (Anne of Green Gables, #1)",L.M. Montgomery,1.861164296400543,840
+117,"A Wrinkle in Time (A Wrinkle in Time Quintet, #1)",Madeleine L'Engle,1.7075649601205767,840
+335,James and the Giant Peach,"Roald Dahl, Quentin Blake",1.7054171302301888,840
+542,"The Horse and His Boy (Chronicles of Narnia, #5)",C.S. Lewis,1.670985971182337,840
+70,"Ender's Game (Ender's Saga, #1)",Orson Scott Card,1.8464968941537994,870
+219,"The Chronicles of Narnia (Chronicles of Narnia, #1-7)","C.S. Lewis, Pauline Baynes",1.6137599388440107,870
+54,"The Hitchhiker's Guide to the Galaxy (Hitchhiker's Guide to the Galaxy, #1)",Douglas Adams,1.5706823046243894,870
+50,Where the Sidewalk Ends,Shel Silverstein,1.4854395970103336,870
+85,The Giving Tree,Shel Silverstein,1.3709158299622353,870
+714,King Lear,William Shakespeare,2.1454342474066794,871
+530,Much Ado About Nothing,"William Shakespeare, Barbara A. Mowat, Paul Werstine, Gail Kern Paster, Robert          Jackson",2.1060184341507955,871
+1694,"Lean Mean Thirteen (Stephanie Plum, #13)",Janet Evanovich,1.9913082460670868,871
+14,Animal Farm,George Orwell,1.923986159659498,871
+85,The Giving Tree,Shel Silverstein,1.916465543596417,871
+33,Memoirs of a Geisha,Arthur Golden,2.23082628922575,875
+31,The Help,Kathryn Stockett,1.9695977747440936,875
+30,Gone Girl,Gillian Flynn,1.9555197074381,875
+45,Life of Pi,Yann Martel,1.7724413766365088,875
+38,The Time Traveler's Wife,Audrey Niffenegger,1.6327722796312476,875
+55,Brave New World,Aldous Huxley,1.9656732399400427,861
+113,Catch-22,Joseph Heller,1.410649556167463,861
+94,One Hundred Years of Solitude,"Gabriel García Márquez, Gregory Rabassa",1.382095020568316,861
+45,Life of Pi,Yann Martel,1.3659142252384562,861
+119,The Handmaid's Tale,Margaret Atwood,1.3250664895199202,861
+8,The Catcher in the Rye,J.D. Salinger,2.156258472659061,879
+14,Animal Farm,George Orwell,1.846987331372008,879
+13,1984,"George Orwell, Erich Fromm, Celâl Üster",1.8176175505539085,879
+714,King Lear,William Shakespeare,1.643895046402175,879
+18,"Harry Potter and the Prisoner of Azkaban (Harry Potter, #3)","J.K. Rowling, Mary GrandPré, Rufus Beck",1.5579041040175985,879
+322,Neverwhere,Neil Gaiman,3.3851132485503164,880
+283,"Good Omens: The Nice and Accurate Prophecies of Agnes Nutter, Witch","Terry Pratchett, Neil Gaiman",2.6456090728396164,880
+666,Anansi Boys,Neil Gaiman,2.4464767811016372,880
+196,Fight Club,Chuck Palahniuk,2.4190172313101956,880
+48,Fahrenheit 451,Ray Bradbury,2.4108575412494373,880
+45,Life of Pi,Yann Martel,3.369581607768609,881
+22,The Lovely Bones,Alice Sebold,2.849242307434396,881
+30,Gone Girl,Gillian Flynn,2.563603571605765,881
+64,My Sister's Keeper,Jodi Picoult,2.356492148587374,881
+396,Hotel on the Corner of Bitter and Sweet,Jamie Ford,2.288892150458137,881
+14,Animal Farm,George Orwell,3.383309163691941,885
+22,The Lovely Bones,Alice Sebold,2.3533321840074866,885
+115,Middlesex,Jeffrey Eugenides,2.313324212342883,885
+118,The Joy Luck Club,Amy Tan,2.2728853111346194,885
+38,The Time Traveler's Wife,Audrey Niffenegger,2.265177365259026,885
+70,"Ender's Game (Ender's Saga, #1)",Orson Scott Card,4.729681870940097,895
+54,"The Hitchhiker's Guide to the Galaxy (Hitchhiker's Guide to the Galaxy, #1)",Douglas Adams,3.4629134005222393,895
+188,"A Dance with Dragons (A Song of Ice and Fire, #5)",George R.R. Martin,2.559611636421029,895
+330,"The Eye of the World (Wheel of Time, #1)",Robert Jordan,2.5326446619645324,895
+492,"Speaker for the Dead (Ender's Saga, #2)",Orson Scott Card,2.290234132842909,895
+54,"The Hitchhiker's Guide to the Galaxy (Hitchhiker's Guide to the Galaxy, #1)",Douglas Adams,3.749135533930115,898
+126,Dune (Dune Chronicles #1),Frank Herbert,2.9033685606657116,898
+312,The Graveyard Book,"Neil Gaiman, Dave McKean",2.1273316818141215,898
+189,"The Lord of the Rings (The Lord of the Rings, #1-3)",J.R.R. Tolkien,2.082171618923597,898
+65,Slaughterhouse-Five,Kurt Vonnegut Jr.,1.9949347938894948,898
+76,Sense and Sensibility,"Jane Austen, Tony Tanner, Ros Ballaster",2.1132832364923693,899
+171,Emma,"Jane Austen, Fiona Stafford",1.8369076340095911,899
+63,Wuthering Heights,"Emily Brontë, Richard J. Dunn",1.797386700646917,899
+11,The Kite Runner,Khaled Hosseini,1.5622013951419425,899
+33,Memoirs of a Geisha,Arthur Golden,1.540926699518498,899
+33,Memoirs of a Geisha,Arthur Golden,2.569630819360797,896
+46,Water for Elephants,Sara Gruen,2.1215045656564295,896
+67,A Thousand Splendid Suns,Khaled Hosseini,1.9786310239024205,896
+30,Gone Girl,Gillian Flynn,1.9640606732144439,896
+136,Divine Secrets of the Ya-Ya Sisterhood,Rebecca Wells,1.8575394540662393,896
